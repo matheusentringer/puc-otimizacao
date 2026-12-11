@@ -1,0 +1,2401 @@
+variante,i,latencia_ms
+baseline · chamado repetido (b.exemplo),0,10.136699998838594
+baseline · chamado repetido (b.exemplo),1,10.103599997819401
+baseline · chamado repetido (b.exemplo),2,10.136600001715124
+baseline · chamado repetido (b.exemplo),3,10.084699999424629
+baseline · chamado repetido (b.exemplo),4,10.035399998741923
+baseline · chamado repetido (b.exemplo),5,10.18350000231294
+baseline · chamado repetido (b.exemplo),6,10.07700000263867
+baseline · chamado repetido (b.exemplo),7,10.050399996544002
+baseline · chamado repetido (b.exemplo),8,10.308500000974163
+baseline · chamado repetido (b.exemplo),9,10.132900002645329
+baseline · chamado repetido (b.exemplo),10,10.066400001960574
+baseline · chamado repetido (b.exemplo),11,10.161000001971843
+baseline · chamado repetido (b.exemplo),12,10.061600001790794
+baseline · chamado repetido (b.exemplo),13,10.0696000008611
+baseline · chamado repetido (b.exemplo),14,10.17869999850518
+baseline · chamado repetido (b.exemplo),15,10.189900000113994
+baseline · chamado repetido (b.exemplo),16,10.135900000022957
+baseline · chamado repetido (b.exemplo),17,10.216099999524886
+baseline · chamado repetido (b.exemplo),18,10.172199999942677
+baseline · chamado repetido (b.exemplo),19,10.203899997577537
+baseline · chamado repetido (b.exemplo),20,10.349600001063664
+baseline · chamado repetido (b.exemplo),21,12.032699996780138
+baseline · chamado repetido (b.exemplo),22,10.16160000290256
+baseline · chamado repetido (b.exemplo),23,10.302999999112217
+baseline · chamado repetido (b.exemplo),24,10.194900001806673
+baseline · chamado repetido (b.exemplo),25,10.182099998928607
+baseline · chamado repetido (b.exemplo),26,10.189699998591095
+baseline · chamado repetido (b.exemplo),27,10.162999999010935
+baseline · chamado repetido (b.exemplo),28,10.132300001714611
+baseline · chamado repetido (b.exemplo),29,10.059700001875171
+baseline · chamado repetido (b.exemplo),30,9.979900001781061
+baseline · chamado repetido (b.exemplo),31,10.20799999969313
+baseline · chamado repetido (b.exemplo),32,10.07219999883091
+baseline · chamado repetido (b.exemplo),33,10.033099999418482
+baseline · chamado repetido (b.exemplo),34,10.101899999426678
+baseline · chamado repetido (b.exemplo),35,10.046800001873635
+baseline · chamado repetido (b.exemplo),36,10.143499999685446
+baseline · chamado repetido (b.exemplo),37,10.134400003153132
+baseline · chamado repetido (b.exemplo),38,10.039299999334617
+baseline · chamado repetido (b.exemplo),39,10.095199999341276
+baseline · chamado repetido (b.exemplo),40,10.157200002140598
+baseline · chamado repetido (b.exemplo),41,10.048899999674177
+baseline · chamado repetido (b.exemplo),42,10.03599999967264
+baseline · chamado repetido (b.exemplo),43,10.150100002647378
+baseline · chamado repetido (b.exemplo),44,10.420900001918199
+baseline · chamado repetido (b.exemplo),45,10.311000001820503
+baseline · chamado repetido (b.exemplo),46,10.277099998347694
+baseline · chamado repetido (b.exemplo),47,10.162399998080218
+baseline · chamado repetido (b.exemplo),48,10.135099997569341
+baseline · chamado repetido (b.exemplo),49,10.12560000162921
+baseline · chamado repetido (b.exemplo),50,10.102600001118844
+baseline · chamado repetido (b.exemplo),51,10.15239999833284
+baseline · chamado repetido (b.exemplo),52,10.065499998745508
+baseline · chamado repetido (b.exemplo),53,10.028199998487253
+baseline · chamado repetido (b.exemplo),54,10.140700000192737
+baseline · chamado repetido (b.exemplo),55,10.183999998844229
+baseline · chamado repetido (b.exemplo),56,10.069100000691833
+baseline · chamado repetido (b.exemplo),57,10.105499997735023
+baseline · chamado repetido (b.exemplo),58,10.09160000103293
+baseline · chamado repetido (b.exemplo),59,10.191599998506717
+baseline · chamado repetido (b.exemplo),60,10.151200000109384
+baseline · chamado repetido (b.exemplo),61,10.14260000010836
+baseline · chamado repetido (b.exemplo),62,10.055099999590311
+baseline · chamado repetido (b.exemplo),63,10.154299998248462
+baseline · chamado repetido (b.exemplo),64,10.127100002137013
+baseline · chamado repetido (b.exemplo),65,10.059099997306475
+baseline · chamado repetido (b.exemplo),66,10.215900001639966
+baseline · chamado repetido (b.exemplo),67,10.05309999891324
+baseline · chamado repetido (b.exemplo),68,10.34060000165482
+baseline · chamado repetido (b.exemplo),69,10.207200000877492
+baseline · chamado repetido (b.exemplo),70,10.106699999596458
+baseline · chamado repetido (b.exemplo),71,10.091100000863662
+baseline · chamado repetido (b.exemplo),72,10.22960000045714
+baseline · chamado repetido (b.exemplo),73,10.16929999968852
+baseline · chamado repetido (b.exemplo),74,10.376899997936562
+baseline · chamado repetido (b.exemplo),75,10.225099998933729
+baseline · chamado repetido (b.exemplo),76,10.361500000726664
+baseline · chamado repetido (b.exemplo),77,10.375500001828186
+baseline · chamado repetido (b.exemplo),78,10.165700001380173
+baseline · chamado repetido (b.exemplo),79,10.2803000008862
+baseline · chamado repetido (b.exemplo),80,10.402299998531817
+baseline · chamado repetido (b.exemplo),81,10.100499999680324
+baseline · chamado repetido (b.exemplo),82,10.28510000105598
+baseline · chamado repetido (b.exemplo),83,10.713099996792153
+baseline · chamado repetido (b.exemplo),84,10.23450000138837
+baseline · chamado repetido (b.exemplo),85,10.093400000187103
+baseline · chamado repetido (b.exemplo),86,10.472600002685795
+baseline · chamado repetido (b.exemplo),87,10.132399998838082
+baseline · chamado repetido (b.exemplo),88,10.12550000086776
+baseline · chamado repetido (b.exemplo),89,10.117000001628185
+baseline · chamado repetido (b.exemplo),90,10.031500001787208
+baseline · chamado repetido (b.exemplo),91,10.056099999928847
+baseline · chamado repetido (b.exemplo),92,10.138300000107847
+baseline · chamado repetido (b.exemplo),93,10.09179999891785
+baseline · chamado repetido (b.exemplo),94,10.095099998579826
+baseline · chamado repetido (b.exemplo),95,10.093100001540734
+baseline · chamado repetido (b.exemplo),96,10.727500000939472
+baseline · chamado repetido (b.exemplo),97,10.475300001417054
+baseline · chamado repetido (b.exemplo),98,10.322999998606974
+baseline · chamado repetido (b.exemplo),99,10.130700000445358
+baseline · chamados variados (textos_teste),0,10.13519999833079
+baseline · chamados variados (textos_teste),1,9.412800001882715
+baseline · chamados variados (textos_teste),2,9.692999999970198
+baseline · chamados variados (textos_teste),3,6.267299999308307
+baseline · chamados variados (textos_teste),4,11.360799999238225
+baseline · chamados variados (textos_teste),5,9.245799999916926
+baseline · chamados variados (textos_teste),6,8.534500000678236
+baseline · chamados variados (textos_teste),7,7.8121000005921815
+baseline · chamados variados (textos_teste),8,9.855299998889677
+baseline · chamados variados (textos_teste),9,7.468100000551203
+baseline · chamados variados (textos_teste),10,9.065599999303231
+baseline · chamados variados (textos_teste),11,10.535999997955514
+baseline · chamados variados (textos_teste),12,9.47470000028261
+baseline · chamados variados (textos_teste),13,9.68279999869992
+baseline · chamados variados (textos_teste),14,9.136999997281237
+baseline · chamados variados (textos_teste),15,9.044700000231387
+baseline · chamados variados (textos_teste),16,8.752499998081475
+baseline · chamados variados (textos_teste),17,10.116199999174569
+baseline · chamados variados (textos_teste),18,9.751300000061747
+baseline · chamados variados (textos_teste),19,9.840899998380337
+baseline · chamados variados (textos_teste),20,9.583999999449588
+baseline · chamados variados (textos_teste),21,8.81669999944279
+baseline · chamados variados (textos_teste),22,8.31349999862141
+baseline · chamados variados (textos_teste),23,9.355999998660991
+baseline · chamados variados (textos_teste),24,10.636300001351628
+baseline · chamados variados (textos_teste),25,10.340299999370473
+baseline · chamados variados (textos_teste),26,8.36160000108066
+baseline · chamados variados (textos_teste),27,9.675799999968149
+baseline · chamados variados (textos_teste),28,7.169500000600237
+baseline · chamados variados (textos_teste),29,9.029000000737142
+baseline · chamados variados (textos_teste),30,8.897399999113986
+baseline · chamados variados (textos_teste),31,8.653400000184774
+baseline · chamados variados (textos_teste),32,9.562100000039209
+baseline · chamados variados (textos_teste),33,10.23449999775039
+baseline · chamados variados (textos_teste),34,9.848999998212093
+baseline · chamados variados (textos_teste),35,9.753800000908086
+baseline · chamados variados (textos_teste),36,10.142099999939092
+baseline · chamados variados (textos_teste),37,10.973500000545755
+baseline · chamados variados (textos_teste),38,9.953800003131619
+baseline · chamados variados (textos_teste),39,8.983800002170028
+baseline · chamados variados (textos_teste),40,6.543900002725422
+baseline · chamados variados (textos_teste),41,9.814999997615814
+baseline · chamados variados (textos_teste),42,7.636199999978999
+baseline · chamados variados (textos_teste),43,7.858799999667099
+baseline · chamados variados (textos_teste),44,9.832100000494393
+baseline · chamados variados (textos_teste),45,9.738000000652391
+baseline · chamados variados (textos_teste),46,9.34160000178963
+baseline · chamados variados (textos_teste),47,10.441400001582224
+baseline · chamados variados (textos_teste),48,10.663100001693238
+baseline · chamados variados (textos_teste),49,9.86880000345991
+baseline · chamados variados (textos_teste),50,8.174800001143012
+baseline · chamados variados (textos_teste),51,10.940200001641642
+baseline · chamados variados (textos_teste),52,6.520800001453608
+baseline · chamados variados (textos_teste),53,9.357800001453143
+baseline · chamados variados (textos_teste),54,9.21829999788315
+baseline · chamados variados (textos_teste),55,8.261700000730343
+baseline · chamados variados (textos_teste),56,7.9544000000169035
+baseline · chamados variados (textos_teste),57,7.86300000254414
+baseline · chamados variados (textos_teste),58,7.516900001064641
+baseline · chamados variados (textos_teste),59,8.166200001141988
+baseline · chamados variados (textos_teste),60,10.291399998095585
+baseline · chamados variados (textos_teste),61,10.49330000023474
+baseline · chamados variados (textos_teste),62,8.482299999741372
+baseline · chamados variados (textos_teste),63,7.263999999850057
+baseline · chamados variados (textos_teste),64,11.515500002133194
+baseline · chamados variados (textos_teste),65,10.774400001537288
+baseline · chamados variados (textos_teste),66,7.902800000010757
+baseline · chamados variados (textos_teste),67,10.077799997816328
+baseline · chamados variados (textos_teste),68,6.506500001705717
+baseline · chamados variados (textos_teste),69,8.99359999675653
+baseline · chamados variados (textos_teste),70,7.186499999079388
+baseline · chamados variados (textos_teste),71,11.315300002024742
+baseline · chamados variados (textos_teste),72,9.73359999989043
+baseline · chamados variados (textos_teste),73,7.202200002211612
+baseline · chamados variados (textos_teste),74,9.972500000003492
+baseline · chamados variados (textos_teste),75,11.134700002003228
+baseline · chamados variados (textos_teste),76,9.877699998469325
+baseline · chamados variados (textos_teste),77,10.16670000171871
+baseline · chamados variados (textos_teste),78,7.117799999832641
+baseline · chamados variados (textos_teste),79,6.894099999044556
+baseline · chamados variados (textos_teste),80,10.919600001216168
+baseline · chamados variados (textos_teste),81,7.115899999917019
+baseline · chamados variados (textos_teste),82,6.984100000408944
+baseline · chamados variados (textos_teste),83,6.489800001872936
+baseline · chamados variados (textos_teste),84,8.985600001324201
+baseline · chamados variados (textos_teste),85,8.066999998845858
+baseline · chamados variados (textos_teste),86,8.205099999031518
+baseline · chamados variados (textos_teste),87,8.786000002146466
+baseline · chamados variados (textos_teste),88,9.437299999262905
+baseline · chamados variados (textos_teste),89,9.48699999935343
+baseline · chamados variados (textos_teste),90,6.589900000108173
+baseline · chamados variados (textos_teste),91,9.554299998853821
+baseline · chamados variados (textos_teste),92,9.419599999091588
+baseline · chamados variados (textos_teste),93,9.543000000121538
+baseline · chamados variados (textos_teste),94,10.049999997136183
+baseline · chamados variados (textos_teste),95,9.435500000108732
+baseline · chamados variados (textos_teste),96,10.088799997902242
+baseline · chamados variados (textos_teste),97,9.583099999872502
+baseline · chamados variados (textos_teste),98,9.589999997842824
+baseline · chamados variados (textos_teste),99,9.90290000117966
+baseline · 800 chamados de teste,0,10.433100000227569
+baseline · 800 chamados de teste,1,9.475200000451878
+baseline · 800 chamados de teste,2,9.884600000077626
+baseline · 800 chamados de teste,3,6.3482999976258725
+baseline · 800 chamados de teste,4,11.130700000649085
+baseline · 800 chamados de teste,5,9.151099999144208
+baseline · 800 chamados de teste,6,8.559999998396961
+baseline · 800 chamados de teste,7,7.570499998109881
+baseline · 800 chamados de teste,8,9.69230000191601
+baseline · 800 chamados de teste,9,7.596200000989484
+baseline · 800 chamados de teste,10,8.779299998423085
+baseline · 800 chamados de teste,11,10.446700001921272
+baseline · 800 chamados de teste,12,9.475999999267515
+baseline · 800 chamados de teste,13,9.502700002485653
+baseline · 800 chamados de teste,14,9.010599998873658
+baseline · 800 chamados de teste,15,9.054399997694418
+baseline · 800 chamados de teste,16,8.691200000612298
+baseline · 800 chamados de teste,17,10.042799996881513
+baseline · 800 chamados de teste,18,9.789300002012169
+baseline · 800 chamados de teste,19,9.865499996521976
+baseline · 800 chamados de teste,20,9.624199999962002
+baseline · 800 chamados de teste,21,8.800999999948544
+baseline · 800 chamados de teste,22,8.468899999570567
+baseline · 800 chamados de teste,23,9.567799999786075
+baseline · 800 chamados de teste,24,10.969000002660323
+baseline · 800 chamados de teste,25,10.38949999929173
+baseline · 800 chamados de teste,26,8.625000002211891
+baseline · 800 chamados de teste,27,9.809600000153296
+baseline · 800 chamados de teste,28,7.063699998980155
+baseline · 800 chamados de teste,29,9.137900000496302
+baseline · 800 chamados de teste,30,8.911699998861877
+baseline · 800 chamados de teste,31,8.660100000270177
+baseline · 800 chamados de teste,32,9.592099999281345
+baseline · 800 chamados de teste,33,10.18119999935152
+baseline · 800 chamados de teste,34,10.005600001022685
+baseline · 800 chamados de teste,35,9.827499998209532
+baseline · 800 chamados de teste,36,10.145500000362517
+baseline · 800 chamados de teste,37,10.961799998767674
+baseline · 800 chamados de teste,38,10.026199997810181
+baseline · 800 chamados de teste,39,8.929300001909724
+baseline · 800 chamados de teste,40,6.5544999997655395
+baseline · 800 chamados de teste,41,9.752300000400282
+baseline · 800 chamados de teste,42,7.286799998837523
+baseline · 800 chamados de teste,43,7.540099999459926
+baseline · 800 chamados de teste,44,9.037799998623086
+baseline · 800 chamados de teste,45,8.975100001407554
+baseline · 800 chamados de teste,46,8.788099999947008
+baseline · 800 chamados de teste,47,9.701399998448323
+baseline · 800 chamados de teste,48,10.34300000173971
+baseline · 800 chamados de teste,49,9.663099997851532
+baseline · 800 chamados de teste,50,8.161000001564389
+baseline · 800 chamados de teste,51,10.732399998232722
+baseline · 800 chamados de teste,52,6.341800002701348
+baseline · 800 chamados de teste,53,9.150999998382758
+baseline · 800 chamados de teste,54,9.164099999907194
+baseline · 800 chamados de teste,55,8.13420000122278
+baseline · 800 chamados de teste,56,8.191600001737243
+baseline · 800 chamados de teste,57,7.926499998575309
+baseline · 800 chamados de teste,58,7.342500000959262
+baseline · 800 chamados de teste,59,7.590699999127537
+baseline · 800 chamados de teste,60,9.442999999009771
+baseline · 800 chamados de teste,61,9.260599999834085
+baseline · 800 chamados de teste,62,7.350900003075367
+baseline · 800 chamados de teste,63,6.679699999949662
+baseline · 800 chamados de teste,64,9.94610000270768
+baseline · 800 chamados de teste,65,10.31180000063614
+baseline · 800 chamados de teste,66,7.96249999984866
+baseline · 800 chamados de teste,67,10.026199997810181
+baseline · 800 chamados de teste,68,6.925600002432475
+baseline · 800 chamados de teste,69,9.59560000046622
+baseline · 800 chamados de teste,70,7.234500000777189
+baseline · 800 chamados de teste,71,11.430899998231325
+baseline · 800 chamados de teste,72,9.729400000651367
+baseline · 800 chamados de teste,73,7.215300000098068
+baseline · 800 chamados de teste,74,10.002600000007078
+baseline · 800 chamados de teste,75,10.932700002740603
+baseline · 800 chamados de teste,76,9.795700003451202
+baseline · 800 chamados de teste,77,10.004100000514882
+baseline · 800 chamados de teste,78,7.3998000007122755
+baseline · 800 chamados de teste,79,6.89780000175233
+baseline · 800 chamados de teste,80,10.83429999926011
+baseline · 800 chamados de teste,81,7.003300001088064
+baseline · 800 chamados de teste,82,6.936800000403309
+baseline · 800 chamados de teste,83,6.410600002709543
+baseline · 800 chamados de teste,84,8.914099998946767
+baseline · 800 chamados de teste,85,8.076400001300499
+baseline · 800 chamados de teste,86,8.135000000038417
+baseline · 800 chamados de teste,87,10.202500001469161
+baseline · 800 chamados de teste,88,12.880599999334663
+baseline · 800 chamados de teste,89,13.221400000475114
+baseline · 800 chamados de teste,90,8.805899997241795
+baseline · 800 chamados de teste,91,12.021399998047855
+baseline · 800 chamados de teste,92,12.56890000149724
+baseline · 800 chamados de teste,93,15.258600000379374
+baseline · 800 chamados de teste,94,12.419499998941319
+baseline · 800 chamados de teste,95,13.274299999466166
+baseline · 800 chamados de teste,96,10.939200001303107
+baseline · 800 chamados de teste,97,10.076099999423604
+baseline · 800 chamados de teste,98,9.935399997630157
+baseline · 800 chamados de teste,99,12.555100001918618
+baseline · 800 chamados de teste,100,13.172200000553858
+baseline · 800 chamados de teste,101,15.34469999751309
+baseline · 800 chamados de teste,102,10.711300001275958
+baseline · 800 chamados de teste,103,11.39830000101938
+baseline · 800 chamados de teste,104,11.169600002176594
+baseline · 800 chamados de teste,105,15.26910000029602
+baseline · 800 chamados de teste,106,14.604699998017168
+baseline · 800 chamados de teste,107,12.850999999500345
+baseline · 800 chamados de teste,108,11.607899999944493
+baseline · 800 chamados de teste,109,12.582100000145147
+baseline · 800 chamados de teste,110,12.478900000132853
+baseline · 800 chamados de teste,111,12.338900000031572
+baseline · 800 chamados de teste,112,10.366700000304263
+baseline · 800 chamados de teste,113,13.443100000586128
+baseline · 800 chamados de teste,114,14.862100000755163
+baseline · 800 chamados de teste,115,22.451000000728527
+baseline · 800 chamados de teste,116,18.908699999883538
+baseline · 800 chamados de teste,117,12.546199999633245
+baseline · 800 chamados de teste,118,11.087800001405412
+baseline · 800 chamados de teste,119,12.60550000006333
+baseline · 800 chamados de teste,120,14.088899999478599
+baseline · 800 chamados de teste,121,14.38630000120611
+baseline · 800 chamados de teste,122,49.75860000195098
+baseline · 800 chamados de teste,123,37.41939999963506
+baseline · 800 chamados de teste,124,18.826300001819618
+baseline · 800 chamados de teste,125,38.216699998883996
+baseline · 800 chamados de teste,126,30.316799999127397
+baseline · 800 chamados de teste,127,15.003500000602799
+baseline · 800 chamados de teste,128,16.5735999980825
+baseline · 800 chamados de teste,129,13.207399999373592
+baseline · 800 chamados de teste,130,11.5116000015405
+baseline · 800 chamados de teste,131,14.802899997448549
+baseline · 800 chamados de teste,132,14.067200001591118
+baseline · 800 chamados de teste,133,11.190799999894807
+baseline · 800 chamados de teste,134,15.96139999674051
+baseline · 800 chamados de teste,135,16.34379999813973
+baseline · 800 chamados de teste,136,10.680699997465126
+baseline · 800 chamados de teste,137,16.088100001070416
+baseline · 800 chamados de teste,138,14.452499999606516
+baseline · 800 chamados de teste,139,15.076199997565709
+baseline · 800 chamados de teste,140,19.206400000257418
+baseline · 800 chamados de teste,141,14.218399999663234
+baseline · 800 chamados de teste,142,11.886599997524172
+baseline · 800 chamados de teste,143,13.247999999293825
+baseline · 800 chamados de teste,144,13.468299999658484
+baseline · 800 chamados de teste,145,17.443900000216672
+baseline · 800 chamados de teste,146,17.65009999871836
+baseline · 800 chamados de teste,147,17.36240000172984
+baseline · 800 chamados de teste,148,15.08800000010524
+baseline · 800 chamados de teste,149,14.02349999989383
+baseline · 800 chamados de teste,150,10.951699998258846
+baseline · 800 chamados de teste,151,8.60350000220933
+baseline · 800 chamados de teste,152,8.515500001522014
+baseline · 800 chamados de teste,153,10.077599999931408
+baseline · 800 chamados de teste,154,9.135600001172861
+baseline · 800 chamados de teste,155,6.784599998354679
+baseline · 800 chamados de teste,156,9.654800000134856
+baseline · 800 chamados de teste,157,8.677400001033675
+baseline · 800 chamados de teste,158,10.228400002233684
+baseline · 800 chamados de teste,159,10.168100001465064
+baseline · 800 chamados de teste,160,6.997800002864096
+baseline · 800 chamados de teste,161,8.324800000991672
+baseline · 800 chamados de teste,162,11.351299999660114
+baseline · 800 chamados de teste,163,10.927400002401555
+baseline · 800 chamados de teste,164,11.21670000065933
+baseline · 800 chamados de teste,165,9.227399998053443
+baseline · 800 chamados de teste,166,10.666700000001583
+baseline · 800 chamados de teste,167,9.170799999992596
+baseline · 800 chamados de teste,168,9.790199997951277
+baseline · 800 chamados de teste,169,10.287199998856522
+baseline · 800 chamados de teste,170,9.928999999829102
+baseline · 800 chamados de teste,171,10.027299998910166
+baseline · 800 chamados de teste,172,8.181599998351885
+baseline · 800 chamados de teste,173,8.748299998842413
+baseline · 800 chamados de teste,174,6.576300002052449
+baseline · 800 chamados de teste,175,9.411499999259831
+baseline · 800 chamados de teste,176,10.959799998090602
+baseline · 800 chamados de teste,177,6.811300001572818
+baseline · 800 chamados de teste,178,11.014600000635255
+baseline · 800 chamados de teste,179,11.117999998532468
+baseline · 800 chamados de teste,180,9.51609999901848
+baseline · 800 chamados de teste,181,8.213600001909072
+baseline · 800 chamados de teste,182,8.195700000214856
+baseline · 800 chamados de teste,183,7.846699998481199
+baseline · 800 chamados de teste,184,9.544100001221523
+baseline · 800 chamados de teste,185,6.3865000010991935
+baseline · 800 chamados de teste,186,9.67559999844525
+baseline · 800 chamados de teste,187,7.988000001205364
+baseline · 800 chamados de teste,188,10.20530000096187
+baseline · 800 chamados de teste,189,10.428499997942708
+baseline · 800 chamados de teste,190,7.995300002221484
+baseline · 800 chamados de teste,191,9.765599999809638
+baseline · 800 chamados de teste,192,9.712899998703506
+baseline · 800 chamados de teste,193,8.997899996757042
+baseline · 800 chamados de teste,194,9.964699998818105
+baseline · 800 chamados de teste,195,8.323300000483869
+baseline · 800 chamados de teste,196,11.43900000170106
+baseline · 800 chamados de teste,197,9.248200000001816
+baseline · 800 chamados de teste,198,6.902499997522682
+baseline · 800 chamados de teste,199,9.56180000139284
+baseline · 800 chamados de teste,200,6.712200000038138
+baseline · 800 chamados de teste,201,7.117999997717561
+baseline · 800 chamados de teste,202,7.951800002047094
+baseline · 800 chamados de teste,203,7.937099999253405
+baseline · 800 chamados de teste,204,9.080899999389658
+baseline · 800 chamados de teste,205,8.713299997907598
+baseline · 800 chamados de teste,206,7.082600001012906
+baseline · 800 chamados de teste,207,6.788599999708822
+baseline · 800 chamados de teste,208,9.299599998485064
+baseline · 800 chamados de teste,209,8.95939999827533
+baseline · 800 chamados de teste,210,9.160600002360297
+baseline · 800 chamados de teste,211,9.872700000414625
+baseline · 800 chamados de teste,212,10.193400001298869
+baseline · 800 chamados de teste,213,9.70459999734885
+baseline · 800 chamados de teste,214,6.66070000079344
+baseline · 800 chamados de teste,215,10.406500001408858
+baseline · 800 chamados de teste,216,10.475800001586322
+baseline · 800 chamados de teste,217,7.972499999596039
+baseline · 800 chamados de teste,218,6.752400000550551
+baseline · 800 chamados de teste,219,9.703899999294663
+baseline · 800 chamados de teste,220,7.670300001336727
+baseline · 800 chamados de teste,221,9.906499999488005
+baseline · 800 chamados de teste,222,8.592099999077618
+baseline · 800 chamados de teste,223,9.122299998125527
+baseline · 800 chamados de teste,224,6.963499999983469
+baseline · 800 chamados de teste,225,10.855500000616303
+baseline · 800 chamados de teste,226,9.316499999840744
+baseline · 800 chamados de teste,227,11.277900001005037
+baseline · 800 chamados de teste,228,7.195299996965332
+baseline · 800 chamados de teste,229,11.007600001903484
+baseline · 800 chamados de teste,230,10.10110000061104
+baseline · 800 chamados de teste,231,9.43840000036289
+baseline · 800 chamados de teste,232,9.708900000987342
+baseline · 800 chamados de teste,233,8.503400000336114
+baseline · 800 chamados de teste,234,10.201000000961358
+baseline · 800 chamados de teste,235,8.66169999790145
+baseline · 800 chamados de teste,236,9.364800000184914
+baseline · 800 chamados de teste,237,9.023099999467377
+baseline · 800 chamados de teste,238,9.225600002537249
+baseline · 800 chamados de teste,239,10.015799998654984
+baseline · 800 chamados de teste,240,9.911600001942134
+baseline · 800 chamados de teste,241,10.696199999074452
+baseline · 800 chamados de teste,242,8.80210000104853
+baseline · 800 chamados de teste,243,12.134100001276238
+baseline · 800 chamados de teste,244,10.208000003331108
+baseline · 800 chamados de teste,245,9.5593000005465
+baseline · 800 chamados de teste,246,8.309799999551615
+baseline · 800 chamados de teste,247,9.160699999483768
+baseline · 800 chamados de teste,248,9.713100000226405
+baseline · 800 chamados de teste,249,7.983800001966301
+baseline · 800 chamados de teste,250,6.851400001323782
+baseline · 800 chamados de teste,251,6.6296999975747894
+baseline · 800 chamados de teste,252,7.629799998539966
+baseline · 800 chamados de teste,253,8.301099998789141
+baseline · 800 chamados de teste,254,11.106899997685105
+baseline · 800 chamados de teste,255,10.642700002790662
+baseline · 800 chamados de teste,256,8.21429999996326
+baseline · 800 chamados de teste,257,9.752300000400282
+baseline · 800 chamados de teste,258,10.206099999777507
+baseline · 800 chamados de teste,259,6.868699998449301
+baseline · 800 chamados de teste,260,11.147799999889685
+baseline · 800 chamados de teste,261,6.511499999760417
+baseline · 800 chamados de teste,262,9.263399999326793
+baseline · 800 chamados de teste,263,9.932500001013977
+baseline · 800 chamados de teste,264,9.402600000612438
+baseline · 800 chamados de teste,265,7.821499999408843
+baseline · 800 chamados de teste,266,7.116699998732656
+baseline · 800 chamados de teste,267,10.201900000538444
+baseline · 800 chamados de teste,268,8.829400001559407
+baseline · 800 chamados de teste,269,7.793900000251597
+baseline · 800 chamados de teste,270,10.781599998153979
+baseline · 800 chamados de teste,271,8.208899998862762
+baseline · 800 chamados de teste,272,10.33389999793144
+baseline · 800 chamados de teste,273,9.137400000327034
+baseline · 800 chamados de teste,274,9.800499999983003
+baseline · 800 chamados de teste,275,9.182400001009228
+baseline · 800 chamados de teste,276,8.514400000422029
+baseline · 800 chamados de teste,277,10.0166000011086
+baseline · 800 chamados de teste,278,11.781699999119155
+baseline · 800 chamados de teste,279,9.000199999718461
+baseline · 800 chamados de teste,280,10.301700000127312
+baseline · 800 chamados de teste,281,8.808800001133932
+baseline · 800 chamados de teste,282,9.69749999785563
+baseline · 800 chamados de teste,283,9.49630000104662
+baseline · 800 chamados de teste,284,6.81339999937336
+baseline · 800 chamados de teste,285,10.39169999785372
+baseline · 800 chamados de teste,286,7.769799998641247
+baseline · 800 chamados de teste,287,7.723700000497047
+baseline · 800 chamados de teste,288,7.11800000135554
+baseline · 800 chamados de teste,289,7.6652999996440485
+baseline · 800 chamados de teste,290,10.13510000120732
+baseline · 800 chamados de teste,291,7.951799998409115
+baseline · 800 chamados de teste,292,7.112499999493593
+baseline · 800 chamados de teste,293,9.204000001773238
+baseline · 800 chamados de teste,294,7.8504999983124435
+baseline · 800 chamados de teste,295,9.712400002172217
+baseline · 800 chamados de teste,296,9.940799998730654
+baseline · 800 chamados de teste,297,7.104000000254018
+baseline · 800 chamados de teste,298,9.301500002038665
+baseline · 800 chamados de teste,299,7.856499996705679
+baseline · 800 chamados de teste,300,10.502000000997214
+baseline · 800 chamados de teste,301,9.201600001688348
+baseline · 800 chamados de teste,302,9.73840000006021
+baseline · 800 chamados de teste,303,8.234199998696567
+baseline · 800 chamados de teste,304,8.1002000006265
+baseline · 800 chamados de teste,305,10.101899999426678
+baseline · 800 chamados de teste,306,6.785899997339584
+baseline · 800 chamados de teste,307,10.061699998914264
+baseline · 800 chamados de teste,308,10.189699998591095
+baseline · 800 chamados de teste,309,10.148899997147964
+baseline · 800 chamados de teste,310,9.597500000381842
+baseline · 800 chamados de teste,311,8.471899996948196
+baseline · 800 chamados de teste,312,8.771900000283495
+baseline · 800 chamados de teste,313,8.980500002508052
+baseline · 800 chamados de teste,314,9.336499999335501
+baseline · 800 chamados de teste,315,7.564699997601565
+baseline · 800 chamados de teste,316,10.935199999948964
+baseline · 800 chamados de teste,317,8.209699997678399
+baseline · 800 chamados de teste,318,10.16919999892707
+baseline · 800 chamados de teste,319,8.370600000489503
+baseline · 800 chamados de teste,320,9.654800000134856
+baseline · 800 chamados de teste,321,8.766599999944447
+baseline · 800 chamados de teste,322,6.705200001306366
+baseline · 800 chamados de teste,323,9.575799998856382
+baseline · 800 chamados de teste,324,9.469099997659214
+baseline · 800 chamados de teste,325,10.436300002766075
+baseline · 800 chamados de teste,326,7.875800001784228
+baseline · 800 chamados de teste,327,6.61240000044927
+baseline · 800 chamados de teste,328,9.39250000010361
+baseline · 800 chamados de teste,329,9.31499999933294
+baseline · 800 chamados de teste,330,9.083200002351077
+baseline · 800 chamados de teste,331,10.19820000146865
+baseline · 800 chamados de teste,332,8.637900002213428
+baseline · 800 chamados de teste,333,9.12899999821093
+baseline · 800 chamados de teste,334,8.143399998516543
+baseline · 800 chamados de teste,335,8.24550000106683
+baseline · 800 chamados de teste,336,7.764800000586547
+baseline · 800 chamados de teste,337,10.623300000588642
+baseline · 800 chamados de teste,338,9.160699999483768
+baseline · 800 chamados de teste,339,9.221000000252388
+baseline · 800 chamados de teste,340,9.132800001680152
+baseline · 800 chamados de teste,341,9.175400002277456
+baseline · 800 chamados de teste,342,8.499800002027769
+baseline · 800 chamados de teste,343,7.253200001287041
+baseline · 800 chamados de teste,344,10.548300000664312
+baseline · 800 chamados de teste,345,7.242200001201127
+baseline · 800 chamados de teste,346,6.870899997011293
+baseline · 800 chamados de teste,347,7.496700000046985
+baseline · 800 chamados de teste,348,7.854600000428036
+baseline · 800 chamados de teste,349,7.283999999344815
+baseline · 800 chamados de teste,350,9.968599999410799
+baseline · 800 chamados de teste,351,11.173899998539127
+baseline · 800 chamados de teste,352,10.865500000363681
+baseline · 800 chamados de teste,353,10.642000001098495
+baseline · 800 chamados de teste,354,8.224900000641355
+baseline · 800 chamados de teste,355,7.824299998901552
+baseline · 800 chamados de teste,356,10.813900000357535
+baseline · 800 chamados de teste,357,7.8891999983170535
+baseline · 800 chamados de teste,358,9.076999998796964
+baseline · 800 chamados de teste,359,9.518899998511188
+baseline · 800 chamados de teste,360,10.158900000533322
+baseline · 800 chamados de teste,361,9.826899997278815
+baseline · 800 chamados de teste,362,7.668300000659656
+baseline · 800 chamados de teste,363,9.916900002281182
+baseline · 800 chamados de teste,364,10.08180000280845
+baseline · 800 chamados de teste,365,7.359899998846231
+baseline · 800 chamados de teste,366,8.630699998320779
+baseline · 800 chamados de teste,367,9.861300000920892
+baseline · 800 chamados de teste,368,9.35590000153752
+baseline · 800 chamados de teste,369,9.947700000338955
+baseline · 800 chamados de teste,370,10.351100001571467
+baseline · 800 chamados de teste,371,8.124800002406118
+baseline · 800 chamados de teste,372,7.846000000427011
+baseline · 800 chamados de teste,373,10.379700001067249
+baseline · 800 chamados de teste,374,9.246799996617483
+baseline · 800 chamados de teste,375,8.740799999941373
+baseline · 800 chamados de teste,376,11.525099998834776
+baseline · 800 chamados de teste,377,8.432700000412297
+baseline · 800 chamados de teste,378,11.764700000640005
+baseline · 800 chamados de teste,379,9.071500000572996
+baseline · 800 chamados de teste,380,6.565600000612903
+baseline · 800 chamados de teste,381,8.45610000033048
+baseline · 800 chamados de teste,382,10.288000001310138
+baseline · 800 chamados de teste,383,7.5996000014129095
+baseline · 800 chamados de teste,384,8.640800002467586
+baseline · 800 chamados de teste,385,9.808200000406941
+baseline · 800 chamados de teste,386,9.831299998040777
+baseline · 800 chamados de teste,387,10.49319999947329
+baseline · 800 chamados de teste,388,8.65200000043842
+baseline · 800 chamados de teste,389,9.64399999793386
+baseline · 800 chamados de teste,390,10.562600000412203
+baseline · 800 chamados de teste,391,9.168499997031176
+baseline · 800 chamados de teste,392,9.933799999998882
+baseline · 800 chamados de teste,393,9.666899997682776
+baseline · 800 chamados de teste,394,10.582900002191309
+baseline · 800 chamados de teste,395,8.740600002056453
+baseline · 800 chamados de teste,396,8.25789999726112
+baseline · 800 chamados de teste,397,9.628200001316145
+baseline · 800 chamados de teste,398,7.046199996693758
+baseline · 800 chamados de teste,399,10.279199999786215
+baseline · 800 chamados de teste,400,9.418300000106683
+baseline · 800 chamados de teste,401,8.875899999111425
+baseline · 800 chamados de teste,402,11.040600002161227
+baseline · 800 chamados de teste,403,6.776400001399452
+baseline · 800 chamados de teste,404,9.564699998009019
+baseline · 800 chamados de teste,405,8.200699998269556
+baseline · 800 chamados de teste,406,6.592699999600882
+baseline · 800 chamados de teste,407,7.0911000002524815
+baseline · 800 chamados de teste,408,10.034700000687735
+baseline · 800 chamados de teste,409,8.749199998419499
+baseline · 800 chamados de teste,410,7.571299996925518
+baseline · 800 chamados de teste,411,8.070899999438552
+baseline · 800 chamados de teste,412,8.573600000090664
+baseline · 800 chamados de teste,413,8.784599998762133
+baseline · 800 chamados de teste,414,7.95510000170907
+baseline · 800 chamados de teste,415,8.598100001108833
+baseline · 800 chamados de teste,416,9.782900000573136
+baseline · 800 chamados de teste,417,10.2902999969956
+baseline · 800 chamados de teste,418,7.4495000008028
+baseline · 800 chamados de teste,419,9.561200000462122
+baseline · 800 chamados de teste,420,9.447500000533182
+baseline · 800 chamados de teste,421,9.41429999875254
+baseline · 800 chamados de teste,422,8.919100000639446
+baseline · 800 chamados de teste,423,8.864399998856243
+baseline · 800 chamados de teste,424,8.543900003132876
+baseline · 800 chamados de teste,425,7.529999998951098
+baseline · 800 chamados de teste,426,9.570499998517334
+baseline · 800 chamados de teste,427,9.275000000343425
+baseline · 800 chamados de teste,428,8.079200000793207
+baseline · 800 chamados de teste,429,9.770199998456519
+baseline · 800 chamados de teste,430,7.93820000035339
+baseline · 800 chamados de teste,431,7.351600001129555
+baseline · 800 chamados de teste,432,10.640399999829242
+baseline · 800 chamados de teste,433,11.417700003221398
+baseline · 800 chamados de teste,434,7.714999999734573
+baseline · 800 chamados de teste,435,10.50759999998263
+baseline · 800 chamados de teste,436,10.775999999168562
+baseline · 800 chamados de teste,437,7.2338999998464715
+baseline · 800 chamados de teste,438,11.104699999123113
+baseline · 800 chamados de teste,439,8.66880000103265
+baseline · 800 chamados de teste,440,9.400400002050446
+baseline · 800 chamados de teste,441,7.624900001246715
+baseline · 800 chamados de teste,442,7.8038999999989755
+baseline · 800 chamados de teste,443,10.418099998787511
+baseline · 800 chamados de teste,444,7.385699998849304
+baseline · 800 chamados de teste,445,7.659800001420081
+baseline · 800 chamados de teste,446,10.928900002909359
+baseline · 800 chamados de teste,447,8.027299998502713
+baseline · 800 chamados de teste,448,9.84029999744962
+baseline · 800 chamados de teste,449,10.678499998903135
+baseline · 800 chamados de teste,450,10.238899998512352
+baseline · 800 chamados de teste,451,9.8762000015995
+baseline · 800 chamados de teste,452,8.13420000122278
+baseline · 800 chamados de teste,453,9.644400000979658
+baseline · 800 chamados de teste,454,8.007299999007955
+baseline · 800 chamados de teste,455,8.000800000445452
+baseline · 800 chamados de teste,456,6.562499998835847
+baseline · 800 chamados de teste,457,7.039400003122864
+baseline · 800 chamados de teste,458,10.150400001293747
+baseline · 800 chamados de teste,459,7.46630000139703
+baseline · 800 chamados de teste,460,12.030300000333227
+baseline · 800 chamados de teste,461,9.9705000029644
+baseline · 800 chamados de teste,462,9.071700002095895
+baseline · 800 chamados de teste,463,9.082399999897461
+baseline · 800 chamados de teste,464,9.846000000834465
+baseline · 800 chamados de teste,465,6.925000001501758
+baseline · 800 chamados de teste,466,9.344699999928707
+baseline · 800 chamados de teste,467,10.313200000382494
+baseline · 800 chamados de teste,468,6.213899996510008
+baseline · 800 chamados de teste,469,10.883599999942817
+baseline · 800 chamados de teste,470,7.434600000124192
+baseline · 800 chamados de teste,471,7.656900001165923
+baseline · 800 chamados de teste,472,7.761700002447469
+baseline · 800 chamados de teste,473,7.293700000445824
+baseline · 800 chamados de teste,474,10.717399996792665
+baseline · 800 chamados de teste,475,10.740699999587378
+baseline · 800 chamados de teste,476,9.020699999382487
+baseline · 800 chamados de teste,477,7.070299998304108
+baseline · 800 chamados de teste,478,8.858299999701558
+baseline · 800 chamados de teste,479,10.562499999650754
+baseline · 800 chamados de teste,480,9.686899997177534
+baseline · 800 chamados de teste,481,7.649499999388354
+baseline · 800 chamados de teste,482,10.336899998947047
+baseline · 800 chamados de teste,483,8.797900001809467
+baseline · 800 chamados de teste,484,9.53020000088145
+baseline · 800 chamados de teste,485,8.351199998287484
+baseline · 800 chamados de teste,486,9.553800002322532
+baseline · 800 chamados de teste,487,11.087000002589775
+baseline · 800 chamados de teste,488,9.48219999918365
+baseline · 800 chamados de teste,489,8.171000001311768
+baseline · 800 chamados de teste,490,6.599399999686284
+baseline · 800 chamados de teste,491,7.218200000352226
+baseline · 800 chamados de teste,492,8.32309999896097
+baseline · 800 chamados de teste,493,9.597099997336045
+baseline · 800 chamados de teste,494,8.166300001903437
+baseline · 800 chamados de teste,495,9.609299999283394
+baseline · 800 chamados de teste,496,8.285600000817794
+baseline · 800 chamados de teste,497,7.99159999951371
+baseline · 800 chamados de teste,498,9.061799999471987
+baseline · 800 chamados de teste,499,9.199599997373298
+baseline · 800 chamados de teste,500,6.868100001156563
+baseline · 800 chamados de teste,501,9.890299999824492
+baseline · 800 chamados de teste,502,9.837000001425622
+baseline · 800 chamados de teste,503,10.819399998581503
+baseline · 800 chamados de teste,504,9.548800000629853
+baseline · 800 chamados de teste,505,10.571099999651778
+baseline · 800 chamados de teste,506,6.816899996920256
+baseline · 800 chamados de teste,507,11.508100000355626
+baseline · 800 chamados de teste,508,9.544599997752812
+baseline · 800 chamados de teste,509,9.717600001749815
+baseline · 800 chamados de teste,510,8.909299998776987
+baseline · 800 chamados de teste,511,9.405499997228617
+baseline · 800 chamados de teste,512,9.458900000026915
+baseline · 800 chamados de teste,513,10.2151999999478
+baseline · 800 chamados de teste,514,6.648200000199722
+baseline · 800 chamados de teste,515,7.894900001701899
+baseline · 800 chamados de teste,516,9.238800001185155
+baseline · 800 chamados de teste,517,9.391999999934342
+baseline · 800 chamados de teste,518,6.510699997306801
+baseline · 800 chamados de teste,519,8.23590000072727
+baseline · 800 chamados de teste,520,7.0747000027040485
+baseline · 800 chamados de teste,521,6.08020000072429
+baseline · 800 chamados de teste,522,9.616300001653144
+baseline · 800 chamados de teste,523,8.570100002543768
+baseline · 800 chamados de teste,524,7.131200000003446
+baseline · 800 chamados de teste,525,9.562300001562107
+baseline · 800 chamados de teste,526,9.592599999450613
+baseline · 800 chamados de teste,527,9.887700001854682
+baseline · 800 chamados de teste,528,6.8256000013207085
+baseline · 800 chamados de teste,529,9.2354999978852
+baseline · 800 chamados de teste,530,7.5527000008150935
+baseline · 800 chamados de teste,531,6.811900002503535
+baseline · 800 chamados de teste,532,7.593600003019674
+baseline · 800 chamados de teste,533,8.169100001396146
+baseline · 800 chamados de teste,534,10.223199999018107
+baseline · 800 chamados de teste,535,9.631099997932324
+baseline · 800 chamados de teste,536,10.240399999020156
+baseline · 800 chamados de teste,537,9.379399998579174
+baseline · 800 chamados de teste,538,10.137000001122942
+baseline · 800 chamados de teste,539,11.2650000010035
+baseline · 800 chamados de teste,540,10.89739999952144
+baseline · 800 chamados de teste,541,6.580999997822801
+baseline · 800 chamados de teste,542,9.013300001242897
+baseline · 800 chamados de teste,543,10.822699998243479
+baseline · 800 chamados de teste,544,9.273399999074172
+baseline · 800 chamados de teste,545,10.347200000978773
+baseline · 800 chamados de teste,546,10.382200001913588
+baseline · 800 chamados de teste,547,9.734800001751864
+baseline · 800 chamados de teste,548,9.263399999326793
+baseline · 800 chamados de teste,549,9.764300000824733
+baseline · 800 chamados de teste,550,8.995399999548681
+baseline · 800 chamados de teste,551,7.030199998553144
+baseline · 800 chamados de teste,552,9.586699998180848
+baseline · 800 chamados de teste,553,9.77219999913359
+baseline · 800 chamados de teste,554,8.18269999945187
+baseline · 800 chamados de teste,555,7.491500000469387
+baseline · 800 chamados de teste,556,7.327999999688473
+baseline · 800 chamados de teste,557,10.875100000703242
+baseline · 800 chamados de teste,558,6.518599999253638
+baseline · 800 chamados de teste,559,9.576699998433469
+baseline · 800 chamados de teste,560,8.24320000174339
+baseline · 800 chamados de teste,561,6.397299999662209
+baseline · 800 chamados de teste,562,10.153300001547905
+baseline · 800 chamados de teste,563,7.854200001020217
+baseline · 800 chamados de teste,564,10.584999999991851
+baseline · 800 chamados de teste,565,9.867400000075577
+baseline · 800 chamados de teste,566,10.883999999350635
+baseline · 800 chamados de teste,567,8.532799998647533
+baseline · 800 chamados de teste,568,8.733499998925254
+baseline · 800 chamados de teste,569,8.477300001686672
+baseline · 800 chamados de teste,570,6.595200000447221
+baseline · 800 chamados de teste,571,8.914600002754014
+baseline · 800 chamados de teste,572,7.905799997388385
+baseline · 800 chamados de teste,573,7.322699999349425
+baseline · 800 chamados de teste,574,8.77050000053714
+baseline · 800 chamados de teste,575,10.09419999900274
+baseline · 800 chamados de teste,576,8.239999999204883
+baseline · 800 chamados de teste,577,9.113399999478133
+baseline · 800 chamados de teste,578,9.652199998527067
+baseline · 800 chamados de teste,579,7.924300000013318
+baseline · 800 chamados de teste,580,8.226599999034079
+baseline · 800 chamados de teste,581,10.365300000557909
+baseline · 800 chamados de teste,582,8.456900002784096
+baseline · 800 chamados de teste,583,10.140499998669839
+baseline · 800 chamados de teste,584,8.754100002988707
+baseline · 800 chamados de teste,585,9.486900002229959
+baseline · 800 chamados de teste,586,10.228999999526422
+baseline · 800 chamados de teste,587,10.042400001111673
+baseline · 800 chamados de teste,588,10.261499999614898
+baseline · 800 chamados de teste,589,10.065599999506958
+baseline · 800 chamados de teste,590,8.658599999762373
+baseline · 800 chamados de teste,591,9.759399999893503
+baseline · 800 chamados de teste,592,9.839400001510512
+baseline · 800 chamados de teste,593,7.093499996699393
+baseline · 800 chamados de teste,594,8.097400001133792
+baseline · 800 chamados de teste,595,8.68359999731183
+baseline · 800 chamados de teste,596,8.000899997568922
+baseline · 800 chamados de teste,597,8.066200000030221
+baseline · 800 chamados de teste,598,10.537499998463318
+baseline · 800 chamados de teste,599,8.652600001369137
+baseline · 800 chamados de teste,600,9.707600002002437
+baseline · 800 chamados de teste,601,7.919300001958618
+baseline · 800 chamados de teste,602,6.939000002603279
+baseline · 800 chamados de teste,603,7.781799999065697
+baseline · 800 chamados de teste,604,7.945299999846611
+baseline · 800 chamados de teste,605,10.073800000100164
+baseline · 800 chamados de teste,606,9.86900000134483
+baseline · 800 chamados de teste,607,9.69980000081705
+baseline · 800 chamados de teste,608,9.98260000051232
+baseline · 800 chamados de teste,609,9.034900002006907
+baseline · 800 chamados de teste,610,8.868100001564017
+baseline · 800 chamados de teste,611,9.297099997638725
+baseline · 800 chamados de teste,612,8.23579999996582
+baseline · 800 chamados de teste,613,8.922999997594161
+baseline · 800 chamados de teste,614,9.499700001470046
+baseline · 800 chamados de teste,615,8.904399997845758
+baseline · 800 chamados de teste,616,10.6021999999939
+baseline · 800 chamados de teste,617,9.128700003202539
+baseline · 800 chamados de teste,618,9.500700001808582
+baseline · 800 chamados de teste,619,10.715000000345754
+baseline · 800 chamados de teste,620,11.038399999961257
+baseline · 800 chamados de teste,621,8.422800001426367
+baseline · 800 chamados de teste,622,9.417500001291046
+baseline · 800 chamados de teste,623,6.903000001329929
+baseline · 800 chamados de teste,624,9.494599999015918
+baseline · 800 chamados de teste,625,10.157900000194786
+baseline · 800 chamados de teste,626,9.810200001084013
+baseline · 800 chamados de teste,627,9.487700001045596
+baseline · 800 chamados de teste,628,6.766099999367725
+baseline · 800 chamados de teste,629,7.628199997270713
+baseline · 800 chamados de teste,630,6.627200000366429
+baseline · 800 chamados de teste,631,6.792000000132248
+baseline · 800 chamados de teste,632,10.592200000246521
+baseline · 800 chamados de teste,633,9.278199999243952
+baseline · 800 chamados de teste,634,9.881800000584917
+baseline · 800 chamados de teste,635,8.162600002833642
+baseline · 800 chamados de teste,636,9.570099999109516
+baseline · 800 chamados de teste,637,7.1017000009305775
+baseline · 800 chamados de teste,638,10.244599998259218
+baseline · 800 chamados de teste,639,6.713400001899572
+baseline · 800 chamados de teste,640,9.010500001750188
+baseline · 800 chamados de teste,641,7.623299999977462
+baseline · 800 chamados de teste,642,10.610700002871454
+baseline · 800 chamados de teste,643,11.022499998944113
+baseline · 800 chamados de teste,644,9.310900000855327
+baseline · 800 chamados de teste,645,9.8061000026064
+baseline · 800 chamados de teste,646,8.352799999556737
+baseline · 800 chamados de teste,647,6.822100000135833
+baseline · 800 chamados de teste,648,8.398999998462386
+baseline · 800 chamados de teste,649,7.853499999328051
+baseline · 800 chamados de teste,650,7.483500001399079
+baseline · 800 chamados de teste,651,10.17370000045048
+baseline · 800 chamados de teste,652,8.200000000215368
+baseline · 800 chamados de teste,653,6.463899997470435
+baseline · 800 chamados de teste,654,10.826599998836173
+baseline · 800 chamados de teste,655,6.914499997947132
+baseline · 800 chamados de teste,656,10.669399998732843
+baseline · 800 chamados de teste,657,7.973399999173125
+baseline · 800 chamados de teste,658,6.409899997379398
+baseline · 800 chamados de teste,659,9.3827999990026
+baseline · 800 chamados de teste,660,8.422899998549838
+baseline · 800 chamados de teste,661,7.757799998216797
+baseline · 800 chamados de teste,662,7.548499997938052
+baseline · 800 chamados de teste,663,10.716900000261376
+baseline · 800 chamados de teste,664,10.390600000391714
+baseline · 800 chamados de teste,665,8.994699997856515
+baseline · 800 chamados de teste,666,7.118900000932626
+baseline · 800 chamados de teste,667,6.261200000153622
+baseline · 800 chamados de teste,668,9.516599999187747
+baseline · 800 chamados de teste,669,7.97450000027311
+baseline · 800 chamados de teste,670,7.2791999991750345
+baseline · 800 chamados de teste,671,10.576200002105907
+baseline · 800 chamados de teste,672,8.303999999043299
+baseline · 800 chamados de teste,673,7.978900001035072
+baseline · 800 chamados de teste,674,6.57370000044466
+baseline · 800 chamados de teste,675,7.094399999914458
+baseline · 800 chamados de teste,676,10.635099999490194
+baseline · 800 chamados de teste,677,9.550800001306925
+baseline · 800 chamados de teste,678,8.422500002779998
+baseline · 800 chamados de teste,679,9.761100001924206
+baseline · 800 chamados de teste,680,7.156699997722171
+baseline · 800 chamados de teste,681,8.422800001426367
+baseline · 800 chamados de teste,682,10.571000002528308
+baseline · 800 chamados de teste,683,8.086199999524979
+baseline · 800 chamados de teste,684,9.455999999772757
+baseline · 800 chamados de teste,685,9.344400001282338
+baseline · 800 chamados de teste,686,8.452799997030525
+baseline · 800 chamados de teste,687,9.428599998500431
+baseline · 800 chamados de teste,688,9.887899999739602
+baseline · 800 chamados de teste,689,6.750799999281298
+baseline · 800 chamados de teste,690,7.5380999987828545
+baseline · 800 chamados de teste,691,8.878500000719214
+baseline · 800 chamados de teste,692,10.890800000197487
+baseline · 800 chamados de teste,693,8.493000001180917
+baseline · 800 chamados de teste,694,10.376800000813091
+baseline · 800 chamados de teste,695,8.696799999597715
+baseline · 800 chamados de teste,696,9.169300003122771
+baseline · 800 chamados de teste,697,10.3555999994569
+baseline · 800 chamados de teste,698,10.181699999520788
+baseline · 800 chamados de teste,699,10.5972000019392
+baseline · 800 chamados de teste,700,7.890600001701387
+baseline · 800 chamados de teste,701,8.703000003151828
+baseline · 800 chamados de teste,702,6.594300000870135
+baseline · 800 chamados de teste,703,10.765499999251915
+baseline · 800 chamados de teste,704,8.176999999705004
+baseline · 800 chamados de teste,705,9.47969999833731
+baseline · 800 chamados de teste,706,8.776499998930376
+baseline · 800 chamados de teste,707,11.55559999824618
+baseline · 800 chamados de teste,708,8.000499998161104
+baseline · 800 chamados de teste,709,7.953899999847636
+baseline · 800 chamados de teste,710,10.397800000646384
+baseline · 800 chamados de teste,711,6.862400001409696
+baseline · 800 chamados de teste,712,9.815199999138713
+baseline · 800 chamados de teste,713,9.175999999570195
+baseline · 800 chamados de teste,714,9.29329999780748
+baseline · 800 chamados de teste,715,7.771299999149051
+baseline · 800 chamados de teste,716,8.9786999997159
+baseline · 800 chamados de teste,717,9.773300000233576
+baseline · 800 chamados de teste,718,9.768400002940325
+baseline · 800 chamados de teste,719,6.511899999168236
+baseline · 800 chamados de teste,720,6.724700000631856
+baseline · 800 chamados de teste,721,8.0952000025718
+baseline · 800 chamados de teste,722,9.559099999023601
+baseline · 800 chamados de teste,723,7.6885999988007825
+baseline · 800 chamados de teste,724,10.598799999570474
+baseline · 800 chamados de teste,725,8.174099999450846
+baseline · 800 chamados de teste,726,8.94709999920451
+baseline · 800 chamados de teste,727,10.090700001455843
+baseline · 800 chamados de teste,728,9.20879999830504
+baseline · 800 chamados de teste,729,7.724800001597032
+baseline · 800 chamados de teste,730,9.023600003274623
+baseline · 800 chamados de teste,731,6.979100002354244
+baseline · 800 chamados de teste,732,10.149100002308842
+baseline · 800 chamados de teste,733,8.963100000983104
+baseline · 800 chamados de teste,734,9.630099997593788
+baseline · 800 chamados de teste,735,8.440999998128973
+baseline · 800 chamados de teste,736,7.254799998918315
+baseline · 800 chamados de teste,737,8.369899998797337
+baseline · 800 chamados de teste,738,7.491500000469387
+baseline · 800 chamados de teste,739,7.189200001448626
+baseline · 800 chamados de teste,740,9.44309999977122
+baseline · 800 chamados de teste,741,10.01180000093882
+baseline · 800 chamados de teste,742,7.9919999989215285
+baseline · 800 chamados de teste,743,9.3127000000095
+baseline · 800 chamados de teste,744,6.968300000153249
+baseline · 800 chamados de teste,745,9.11189999897033
+baseline · 800 chamados de teste,746,10.27079999767011
+baseline · 800 chamados de teste,747,7.315999999264022
+baseline · 800 chamados de teste,748,8.535099997970974
+baseline · 800 chamados de teste,749,10.386599999037571
+baseline · 800 chamados de teste,750,9.630299999116687
+baseline · 800 chamados de teste,751,6.70679999893764
+baseline · 800 chamados de teste,752,8.830300001136493
+baseline · 800 chamados de teste,753,7.953700001962716
+baseline · 800 chamados de teste,754,6.613199999264907
+baseline · 800 chamados de teste,755,7.840899997972883
+baseline · 800 chamados de teste,756,10.140999998839106
+baseline · 800 chamados de teste,757,8.069600000453647
+baseline · 800 chamados de teste,758,8.916900002077455
+baseline · 800 chamados de teste,759,9.245499997632578
+baseline · 800 chamados de teste,760,9.753400001500268
+baseline · 800 chamados de teste,761,8.88189999750466
+baseline · 800 chamados de teste,762,7.900399999925867
+baseline · 800 chamados de teste,763,10.407300000224495
+baseline · 800 chamados de teste,764,9.291200000006938
+baseline · 800 chamados de teste,765,9.548599999106955
+baseline · 800 chamados de teste,766,8.57209999958286
+baseline · 800 chamados de teste,767,6.398900000931462
+baseline · 800 chamados de teste,768,8.564799998566741
+baseline · 800 chamados de teste,769,9.31979999950272
+baseline · 800 chamados de teste,770,6.304099999397295
+baseline · 800 chamados de teste,771,10.688999998819781
+baseline · 800 chamados de teste,772,8.256799999799114
+baseline · 800 chamados de teste,773,6.814100001065526
+baseline · 800 chamados de teste,774,10.309600002074149
+baseline · 800 chamados de teste,775,8.108599999104626
+baseline · 800 chamados de teste,776,7.9303000020445324
+baseline · 800 chamados de teste,777,8.506500002113171
+baseline · 800 chamados de teste,778,6.481500000518281
+baseline · 800 chamados de teste,779,10.56320000134292
+baseline · 800 chamados de teste,780,10.36240000030375
+baseline · 800 chamados de teste,781,7.053099998302059
+baseline · 800 chamados de teste,782,8.054699999775039
+baseline · 800 chamados de teste,783,10.06019999840646
+baseline · 800 chamados de teste,784,9.714499999972759
+baseline · 800 chamados de teste,785,8.174000002327375
+baseline · 800 chamados de teste,786,10.306000000127824
+baseline · 800 chamados de teste,787,10.627899999235524
+baseline · 800 chamados de teste,788,9.335400001873495
+baseline · 800 chamados de teste,789,9.227100003045052
+baseline · 800 chamados de teste,790,10.308900000381982
+baseline · 800 chamados de teste,791,7.268299999850569
+baseline · 800 chamados de teste,792,6.704700001137098
+baseline · 800 chamados de teste,793,8.638100000098348
+baseline · 800 chamados de teste,794,10.742299997218652
+baseline · 800 chamados de teste,795,9.280099999159575
+baseline · 800 chamados de teste,796,9.456200001295656
+baseline · 800 chamados de teste,797,7.110900001862319
+baseline · 800 chamados de teste,798,7.755799997539725
+baseline · 800 chamados de teste,799,9.753400001500268
+serviço fim a fim (baseline),0,11.585299998841947
+serviço fim a fim (baseline),1,11.099199997261167
+serviço fim a fim (baseline),2,11.292300001514377
+serviço fim a fim (baseline),3,10.666899997886503
+serviço fim a fim (baseline),4,10.786499999085208
+serviço fim a fim (baseline),5,10.956499998428626
+serviço fim a fim (baseline),6,11.447599998064106
+serviço fim a fim (baseline),7,10.761000001366483
+serviço fim a fim (baseline),8,10.699399997974979
+serviço fim a fim (baseline),9,12.621099998796126
+serviço fim a fim (baseline),10,11.026500000298256
+serviço fim a fim (baseline),11,11.033300001145108
+serviço fim a fim (baseline),12,10.980300001392607
+serviço fim a fim (baseline),13,10.44710000132909
+serviço fim a fim (baseline),14,10.508999999728985
+serviço fim a fim (baseline),15,10.506400001759175
+serviço fim a fim (baseline),16,10.531199997785734
+serviço fim a fim (baseline),17,10.815999998158077
+serviço fim a fim (baseline),18,10.612800000671996
+serviço fim a fim (baseline),19,10.673899996618275
+serviço fim a fim (baseline),20,11.628399999608519
+serviço fim a fim (baseline),21,11.044599999877391
+serviço fim a fim (baseline),22,11.282499999651918
+serviço fim a fim (baseline),23,10.89230000070529
+serviço fim a fim (baseline),24,10.941399999865098
+serviço fim a fim (baseline),25,10.835699999006465
+serviço fim a fim (baseline),26,10.385800000221934
+serviço fim a fim (baseline),27,10.154200001124991
+serviço fim a fim (baseline),28,10.042000001703855
+serviço fim a fim (baseline),29,10.143600000446895
+serviço fim a fim (baseline),30,10.012299997470109
+serviço fim a fim (baseline),31,10.085999998409534
+serviço fim a fim (baseline),32,10.170800000196323
+serviço fim a fim (baseline),33,10.046399998827837
+serviço fim a fim (baseline),34,10.049799999251263
+serviço fim a fim (baseline),35,10.343599999032449
+serviço fim a fim (baseline),36,10.102999996888684
+serviço fim a fim (baseline),37,10.121200000867248
+serviço fim a fim (baseline),38,10.158599998248974
+serviço fim a fim (baseline),39,10.06039999992936
+serviço fim a fim (baseline),40,11.525300000357674
+serviço fim a fim (baseline),41,10.70629999958328
+serviço fim a fim (baseline),42,10.812099997565383
+serviço fim a fim (baseline),43,10.614599999826169
+serviço fim a fim (baseline),44,10.828700000274694
+serviço fim a fim (baseline),45,10.743800001364434
+serviço fim a fim (baseline),46,10.501900000235764
+serviço fim a fim (baseline),47,10.714699998061405
+serviço fim a fim (baseline),48,10.78100000086124
+serviço fim a fim (baseline),49,10.626600000250619
+serviço fim a fim (baseline),50,10.492099998373305
+serviço fim a fim (baseline),51,10.595399999147048
+serviço fim a fim (baseline),52,10.559599999396596
+serviço fim a fim (baseline),53,10.687899997719796
+serviço fim a fim (baseline),54,11.372500001016306
+serviço fim a fim (baseline),55,10.722600000008242
+serviço fim a fim (baseline),56,10.598400000162655
+serviço fim a fim (baseline),57,10.714599997299956
+serviço fim a fim (baseline),58,10.74960000187275
+serviço fim a fim (baseline),59,10.779699998238357
+serviço fim a fim (baseline),60,10.696199999074452
+serviço fim a fim (baseline),61,11.051199999201344
+serviço fim a fim (baseline),62,11.206499999389052
+serviço fim a fim (baseline),63,11.846599998534657
+serviço fim a fim (baseline),64,10.791699998662807
+serviço fim a fim (baseline),65,10.53190000311588
+serviço fim a fim (baseline),66,10.523899996769615
+serviço fim a fim (baseline),67,10.589500001515262
+serviço fim a fim (baseline),68,10.615499999403255
+serviço fim a fim (baseline),69,10.470099998201476
+serviço fim a fim (baseline),70,10.642999997799052
+serviço fim a fim (baseline),71,10.717799999838462
+serviço fim a fim (baseline),72,10.850499998923624
+serviço fim a fim (baseline),73,11.062699999456527
+serviço fim a fim (baseline),74,10.484200000064448
+serviço fim a fim (baseline),75,10.472899997694185
+serviço fim a fim (baseline),76,10.27790000080131
+serviço fim a fim (baseline),77,10.172199999942677
+serviço fim a fim (baseline),78,10.06520000009914
+serviço fim a fim (baseline),79,10.128900001291186
+serviço fim a fim (baseline),80,10.266500001307577
+serviço fim a fim (baseline),81,10.256900000968017
+serviço fim a fim (baseline),82,10.303800001565833
+serviço fim a fim (baseline),83,10.85139999850071
+serviço fim a fim (baseline),84,10.569000001851236
+serviço fim a fim (baseline),85,10.205700000369688
+serviço fim a fim (baseline),86,10.131700000783894
+serviço fim a fim (baseline),87,10.34559999970952
+serviço fim a fim (baseline),88,10.235199999442557
+serviço fim a fim (baseline),89,10.092699998494936
+serviço fim a fim (baseline),90,10.280899998178938
+serviço fim a fim (baseline),91,10.361299999203766
+serviço fim a fim (baseline),92,10.295600000972627
+serviço fim a fim (baseline),93,10.668599999917205
+serviço fim a fim (baseline),94,10.272600000462262
+serviço fim a fim (baseline),95,10.41129999794066
+serviço fim a fim (baseline),96,10.174799997912487
+serviço fim a fim (baseline),97,10.255400000460213
+serviço fim a fim (baseline),98,10.212900000624359
+serviço fim a fim (baseline),99,10.315699997590855
+só o pré-processamento,0,6.691899998259032
+só o pré-processamento,1,6.684399999357993
+só o pré-processamento,2,6.69940000079805
+só o pré-processamento,3,6.700699999782955
+só o pré-processamento,4,6.677299999864772
+só o pré-processamento,5,6.700599999021506
+só o pré-processamento,6,6.64370000231429
+só o pré-processamento,7,6.77939999877708
+só o pré-processamento,8,6.680700000288198
+só o pré-processamento,9,6.727200001478195
+só o pré-processamento,10,6.700900001305854
+só o pré-processamento,11,6.773799999791663
+só o pré-processamento,12,6.68980000045849
+só o pré-processamento,13,6.6874000003736
+só o pré-processamento,14,6.637999998929445
+só o pré-processamento,15,6.656399997154949
+só o pré-processamento,16,6.717399999615736
+só o pré-processamento,17,6.704100000206381
+só o pré-processamento,18,7.121599999663886
+só o pré-processamento,19,12.002700001175981
+só o pré-processamento,20,6.59069999892381
+só o pré-processamento,21,6.624100002227351
+só o pré-processamento,22,6.6217999992659315
+só o pré-processamento,23,6.631200001720572
+só o pré-processamento,24,6.655100001808023
+só o pré-processamento,25,6.597299998247763
+só o pré-processamento,26,6.604700000025332
+só o pré-processamento,27,6.586499999684747
+só o pré-processamento,28,6.61480000053416
+só o pré-processamento,29,6.611400000110734
+só o pré-processamento,30,6.604000001971144
+só o pré-processamento,31,6.629799998336239
+só o pré-processamento,32,6.600800003070617
+só o pré-processamento,33,6.631099997321144
+só o pré-processamento,34,6.581300000107149
+só o pré-processamento,35,6.622500000958098
+só o pré-processamento,36,6.6144000011263415
+só o pré-processamento,37,6.62450000163517
+só o pré-processamento,38,6.5977000012935605
+só o pré-processamento,39,7.4038000020664185
+só o pré-processamento,40,6.727399999363115
+só o pré-processamento,41,6.676500001049135
+só o pré-processamento,42,6.727699998009484
+só o pré-processamento,43,6.705499999952735
+só o pré-processamento,44,6.816400000388967
+só o pré-processamento,45,6.7400000007182825
+só o pré-processamento,46,6.7073999998683576
+só o pré-processamento,47,6.711800000630319
+só o pré-processamento,48,6.690800000797026
+só o pré-processamento,49,6.7106000024068635
+só o pré-processamento,50,6.676900000456953
+só o pré-processamento,51,6.687699999019969
+só o pré-processamento,52,6.777500002499437
+só o pré-processamento,53,6.855700001324294
+só o pré-processamento,54,6.795999997848412
+só o pré-processamento,55,6.7576999972516205
+só o pré-processamento,56,6.666799999948125
+só o pré-processamento,57,6.745099999534432
+só o pré-processamento,58,6.748499999957858
+só o pré-processamento,59,6.736100000125589
+só o pré-processamento,60,6.747700001142221
+só o pré-processamento,61,6.709500001306878
+só o pré-processamento,62,6.69220000054338
+só o pré-processamento,63,6.736399998771958
+só o pré-processamento,64,6.666000001132488
+só o pré-processamento,65,6.696600001305342
+só o pré-processamento,66,6.708900000376161
+só o pré-processamento,67,6.687700002657948
+só o pré-processamento,68,6.710400000883965
+só o pré-processamento,69,6.684500000119442
+só o pré-processamento,70,6.838900000730064
+só o pré-processamento,71,6.836600001406623
+só o pré-processamento,72,6.787399997847388
+só o pré-processamento,73,6.671499999356456
+só o pré-processamento,74,6.691499998851214
+só o pré-processamento,75,6.728200001816731
+só o pré-processamento,76,6.6890999987663236
+só o pré-processamento,77,6.702699996822048
+só o pré-processamento,78,6.713700000545941
+só o pré-processamento,79,6.903900000907015
+só o pré-processamento,80,6.68000000223401
+só o pré-processamento,81,6.658199999947101
+só o pré-processamento,82,6.679999998596031
+só o pré-processamento,83,6.646799996815389
+só o pré-processamento,84,6.651399999100249
+só o pré-processamento,85,6.615499998588348
+só o pré-processamento,86,6.659299997409107
+só o pré-processamento,87,6.627200000366429
+só o pré-processamento,88,6.640200001129415
+só o pré-processamento,89,6.631000000197673
+só o pré-processamento,90,6.617700000788318
+só o pré-processamento,91,6.60539999807952
+só o pré-processamento,92,6.581199999345699
+só o pré-processamento,93,6.672400002571521
+só o pré-processamento,94,6.58580000163056
+só o pré-processamento,95,6.606099999771686
+só o pré-processamento,96,6.5651000004436355
+só o pré-processamento,97,6.620000000111759
+só o pré-processamento,98,6.650300001638243
+só o pré-processamento,99,6.59549999909359
+só o modelo (modo treino),0,3.6801999995077495
+só o modelo (modo treino),1,4.0866999988793395
+só o modelo (modo treino),2,3.5354999999981374
+só o modelo (modo treino),3,3.3290999999735504
+só o modelo (modo treino),4,3.924900000129128
+só o modelo (modo treino),5,3.469999999651918
+só o modelo (modo treino),6,3.354399999807356
+só o modelo (modo treino),7,3.490299997793045
+só o modelo (modo treino),8,3.4248000010848045
+só o modelo (modo treino),9,3.332700001919875
+só o modelo (modo treino),10,3.8050000002840534
+só o modelo (modo treino),11,3.3670000011625234
+só o modelo (modo treino),12,3.4440999988873955
+só o modelo (modo treino),13,3.6943000013707206
+só o modelo (modo treino),14,3.4083999998983927
+só o modelo (modo treino),15,3.5158999999111984
+só o modelo (modo treino),16,3.4599999999045394
+só o modelo (modo treino),17,3.360499998962041
+só o modelo (modo treino),18,3.7158000013732817
+só o modelo (modo treino),19,3.5795000003417954
+só o modelo (modo treino),20,3.979000000981614
+só o modelo (modo treino),21,3.5228000015194993
+só o modelo (modo treino),22,3.9857000010670163
+só o modelo (modo treino),23,3.7795999996887986
+só o modelo (modo treino),24,4.199200000584824
+só o modelo (modo treino),25,4.050700001243968
+só o modelo (modo treino),26,3.5926999989897013
+só o modelo (modo treino),27,3.5129999996570405
+só o modelo (modo treino),28,3.379300000233343
+só o modelo (modo treino),29,3.281999997852836
+só o modelo (modo treino),30,3.596599999582395
+só o modelo (modo treino),31,3.4398999996483326
+só o modelo (modo treino),32,3.2579000035184436
+só o modelo (modo treino),33,3.542499998729909
+só o modelo (modo treino),34,3.265600000304403
+só o modelo (modo treino),35,3.2376999988628086
+só o modelo (modo treino),36,3.7075000000186265
+só o modelo (modo treino),37,3.393099999811966
+só o modelo (modo treino),38,3.478399998130044
+só o modelo (modo treino),39,3.6078999983146787
+só o modelo (modo treino),40,3.6428999992494937
+só o modelo (modo treino),41,3.304099998786114
+só o modelo (modo treino),42,3.3178000012412667
+só o modelo (modo treino),43,3.7236999996821396
+só o modelo (modo treino),44,3.309399999125162
+só o modelo (modo treino),45,3.3789000008255243
+só o modelo (modo treino),46,3.3684000009088777
+só o modelo (modo treino),47,3.4271000004082453
+só o modelo (modo treino),48,3.684400002384791
+só o modelo (modo treino),49,3.6136999988229945
+só o modelo (modo treino),50,3.2758999986981507
+só o modelo (modo treino),51,3.4219000008306466
+só o modelo (modo treino),52,3.653899999335408
+só o modelo (modo treino),53,3.365000000485452
+só o modelo (modo treino),54,3.535699997883057
+só o modelo (modo treino),55,3.4558000006654765
+só o modelo (modo treino),56,3.3545000005688053
+só o modelo (modo treino),57,3.6491999999270774
+só o modelo (modo treino),58,3.3808000007411465
+só o modelo (modo treino),59,3.291299999546027
+só o modelo (modo treino),60,3.7252000001899432
+só o modelo (modo treino),61,3.3107999988715164
+só o modelo (modo treino),62,3.545699997630436
+só o modelo (modo treino),63,3.349700000399025
+só o modelo (modo treino),64,3.2749999991210643
+só o modelo (modo treino),65,3.400999998120824
+só o modelo (modo treino),66,3.5544000020308886
+só o modelo (modo treino),67,3.4346000029472634
+só o modelo (modo treino),68,3.6392000001796987
+só o modelo (modo treino),69,3.471500000159722
+só o modelo (modo treino),70,3.3450000009906944
+só o modelo (modo treino),71,3.5177999998268206
+só o modelo (modo treino),72,3.2869999995455146
+só o modelo (modo treino),73,3.1565999997837935
+só o modelo (modo treino),74,3.2868000016605947
+só o modelo (modo treino),75,3.093100000114646
+só o modelo (modo treino),76,2.996999999595573
+só o modelo (modo treino),77,3.255600000557024
+só o modelo (modo treino),78,3.047599999263184
+só o modelo (modo treino),79,3.077800000028219
+só o modelo (modo treino),80,3.4120999989681877
+só o modelo (modo treino),81,3.192799998942064
+só o modelo (modo treino),82,3.1730000009702053
+só o modelo (modo treino),83,3.3531999979459215
+só o modelo (modo treino),84,3.046999998332467
+só o modelo (modo treino),85,2.9906999989179894
+só o modelo (modo treino),86,3.1309000005421694
+só o modelo (modo treino),87,3.1213000002026092
+só o modelo (modo treino),88,3.0764000002818648
+só o modelo (modo treino),89,3.023199999006465
+só o modelo (modo treino),90,3.086300002905773
+só o modelo (modo treino),91,3.0256999998528045
+só o modelo (modo treino),92,2.979699998832075
+só o modelo (modo treino),93,3.4258000014233403
+só o modelo (modo treino),94,3.1187000022327993
+só o modelo (modo treino),95,3.0119000002741814
+só o modelo (modo treino),96,3.3393999983672984
+só o modelo (modo treino),97,3.0821000000287313
+só o modelo (modo treino),98,3.096799999184441
+só o modelo (modo treino),99,3.1775999996170867
+pré · normalização (lower + regex),0,0.0743000018701423
+pré · normalização (lower + regex),1,0.07389999882434495
+pré · normalização (lower + regex),2,0.07329999789362773
+pré · normalização (lower + regex),3,0.07310000000870787
+pré · normalização (lower + regex),4,0.07310000000870787
+pré · normalização (lower + regex),5,0.07310000000870787
+pré · normalização (lower + regex),6,0.07280000136233866
+pré · normalização (lower + regex),7,0.07360000017797574
+pré · normalização (lower + regex),8,0.07279999772435986
+pré · normalização (lower + regex),9,0.07560000085504726
+pré · normalização (lower + regex),10,0.07339999865507707
+pré · normalização (lower + regex),11,0.07299999924725853
+pré · normalização (lower + regex),12,0.0731999971321784
+pré · normalização (lower + regex),13,0.07310000000870787
+pré · normalização (lower + regex),14,0.07280000136233866
+pré · normalização (lower + regex),15,0.07279999772435986
+pré · normalização (lower + regex),16,0.07310000000870787
+pré · normalização (lower + regex),17,0.07329999789362773
+pré · normalização (lower + regex),18,0.072900002123788
+pré · normalização (lower + regex),19,0.07310000000870787
+pré · normalização (lower + regex),20,0.07719999848632142
+pré · normalização (lower + regex),21,0.0746000005165115
+pré · normalização (lower + regex),22,0.07410000034724362
+pré · normalização (lower + regex),23,0.07439999899361283
+pré · normalização (lower + regex),24,0.07389999882434495
+pré · normalização (lower + regex),25,0.07429999823216349
+pré · normalização (lower + regex),26,0.0743000018701423
+pré · normalização (lower + regex),27,0.07389999882434495
+pré · normalização (lower + regex),28,0.07429999823216349
+pré · normalização (lower + regex),29,0.07410000034724362
+pré · normalização (lower + regex),30,0.07449999975506216
+pré · normalização (lower + regex),31,0.07410000034724362
+pré · normalização (lower + regex),32,0.07399999958579428
+pré · normalização (lower + regex),33,0.07410000034724362
+pré · normalização (lower + regex),34,0.07390000246232376
+pré · normalização (lower + regex),35,0.0774000000092201
+pré · normalização (lower + regex),36,0.07410000034724362
+pré · normalização (lower + regex),37,0.07379999806289561
+pré · normalização (lower + regex),38,0.0743000018701423
+pré · normalização (lower + regex),39,0.07410000034724362
+pré · normalização (lower + regex),40,0.07479999840143137
+pré · normalização (lower + regex),41,0.07619999814778566
+pré · normalização (lower + regex),42,0.07479999840143137
+pré · normalização (lower + regex),43,0.07410000034724362
+pré · normalização (lower + regex),44,0.07449999975506216
+pré · normalização (lower + regex),45,0.07440000263159163
+pré · normalização (lower + regex),46,0.07399999958579428
+pré · normalização (lower + regex),47,0.07410000034724362
+pré · normalização (lower + regex),48,0.07610000102431513
+pré · normalização (lower + regex),49,0.07400000322377309
+pré · normalização (lower + regex),50,0.07380000170087442
+pré · normalização (lower + regex),51,0.07399999958579428
+pré · normalização (lower + regex),52,0.07399999958579428
+pré · normalização (lower + regex),53,0.07380000170087442
+pré · normalização (lower + regex),54,0.07410000034724362
+pré · normalização (lower + regex),55,0.07410000034724362
+pré · normalização (lower + regex),56,0.07370000093942508
+pré · normalização (lower + regex),57,0.07390000246232376
+pré · normalização (lower + regex),58,0.07399999958579428
+pré · normalização (lower + regex),59,0.07360000017797574
+pré · normalização (lower + regex),60,0.07610000102431513
+pré · normalização (lower + regex),61,0.07470000127796084
+pré · normalização (lower + regex),62,0.07510000068577938
+pré · normalização (lower + regex),63,0.07420000110869296
+pré · normalização (lower + regex),64,0.07440000263159163
+pré · normalização (lower + regex),65,0.07470000127796084
+pré · normalização (lower + regex),66,0.07429999823216349
+pré · normalização (lower + regex),67,0.07620000178576447
+pré · normalização (lower + regex),68,0.07429999823216349
+pré · normalização (lower + regex),69,0.07439999899361283
+pré · normalização (lower + regex),70,0.07429999823216349
+pré · normalização (lower + regex),71,0.07420000110869296
+pré · normalização (lower + regex),72,0.07439999899361283
+pré · normalização (lower + regex),73,0.07429999823216349
+pré · normalização (lower + regex),74,0.07410000034724362
+pré · normalização (lower + regex),75,0.07420000110869296
+pré · normalização (lower + regex),76,0.07420000110869296
+pré · normalização (lower + regex),77,0.07389999882434495
+pré · normalização (lower + regex),78,0.07379999806289561
+pré · normalização (lower + regex),79,0.07390000246232376
+pré · normalização (lower + regex),80,0.07459999687853269
+pré · normalização (lower + regex),81,0.07499999992433004
+pré · normalização (lower + regex),82,0.07449999975506216
+pré · normalização (lower + regex),83,0.07470000127796084
+pré · normalização (lower + regex),84,0.07429999823216349
+pré · normalização (lower + regex),85,0.07620000178576447
+pré · normalização (lower + regex),86,0.07449999975506216
+pré · normalização (lower + regex),87,0.07410000034724362
+pré · normalização (lower + regex),88,0.07410000034724362
+pré · normalização (lower + regex),89,0.07399999958579428
+pré · normalização (lower + regex),90,0.07389999882434495
+pré · normalização (lower + regex),91,0.07389999882434495
+pré · normalização (lower + regex),92,0.07360000017797574
+pré · normalização (lower + regex),93,0.07380000170087442
+pré · normalização (lower + regex),94,0.07360000017797574
+pré · normalização (lower + regex),95,0.07399999958579428
+pré · normalização (lower + regex),96,0.07410000034724362
+pré · normalização (lower + regex),97,0.07360000017797574
+pré · normalização (lower + regex),98,0.07540000297012739
+pré · normalização (lower + regex),99,0.0732000007701572
+pré · filtro de stopwords (lista),0,0.39670000114711
+pré · filtro de stopwords (lista),1,0.3949999991164077
+pré · filtro de stopwords (lista),2,0.39649999962421134
+pré · filtro de stopwords (lista),3,0.3949999991164077
+pré · filtro de stopwords (lista),4,0.39480000123148784
+pré · filtro de stopwords (lista),5,0.39650000326219015
+pré · filtro de stopwords (lista),6,0.3947000004700385
+pré · filtro de stopwords (lista),7,0.3963000017392915
+pré · filtro de stopwords (lista),8,0.39459999970858917
+pré · filtro de stopwords (lista),9,0.39459999970858917
+pré · filtro de stopwords (lista),10,0.3986999981862027
+pré · filtro de stopwords (lista),11,0.39710000055492856
+pré · filtro de stopwords (lista),12,0.4000000008090865
+pré · filtro de stopwords (lista),13,0.3947000004700385
+pré · filtro de stopwords (lista),14,0.39489999835495837
+pré · filtro de stopwords (lista),15,0.39620000097784214
+pré · filtro de stopwords (lista),16,0.39479999759350903
+pré · filtro de stopwords (lista),17,0.3947000004700385
+pré · filtro de stopwords (lista),18,0.39629999810131267
+pré · filtro de stopwords (lista),19,0.3949000019929372
+pré · filtro de stopwords (lista),20,0.3969000026700087
+pré · filtro de stopwords (lista),21,0.4160999997111503
+pré · filtro de stopwords (lista),22,0.4011999990325421
+pré · filtro de stopwords (lista),23,0.40129999979399145
+pré · filtro de stopwords (lista),24,0.3961000002163928
+pré · filtro de stopwords (lista),25,0.39540000216220506
+pré · filtro de stopwords (lista),26,0.39679999827058055
+pré · filtro de stopwords (lista),27,0.3952000006393064
+pré · filtro de stopwords (lista),28,0.3966000003856607
+pré · filtro de stopwords (lista),29,0.3949999991164077
+pré · filtro de stopwords (lista),30,0.3963000017392915
+pré · filtro de stopwords (lista),31,0.3996999985247385
+pré · filtro de stopwords (lista),32,0.39739999920129776
+pré · filtro de stopwords (lista),33,0.39900000047055073
+pré · filtro de stopwords (lista),34,0.3978000022470951
+pré · filtro de stopwords (lista),35,0.39739999920129776
+pré · filtro de stopwords (lista),36,0.39909999759402126
+pré · filtro de stopwords (lista),37,0.39710000055492856
+pré · filtro de stopwords (lista),38,0.3968999990320299
+pré · filtro de stopwords (lista),39,0.3949999991164077
+pré · filtro de stopwords (lista),40,0.39590000233147293
+pré · filtro de stopwords (lista),41,0.3947000004700385
+pré · filtro de stopwords (lista),42,0.3966000003856607
+pré · filtro de stopwords (lista),43,0.3953000014007557
+pré · filtro de stopwords (lista),44,0.39649999962421134
+pré · filtro de stopwords (lista),45,0.39479999759350903
+pré · filtro de stopwords (lista),46,0.39509999987785704
+pré · filtro de stopwords (lista),47,0.3963000017392915
+pré · filtro de stopwords (lista),48,0.3950000027543865
+pré · filtro de stopwords (lista),49,0.3961000002163928
+pré · filtro de stopwords (lista),50,0.3947000004700385
+pré · filtro de stopwords (lista),51,0.3952999977627769
+pré · filtro de stopwords (lista),52,0.3964000025007408
+pré · filtro de stopwords (lista),53,0.396399998862762
+pré · filtro de stopwords (lista),54,0.3977999986091163
+pré · filtro de stopwords (lista),55,0.3949999991164077
+pré · filtro de stopwords (lista),56,0.39430000106221996
+pré · filtro de stopwords (lista),57,0.3961000002163928
+pré · filtro de stopwords (lista),58,0.39450000258511864
+pré · filtro de stopwords (lista),59,0.48380000225733966
+pré · filtro de stopwords (lista),60,0.39629999810131267
+pré · filtro de stopwords (lista),61,0.39539999852422625
+pré · filtro de stopwords (lista),62,0.3968999990320299
+pré · filtro de stopwords (lista),63,0.3947000004700385
+pré · filtro de stopwords (lista),64,0.39619999733986333
+pré · filtro de stopwords (lista),65,0.3949000019929372
+pré · filtro de stopwords (lista),66,0.3944000018236693
+pré · filtro de stopwords (lista),67,0.39649999962421134
+pré · filtro de stopwords (lista),68,0.3951999970013276
+pré · filtro de stopwords (lista),69,0.3961000002163928
+pré · filtro de stopwords (lista),70,0.39459999970858917
+pré · filtro de stopwords (lista),71,0.3947000004700385
+pré · filtro de stopwords (lista),72,0.3961000002163928
+pré · filtro de stopwords (lista),73,0.39449999894713983
+pré · filtro de stopwords (lista),74,0.39770000148564577
+pré · filtro de stopwords (lista),75,0.4215000008116476
+pré · filtro de stopwords (lista),76,0.4009000003861729
+pré · filtro de stopwords (lista),77,0.40019999869400635
+pré · filtro de stopwords (lista),78,0.39570000080857426
+pré · filtro de stopwords (lista),79,0.39659999674768187
+pré · filtro de stopwords (lista),80,0.3956000000471249
+pré · filtro de stopwords (lista),81,0.3978000022470951
+pré · filtro de stopwords (lista),82,0.39540000216220506
+pré · filtro de stopwords (lista),83,0.3955000029236544
+pré · filtro de stopwords (lista),84,0.3961000002163928
+pré · filtro de stopwords (lista),85,0.3956000000471249
+pré · filtro de stopwords (lista),86,0.39649999962421134
+pré · filtro de stopwords (lista),87,0.3952999977627769
+pré · filtro de stopwords (lista),88,0.39459999970858917
+pré · filtro de stopwords (lista),89,0.3966000003856607
+pré · filtro de stopwords (lista),90,0.3949000019929372
+pré · filtro de stopwords (lista),91,0.39619999733986333
+pré · filtro de stopwords (lista),92,0.3949999991164077
+pré · filtro de stopwords (lista),93,0.3947000004700385
+pré · filtro de stopwords (lista),94,0.39629999810131267
+pré · filtro de stopwords (lista),95,0.39480000123148784
+pré · filtro de stopwords (lista),96,0.410699998610653
+pré · filtro de stopwords (lista),97,0.4048999981023371
+pré · filtro de stopwords (lista),98,0.40440000157104805
+pré · filtro de stopwords (lista),99,0.3958000015700236
+pré · concatenação em laço,0,0.052500003221211955
+pré · concatenação em laço,1,0.050099999498343095
+pré · concatenação em laço,2,0.051399998483248055
+pré · concatenação em laço,3,0.05080000119050965
+pré · concatenação em laço,4,0.049700000090524554
+pré · concatenação em laço,5,0.049700000090524554
+pré · concatenação em laço,6,0.04940000144415535
+pré · concatenação em laço,7,0.0486999997519888
+pré · concatenação em laço,8,0.04819999958272092
+pré · concatenação em laço,9,0.04810000245925039
+pré · concatenação em laço,10,0.04879999687545933
+pré · concatenação em laço,11,0.04900000203633681
+pré · concatenação em laço,12,0.04909999915980734
+pré · concatenação em laço,13,0.04900000203633681
+pré · concatenação em laço,14,0.04900000203633681
+pré · concatenação em laço,15,0.04859999899053946
+pré · concatenação em laço,16,0.04830000034417026
+pré · concatenação em laço,17,0.05310000051395036
+pré · concatenação em laço,18,0.048999998398358
+pré · concatenação em laço,19,0.0486999997519888
+pré · concatenação em laço,20,0.05830000009154901
+pré · concatenação em laço,21,0.05499999679159373
+pré · concatenação em laço,22,0.0532000012753997
+pré · concatenação em laço,23,0.052999999752501026
+pré · concatenação em laço,24,0.053499999921768904
+pré · concatenação em laço,25,0.05329999839887023
+pré · concatenação em laço,26,0.051700000767596066
+pré · concatenação em laço,27,0.04940000144415535
+pré · concatenação em laço,28,0.04930000068270601
+pré · concatenação em laço,29,0.04949999856762588
+pré · concatenação em laço,30,0.048499998229090124
+pré · concatenação em laço,31,0.05030000102124177
+pré · concatenação em laço,32,0.049199999921256676
+pré · concatenação em laço,33,0.04909999915980734
+pré · concatenação em laço,34,0.049700000090524554
+pré · concatenação em laço,35,0.04860000262851827
+pré · concatenação em laço,36,0.04830000034417026
+pré · concatenação em laço,37,0.04769999941345304
+pré · concatenação em laço,38,0.047999998059822246
+pré · concatenação em laço,39,0.04930000068270601
+pré · concatenação em laço,40,0.05610000152955763
+pré · concatenação em laço,41,0.05410000085248612
+pré · concatenação em laço,42,0.0548999996681232
+pré · concatenação em laço,43,0.05370000144466758
+pré · concatenação em laço,44,0.052600000344682485
+pré · concatenação em laço,45,0.05199999941396527
+pré · concatenação em laço,46,0.05310000051395036
+pré · concatenação em laço,47,0.05120000059832819
+pré · concatenação em laço,48,0.0506999967910815
+pré · concatenação em laço,49,0.05329999839887023
+pré · concatenação em laço,50,0.05070000042906031
+pré · concatenação em laço,51,0.049199999921256676
+pré · concatenação em laço,52,0.04959999932907522
+pré · concatenação em laço,53,0.04950000220560469
+pré · concatenação em laço,54,0.048499998229090124
+pré · concatenação em laço,55,0.04909999915980734
+pré · concatenação em laço,56,0.04959999932907522
+pré · concatenação em laço,57,0.04949999856762588
+pré · concatenação em laço,58,0.05029999738326296
+pré · concatenação em laço,59,0.04900000203633681
+pré · concatenação em laço,60,0.052999999752501026
+pré · concatenação em laço,61,0.05319999763742089
+pré · concatenação em laço,62,0.051700000767596066
+pré · concatenação em laço,63,0.050999999075429514
+pré · concatenação em laço,64,0.05149999924469739
+pré · concatenação em laço,65,0.05100000271340832
+pré · concatenação em laço,66,0.050400001782691106
+pré · concatenação em laço,67,0.050199996621813625
+pré · concatenação em laço,68,0.04940000144415535
+pré · concatenação em laço,69,0.04820000322069973
+pré · concatenação em laço,70,0.04810000245925039
+pré · concatenação em laço,71,0.04770000305143185
+pré · concatenação em laço,72,0.05310000051395036
+pré · concatenação em laço,73,0.04909999915980734
+pré · concatenação em laço,74,0.04909999915980734
+pré · concatenação em laço,75,0.04930000068270601
+pré · concatenação em laço,76,0.04980000085197389
+pré · concatenação em laço,77,0.0486999997519888
+pré · concatenação em laço,78,0.04909999915980734
+pré · concatenação em laço,79,0.050499998906161636
+pré · concatenação em laço,80,0.05790000068373047
+pré · concatenação em laço,81,0.058499997976468876
+pré · concatenação em laço,82,0.055500000598840415
+pré · concatenação em laço,83,0.05339999916031957
+pré · concatenação em laço,84,0.05249999958323315
+pré · concatenação em laço,85,0.05240000245976262
+pré · concatenação em laço,86,0.05190000229049474
+pré · concatenação em laço,87,0.05109999983687885
+pré · concatenação em laço,88,0.05070000042906031
+pré · concatenação em laço,89,0.05059999966761097
+pré · concatenação em laço,90,0.04999999873689376
+pré · concatenação em laço,91,0.04930000068270601
+pré · concatenação em laço,92,0.048999998398358
+pré · concatenação em laço,93,0.049199999921256676
+pré · concatenação em laço,94,0.048899997636908665
+pré · concatenação em laço,95,0.050099999498343095
+pré · concatenação em laço,96,0.04909999915980734
+pré · concatenação em laço,97,0.04909999915980734
+pré · concatenação em laço,98,0.04930000068270601
+pré · concatenação em laço,99,0.049199999921256676
+pré · hash md5 dos n-gramas,0,5.679100002453197
+pré · hash md5 dos n-gramas,1,5.677199998899596
+pré · hash md5 dos n-gramas,2,5.720900000596885
+pré · hash md5 dos n-gramas,3,5.703900002117734
+pré · hash md5 dos n-gramas,4,5.69309999991674
+pré · hash md5 dos n-gramas,5,5.703499999071937
+pré · hash md5 dos n-gramas,6,5.7027000002563
+pré · hash md5 dos n-gramas,7,5.680199999915203
+pré · hash md5 dos n-gramas,8,5.717899999581277
+pré · hash md5 dos n-gramas,9,5.7120999990729615
+pré · hash md5 dos n-gramas,10,5.800999999337364
+pré · hash md5 dos n-gramas,11,5.696299998817267
+pré · hash md5 dos n-gramas,12,5.741799999668729
+pré · hash md5 dos n-gramas,13,5.884100002731429
+pré · hash md5 dos n-gramas,14,5.741100001614541
+pré · hash md5 dos n-gramas,15,5.774000001110835
+pré · hash md5 dos n-gramas,16,5.708900000172434
+pré · hash md5 dos n-gramas,17,5.700500001694309
+pré · hash md5 dos n-gramas,18,5.724900001951028
+pré · hash md5 dos n-gramas,19,5.678600002283929
+pré · hash md5 dos n-gramas,20,5.6827000007615425
+pré · hash md5 dos n-gramas,21,5.676400000083959
+pré · hash md5 dos n-gramas,22,5.675699998391792
+pré · hash md5 dos n-gramas,23,5.696799998986535
+pré · hash md5 dos n-gramas,24,5.655999997543404
+pré · hash md5 dos n-gramas,25,5.677399996784516
+pré · hash md5 dos n-gramas,26,5.973399998765672
+pré · hash md5 dos n-gramas,27,5.682099999830825
+pré · hash md5 dos n-gramas,28,5.687799999577692
+pré · hash md5 dos n-gramas,29,6.308700001682155
+pré · hash md5 dos n-gramas,30,5.657199999404838
+pré · hash md5 dos n-gramas,31,5.980100002489053
+pré · hash md5 dos n-gramas,32,5.658900001435541
+pré · hash md5 dos n-gramas,33,5.661999999574618
+pré · hash md5 dos n-gramas,34,5.929800001467811
+pré · hash md5 dos n-gramas,35,5.667400000675116
+pré · hash md5 dos n-gramas,36,5.659900001774076
+pré · hash md5 dos n-gramas,37,5.906499998673098
+pré · hash md5 dos n-gramas,38,5.68330000169226
+pré · hash md5 dos n-gramas,39,5.678600002283929
+pré · hash md5 dos n-gramas,40,5.670900001859991
+pré · hash md5 dos n-gramas,41,5.670599999575643
+pré · hash md5 dos n-gramas,42,5.703800001356285
+pré · hash md5 dos n-gramas,43,5.661999999574618
+pré · hash md5 dos n-gramas,44,5.711399997380795
+pré · hash md5 dos n-gramas,45,5.699900000763591
+pré · hash md5 dos n-gramas,46,5.680300000676652
+pré · hash md5 dos n-gramas,47,5.732199999329168
+pré · hash md5 dos n-gramas,48,5.664299998898059
+pré · hash md5 dos n-gramas,49,5.669399997714208
+pré · hash md5 dos n-gramas,50,5.6977999993250705
+pré · hash md5 dos n-gramas,51,5.685599997377722
+pré · hash md5 dos n-gramas,52,5.686900000000605
+pré · hash md5 dos n-gramas,53,5.699299999832874
+pré · hash md5 dos n-gramas,54,5.691200000001118
+pré · hash md5 dos n-gramas,55,5.715299997973489
+pré · hash md5 dos n-gramas,56,5.677499997545965
+pré · hash md5 dos n-gramas,57,5.674700001691235
+pré · hash md5 dos n-gramas,58,5.711800000426592
+pré · hash md5 dos n-gramas,59,5.641599997034064
+pré · hash md5 dos n-gramas,60,5.692899998393841
+pré · hash md5 dos n-gramas,61,5.680500002199551
+pré · hash md5 dos n-gramas,62,5.684200001269346
+pré · hash md5 dos n-gramas,63,5.686600001354236
+pré · hash md5 dos n-gramas,64,5.670399998052744
+pré · hash md5 dos n-gramas,65,5.692200000339653
+pré · hash md5 dos n-gramas,66,5.679099998815218
+pré · hash md5 dos n-gramas,67,5.703599999833386
+pré · hash md5 dos n-gramas,68,5.725600000005215
+pré · hash md5 dos n-gramas,69,5.664599997544428
+pré · hash md5 dos n-gramas,70,5.684600000677165
+pré · hash md5 dos n-gramas,71,5.753099998401012
+pré · hash md5 dos n-gramas,72,5.703799997718306
+pré · hash md5 dos n-gramas,73,5.67379999847617
+pré · hash md5 dos n-gramas,74,5.753499997808831
+pré · hash md5 dos n-gramas,75,5.672300001606345
+pré · hash md5 dos n-gramas,76,5.660999999236083
+pré · hash md5 dos n-gramas,77,5.685199997969903
+pré · hash md5 dos n-gramas,78,5.685300002369331
+pré · hash md5 dos n-gramas,79,5.6920000024547335
+pré · hash md5 dos n-gramas,80,5.689499997970415
+pré · hash md5 dos n-gramas,81,5.702099999325583
+pré · hash md5 dos n-gramas,82,5.687600001692772
+pré · hash md5 dos n-gramas,83,5.6733999990683515
+pré · hash md5 dos n-gramas,84,5.698000000847969
+pré · hash md5 dos n-gramas,85,5.6917000001703855
+pré · hash md5 dos n-gramas,86,5.690800000593299
+pré · hash md5 dos n-gramas,87,5.718399999750545
+pré · hash md5 dos n-gramas,88,5.693500002962537
+pré · hash md5 dos n-gramas,89,5.689599998731865
+pré · hash md5 dos n-gramas,90,5.72689999899012
+pré · hash md5 dos n-gramas,91,5.721599998651072
+pré · hash md5 dos n-gramas,92,5.72689999899012
+pré · hash md5 dos n-gramas,93,5.689699999493314
+pré · hash md5 dos n-gramas,94,5.667400000675116
+pré · hash md5 dos n-gramas,95,9.318399999756366
+pré · hash md5 dos n-gramas,96,6.939200000488199
+pré · hash md5 dos n-gramas,97,5.748699997639051
+pré · hash md5 dos n-gramas,98,5.689099998562597
+pré · hash md5 dos n-gramas,99,5.674299998645438
+pré · norma em Python,0,0.2590000003692694
+pré · norma em Python,1,0.25830000231508166
+pré · norma em Python,2,0.25649999952293
+pré · norma em Python,3,0.2563999987614807
+pré · norma em Python,4,0.25610000011511147
+pré · norma em Python,5,0.2578999992692843
+pré · norma em Python,6,0.2566999974078499
+pré · norma em Python,7,0.258100000792183
+pré · norma em Python,8,0.2571000004536472
+pré · norma em Python,9,0.25939999977708794
+pré · norma em Python,10,0.2583999994385522
+pré · norma em Python,11,0.2572999983385671
+pré · norma em Python,12,0.25689999893074855
+pré · norma em Python,13,0.265499998931773
+pré · norma em Python,14,0.2581999979156535
+pré · norma em Python,15,0.25770000138436444
+pré · norma em Python,16,0.2572999983385671
+pré · norma em Python,17,0.2600999978312757
+pré · norma em Python,18,0.2573000019765459
+pré · norma em Python,19,0.25720000121509656
+pré · norma em Python,20,0.30920000062906183
+pré · norma em Python,21,0.2596000012999866
+pré · norma em Python,22,0.2554000020609237
+pré · norma em Python,23,0.25860000096145086
+pré · norma em Python,24,0.25579999783076346
+pré · norma em Python,25,0.2542000001994893
+pré · norma em Python,26,0.2530999990995042
+pré · norma em Python,27,0.25719999757711776
+pré · norma em Python,28,0.25520000053802505
+pré · norma em Python,29,0.25379999715369195
+pré · norma em Python,30,0.25459999960730784
+pré · norma em Python,31,0.2620999985083472
+pré · norma em Python,32,0.25380000079167075
+pré · norma em Python,33,0.25380000079167075
+pré · norma em Python,34,0.25520000053802505
+pré · norma em Python,35,0.2558999985922128
+pré · norma em Python,36,0.25319999986095354
+pré · norma em Python,37,0.2545000024838373
+pré · norma em Python,38,0.2538999979151413
+pré · norma em Python,39,0.2578999992692843
+pré · norma em Python,40,0.25599999935366213
+pré · norma em Python,41,0.2548000011302065
+pré · norma em Python,42,0.2539000015531201
+pré · norma em Python,43,0.2556999970693141
+pré · norma em Python,44,0.25599999935366213
+pré · norma em Python,45,0.25409999943803996
+pré · norma em Python,46,0.25379999715369195
+pré · norma em Python,47,0.2544999988458585
+pré · norma em Python,48,0.2567000010458287
+pré · norma em Python,49,0.2539000015531201
+pré · norma em Python,50,0.2539999986765906
+pré · norma em Python,51,0.25349999850732274
+pré · norma em Python,52,0.2583999994385522
+pré · norma em Python,53,0.25430000096093863
+pré · norma em Python,54,0.25459999960730784
+pré · norma em Python,55,0.2644000014697667
+pré · norma em Python,56,0.25430000096093863
+pré · norma em Python,57,0.2542999973229598
+pré · norma em Python,58,0.2550000026531052
+pré · norma em Python,59,0.2573000019765459
+pré · norma em Python,60,0.25459999960730784
+pré · norma em Python,61,0.2549999990151264
+pré · norma em Python,62,0.2547999974922277
+pré · norma em Python,63,0.25889999960782006
+pré · norma em Python,64,0.2547000003687572
+pré · norma em Python,65,0.2550999997765757
+pré · norma em Python,66,0.2569999996921979
+pré · norma em Python,67,0.2544999988458585
+pré · norma em Python,68,0.2559000022301916
+pré · norma em Python,69,0.2536000029067509
+pré · norma em Python,70,0.25580000146874227
+pré · norma em Python,71,0.2555999999458436
+pré · norma em Python,72,0.2549999990151264
+pré · norma em Python,73,0.2542000001994893
+pré · norma em Python,74,0.25720000121509656
+pré · norma em Python,75,0.25600000299164094
+pré · norma em Python,76,0.2564000023994595
+pré · norma em Python,77,0.25599999935366213
+pré · norma em Python,78,0.2639999984239694
+pré · norma em Python,79,0.25520000053802505
+pré · norma em Python,80,0.25610000011511147
+pré · norma em Python,81,0.2553000012994744
+pré · norma em Python,82,0.28759999986505136
+pré · norma em Python,83,0.2576000006229151
+pré · norma em Python,84,0.25489999825367704
+pré · norma em Python,85,0.25520000053802505
+pré · norma em Python,86,0.2592000018921681
+pré · norma em Python,87,0.2565000031609088
+pré · norma em Python,88,0.2555999999458436
+pré · norma em Python,89,0.25519999690004624
+pré · norma em Python,90,0.2572999983385671
+pré · norma em Python,91,0.2530000019760337
+pré · norma em Python,92,0.25380000079167075
+pré · norma em Python,93,0.256800001807278
+pré · norma em Python,94,0.2548000011302065
+pré · norma em Python,95,0.25439999808440916
+pré · norma em Python,96,0.2535999992687721
+pré · norma em Python,97,0.25649999952293
+pré · norma em Python,98,0.25600000299164094
+pré · norma em Python,99,0.25570000070729293
+fim a fim (baseline),0,10.093599998072023
+fim a fim (baseline),1,10.032600002887193
+fim a fim (baseline),2,10.068600000522565
+fim a fim (baseline),3,10.018699998909142
+fim a fim (baseline),4,9.98480000271229
+fim a fim (baseline),5,10.003299998061266
+fim a fim (baseline),6,9.95370000237017
+fim a fim (baseline),7,9.994500000175321
+fim a fim (baseline),8,10.051100001874147
+fim a fim (baseline),9,10.153100000025006
+fim a fim (baseline),10,10.104300003149547
+fim a fim (baseline),11,10.010000001784647
+fim a fim (baseline),12,10.949899999104673
+fim a fim (baseline),13,10.712499999499414
+fim a fim (baseline),14,10.516100002860185
+fim a fim (baseline),15,10.367899998527719
+fim a fim (baseline),16,10.561800001596566
+fim a fim (baseline),17,10.140300000784919
+fim a fim (baseline),18,10.049500000604894
+fim a fim (baseline),19,10.06049999705283
+fim a fim (baseline),20,10.041599998658057
+fim a fim (baseline),21,10.118099999090191
+fim a fim (baseline),22,10.007699998823227
+fim a fim (baseline),23,10.058399999252288
+fim a fim (baseline),24,9.95139999940875
+fim a fim (baseline),25,10.03130000026431
+fim a fim (baseline),26,10.077499999169959
+fim a fim (baseline),27,10.037000000011176
+fim a fim (baseline),28,10.022599999501836
+fim a fim (baseline),29,10.13260000036098
+fim a fim (baseline),30,10.031699999672128
+fim a fim (baseline),31,9.988599998905556
+fim a fim (baseline),32,9.967699999833712
+fim a fim (baseline),33,10.095199999341276
+fim a fim (baseline),34,10.091299998748582
+fim a fim (baseline),35,10.34319999962463
+fim a fim (baseline),36,10.22480000028736
+fim a fim (baseline),37,10.13999999850057
+fim a fim (baseline),38,9.997799999837298
+fim a fim (baseline),39,10.029400000348687
+fim a fim (baseline),40,10.018199998739874
+fim a fim (baseline),41,10.133100000530249
+fim a fim (baseline),42,10.144600000785431
+fim a fim (baseline),43,10.078200000862125
+fim a fim (baseline),44,10.208300001977477
+fim a fim (baseline),45,10.267500001646113
+fim a fim (baseline),46,10.091100000863662
+fim a fim (baseline),47,10.39160000073025
+fim a fim (baseline),48,10.236200003419071
+fim a fim (baseline),49,10.078600000269944
+fim a fim (baseline),50,10.755699997389456
+fim a fim (baseline),51,10.802400000102352
+fim a fim (baseline),52,10.228899998764973
+fim a fim (baseline),53,10.333800000807969
+fim a fim (baseline),54,10.14519999807817
+fim a fim (baseline),55,10.757899999589426
+fim a fim (baseline),56,11.817799997515976
+fim a fim (baseline),57,10.80050000018673
+fim a fim (baseline),58,10.876600001211045
+fim a fim (baseline),59,11.090699998021591
+fim a fim (baseline),60,10.124399999767775
+fim a fim (baseline),61,10.175400002481183
+fim a fim (baseline),62,10.018600001785671
+fim a fim (baseline),63,9.995399999752408
+fim a fim (baseline),64,9.991399998398265
+fim a fim (baseline),65,10.364100002334453
+fim a fim (baseline),66,10.218600000371225
+fim a fim (baseline),67,10.216099999524886
+fim a fim (baseline),68,10.690300001442665
+fim a fim (baseline),69,10.55649999761954
+fim a fim (baseline),70,10.254100001475308
+fim a fim (baseline),71,10.071599997900194
+fim a fim (baseline),72,10.250900002574781
+fim a fim (baseline),73,10.492599998542573
+fim a fim (baseline),74,10.116999997990206
+fim a fim (baseline),75,10.042400001111673
+fim a fim (baseline),76,10.09419999900274
+fim a fim (baseline),77,10.008300003391923
+fim a fim (baseline),78,10.068399998999666
+fim a fim (baseline),79,10.34310000250116
+fim a fim (baseline),80,10.067299997899681
+fim a fim (baseline),81,10.399300001154188
+fim a fim (baseline),82,10.136699998838594
+fim a fim (baseline),83,9.998700003052363
+fim a fim (baseline),84,10.03359999958775
+fim a fim (baseline),85,10.179700002481695
+fim a fim (baseline),86,10.238099999696715
+fim a fim (baseline),87,10.830399998667417
+fim a fim (baseline),88,10.76669999747537
+fim a fim (baseline),89,10.827500002051238
+fim a fim (baseline),90,11.152199997013668
+fim a fim (baseline),91,10.560099999565864
+fim a fim (baseline),92,10.32629999826895
+fim a fim (baseline),93,10.151799997402122
+fim a fim (baseline),94,10.026600000855979
+fim a fim (baseline),95,10.015600000770064
+fim a fim (baseline),96,10.065999998914776
+fim a fim (baseline),97,10.010700003476813
+fim a fim (baseline),98,10.002600000007078
+fim a fim (baseline),99,10.172500002227025
+fim a fim SEM pré-processamento,0,3.4487000011722557
+fim a fim SEM pré-processamento,1,4.536099997494603
+fim a fim SEM pré-processamento,2,5.462200002511963
+fim a fim SEM pré-processamento,3,4.135799998039147
+fim a fim SEM pré-processamento,4,3.99459999971441
+fim a fim SEM pré-processamento,5,3.782100000535138
+fim a fim SEM pré-processamento,6,4.041600001073675
+fim a fim SEM pré-processamento,7,4.314999998314306
+fim a fim SEM pré-processamento,8,6.677000001218403
+fim a fim SEM pré-processamento,9,5.223000000114553
+fim a fim SEM pré-processamento,10,4.404199997225078
+fim a fim SEM pré-processamento,11,3.973500002757646
+fim a fim SEM pré-processamento,12,3.4606000008352567
+fim a fim SEM pré-processamento,13,3.380699999979697
+fim a fim SEM pré-processamento,14,3.358099998877151
+fim a fim SEM pré-processamento,15,3.3184999992954545
+fim a fim SEM pré-processamento,16,3.281000001152279
+fim a fim SEM pré-processamento,17,3.3561999989615288
+fim a fim SEM pré-processamento,18,3.280500000983011
+fim a fim SEM pré-processamento,19,3.3093000020016916
+fim a fim SEM pré-processamento,20,3.2710000014049
+fim a fim SEM pré-processamento,21,3.2946999999694526
+fim a fim SEM pré-processamento,22,3.2126000005519018
+fim a fim SEM pré-processamento,23,3.2384999976784457
+fim a fim SEM pré-processamento,24,3.4142000004067086
+fim a fim SEM pré-processamento,25,3.337999998620944
+fim a fim SEM pré-processamento,26,3.3303999989584554
+fim a fim SEM pré-processamento,27,3.2915000010689255
+fim a fim SEM pré-processamento,28,3.2500999986950774
+fim a fim SEM pré-processamento,29,3.236699998524273
+fim a fim SEM pré-processamento,30,3.4534000005805865
+fim a fim SEM pré-processamento,31,3.4417999995639548
+fim a fim SEM pré-processamento,32,3.4142000004067086
+fim a fim SEM pré-processamento,33,3.344900000229245
+fim a fim SEM pré-processamento,34,3.2079999982670415
+fim a fim SEM pré-processamento,35,3.292099998361664
+fim a fim SEM pré-processamento,36,3.2328999986930285
+fim a fim SEM pré-processamento,37,3.2500999986950774
+fim a fim SEM pré-processamento,38,3.3222000020032283
+fim a fim SEM pré-processamento,39,3.40420000065933
+fim a fim SEM pré-processamento,40,3.304400001070462
+fim a fim SEM pré-processamento,41,3.2272000025841407
+fim a fim SEM pré-processamento,42,3.1653000005462673
+fim a fim SEM pré-processamento,43,3.528000001097098
+fim a fim SEM pré-processamento,44,3.224799998861272
+fim a fim SEM pré-processamento,45,3.1646000024920795
+fim a fim SEM pré-processamento,46,3.4408999999868684
+fim a fim SEM pré-processamento,47,3.2248999996227212
+fim a fim SEM pré-processamento,48,3.9864999998826534
+fim a fim SEM pré-processamento,49,3.879100000631297
+fim a fim SEM pré-processamento,50,3.386500000488013
+fim a fim SEM pré-processamento,51,3.8318000006256625
+fim a fim SEM pré-processamento,52,3.7352999970607925
+fim a fim SEM pré-processamento,53,3.7771999996039085
+fim a fim SEM pré-processamento,54,3.9227000015671365
+fim a fim SEM pré-processamento,55,3.7052000006951857
+fim a fim SEM pré-processamento,56,3.3455000011599623
+fim a fim SEM pré-processamento,57,3.41860000116867
+fim a fim SEM pré-processamento,58,3.29290000081528
+fim a fim SEM pré-processamento,59,3.1941999986884184
+fim a fim SEM pré-processamento,60,3.4396000010019634
+fim a fim SEM pré-processamento,61,3.2589000002190005
+fim a fim SEM pré-processamento,62,3.1739000005472917
+fim a fim SEM pré-processamento,63,3.2350000001315493
+fim a fim SEM pré-processamento,64,3.2185999989451375
+fim a fim SEM pré-processamento,65,3.181099997163983
+fim a fim SEM pré-processamento,66,3.5619999980553985
+fim a fim SEM pré-processamento,67,3.248199998779455
+fim a fim SEM pré-processamento,68,3.174800000124378
+fim a fim SEM pré-processamento,69,3.443000001425389
+fim a fim SEM pré-processamento,70,3.205199998774333
+fim a fim SEM pré-processamento,71,3.2492000027559698
+fim a fim SEM pré-processamento,72,3.3320000002277084
+fim a fim SEM pré-processamento,73,3.270899997005472
+fim a fim SEM pré-processamento,74,3.191800002241507
+fim a fim SEM pré-processamento,75,3.5294000008434523
+fim a fim SEM pré-processamento,76,3.261199999542441
+fim a fim SEM pré-processamento,77,3.1982000000425614
+fim a fim SEM pré-processamento,78,3.6448000028030947
+fim a fim SEM pré-processamento,79,3.280500000983011
+fim a fim SEM pré-processamento,80,3.4873000004154164
+fim a fim SEM pré-processamento,81,3.536800002621021
+fim a fim SEM pré-processamento,82,3.4854000004997943
+fim a fim SEM pré-processamento,83,3.4384000027785078
+fim a fim SEM pré-processamento,84,3.5327000005054288
+fim a fim SEM pré-processamento,85,3.424700000323355
+fim a fim SEM pré-processamento,86,3.3028999969246797
+fim a fim SEM pré-processamento,87,3.2091000030050054
+fim a fim SEM pré-processamento,88,3.44290000066394
+fim a fim SEM pré-processamento,89,3.550199999153847
+fim a fim SEM pré-processamento,90,3.2596999990346376
+fim a fim SEM pré-processamento,91,3.4924000028695446
+fim a fim SEM pré-processamento,92,3.270200002589263
+fim a fim SEM pré-processamento,93,3.2399999981862493
+fim a fim SEM pré-processamento,94,3.3036999993782956
+fim a fim SEM pré-processamento,95,3.212599996913923
+fim a fim SEM pré-processamento,96,3.1877999972493853
+fim a fim SEM pré-processamento,97,3.319399998872541
+fim a fim SEM pré-processamento,98,3.3433999997214414
+fim a fim SEM pré-processamento,99,3.2150999977602623
+fim a fim com md5 simulado (memo),0,5.685199997969903
+fim a fim com md5 simulado (memo),1,5.329499999788823
+fim a fim com md5 simulado (memo),2,5.574999999225838
+fim a fim com md5 simulado (memo),3,5.395799998950679
+fim a fim com md5 simulado (memo),4,5.459200001496356
+fim a fim com md5 simulado (memo),5,5.49229999887757
+fim a fim com md5 simulado (memo),6,5.441900000732858
+fim a fim com md5 simulado (memo),7,5.41489999886835
+fim a fim com md5 simulado (memo),8,5.4090000012365635
+fim a fim com md5 simulado (memo),9,5.603300000075251
+fim a fim com md5 simulado (memo),10,5.341599997336743
+fim a fim com md5 simulado (memo),11,5.623200002446538
+fim a fim com md5 simulado (memo),12,5.387599998357473
+fim a fim com md5 simulado (memo),13,5.413499999121996
+fim a fim com md5 simulado (memo),14,5.467700000735931
+fim a fim com md5 simulado (memo),15,5.41710000106832
+fim a fim com md5 simulado (memo),16,5.380200000217883
+fim a fim com md5 simulado (memo),17,5.479799998283852
+fim a fim com md5 simulado (memo),18,5.436899999040179
+fim a fim com md5 simulado (memo),19,5.334800000127871
+fim a fim com md5 simulado (memo),20,5.4172000018297695
+fim a fim com md5 simulado (memo),21,5.617700000584591
+fim a fim com md5 simulado (memo),22,5.367800000385614
+fim a fim com md5 simulado (memo),23,5.592999998043524
+fim a fim com md5 simulado (memo),24,5.441699999209959
+fim a fim com md5 simulado (memo),25,5.451699998957338
+fim a fim com md5 simulado (memo),26,5.3609999995387625
+fim a fim com md5 simulado (memo),27,5.537000000913395
+fim a fim com md5 simulado (memo),28,5.311999997502426
+fim a fim com md5 simulado (memo),29,5.409599998529302
+fim a fim com md5 simulado (memo),30,5.346300000383053
+fim a fim com md5 simulado (memo),31,5.367700003262144
+fim a fim com md5 simulado (memo),32,5.3813999984413385
+fim a fim com md5 simulado (memo),33,5.593099998804973
+fim a fim com md5 simulado (memo),34,6.386299999576295
+fim a fim com md5 simulado (memo),35,5.817999997816514
+fim a fim com md5 simulado (memo),36,5.493200002092635
+fim a fim com md5 simulado (memo),37,5.341200001566904
+fim a fim com md5 simulado (memo),38,5.316800001310185
+fim a fim com md5 simulado (memo),39,5.308199997671181
+fim a fim com md5 simulado (memo),40,5.478600000060396
+fim a fim com md5 simulado (memo),41,5.346300000383053
+fim a fim com md5 simulado (memo),42,5.52360000074259
+fim a fim com md5 simulado (memo),43,5.389099998865277
+fim a fim com md5 simulado (memo),44,5.584999998973217
+fim a fim com md5 simulado (memo),45,5.3377000003820285
+fim a fim com md5 simulado (memo),46,5.687100001523504
+fim a fim com md5 simulado (memo),47,5.555799998546718
+fim a fim com md5 simulado (memo),48,5.554799998208182
+fim a fim com md5 simulado (memo),49,5.600099997536745
+fim a fim com md5 simulado (memo),50,5.324400000972673
+fim a fim com md5 simulado (memo),51,5.551700000069104
+fim a fim com md5 simulado (memo),52,5.471399999805726
+fim a fim com md5 simulado (memo),53,5.715599996619858
+fim a fim com md5 simulado (memo),54,5.412800001067808
+fim a fim com md5 simulado (memo),55,5.487599999469239
+fim a fim com md5 simulado (memo),56,5.368199999793433
+fim a fim com md5 simulado (memo),57,5.481099997268757
+fim a fim com md5 simulado (memo),58,5.3296999976737425
+fim a fim com md5 simulado (memo),59,5.293599999276921
+fim a fim com md5 simulado (memo),60,5.394799998612143
+fim a fim com md5 simulado (memo),61,5.454800000734394
+fim a fim com md5 simulado (memo),62,5.404499999713153
+fim a fim com md5 simulado (memo),63,5.519100002857158
+fim a fim com md5 simulado (memo),64,5.414999999629799
+fim a fim com md5 simulado (memo),65,5.403899998782435
+fim a fim com md5 simulado (memo),66,5.680599999323022
+fim a fim com md5 simulado (memo),67,5.347199999960139
+fim a fim com md5 simulado (memo),68,5.39299999945797
+fim a fim com md5 simulado (memo),69,5.612699998891912
+fim a fim com md5 simulado (memo),70,5.982599999697413
+fim a fim com md5 simulado (memo),71,5.82379999832483
+fim a fim com md5 simulado (memo),72,5.75849999950151
+fim a fim com md5 simulado (memo),73,5.626399997709086
+fim a fim com md5 simulado (memo),74,5.352799998945557
+fim a fim com md5 simulado (memo),75,5.533299998205621
+fim a fim com md5 simulado (memo),76,5.3969999971741345
+fim a fim com md5 simulado (memo),77,5.548199998884229
+fim a fim com md5 simulado (memo),78,5.311199998686789
+fim a fim com md5 simulado (memo),79,5.510900002263952
+fim a fim com md5 simulado (memo),80,5.295900002238341
+fim a fim com md5 simulado (memo),81,5.37120000080904
+fim a fim com md5 simulado (memo),82,5.35669999953825
+fim a fim com md5 simulado (memo),83,5.611500000668457
+fim a fim com md5 simulado (memo),84,5.653899999742862
+fim a fim com md5 simulado (memo),85,5.46060000124271
+fim a fim com md5 simulado (memo),86,5.545799998799339
+fim a fim com md5 simulado (memo),87,5.364299999200739
+fim a fim com md5 simulado (memo),88,5.5102000005717855
+fim a fim com md5 simulado (memo),89,5.28409999969881
+fim a fim com md5 simulado (memo),90,5.389800000557443
+fim a fim com md5 simulado (memo),91,5.27920000240556
+fim a fim com md5 simulado (memo),92,5.298599997331621
+fim a fim com md5 simulado (memo),93,5.39779999962775
+fim a fim com md5 simulado (memo),94,5.416799998783972
+fim a fim com md5 simulado (memo),95,5.369599999539787
+fim a fim com md5 simulado (memo),96,5.498899998201523
+fim a fim com md5 simulado (memo),97,5.579799999395618
+fim a fim com md5 simulado (memo),98,5.346199999621604
+fim a fim com md5 simulado (memo),99,5.613099998299731
+"modelo · modo treino, com grafo",0,3.154599999106722
+"modelo · modo treino, com grafo",1,3.2207000003836583
+"modelo · modo treino, com grafo",2,3.220599999622209
+"modelo · modo treino, com grafo",3,3.097400000115158
+"modelo · modo treino, com grafo",4,3.248399996664375
+"modelo · modo treino, com grafo",5,3.085699998337077
+"modelo · modo treino, com grafo",6,3.034900000784546
+"modelo · modo treino, com grafo",7,3.2743000010668766
+"modelo · modo treino, com grafo",8,3.0743999996047933
+"modelo · modo treino, com grafo",9,2.9792999994242564
+"modelo · modo treino, com grafo",10,3.216900000552414
+"modelo · modo treino, com grafo",11,3.046800000447547
+"modelo · modo treino, com grafo",12,3.049899998586625
+"modelo · modo treino, com grafo",13,3.278600001067389
+"modelo · modo treino, com grafo",14,3.0589000016334467
+"modelo · modo treino, com grafo",15,2.9851999970560428
+"modelo · modo treino, com grafo",16,3.0876999990141485
+"modelo · modo treino, com grafo",17,3.3755000004020985
+"modelo · modo treino, com grafo",18,3.260299999965355
+"modelo · modo treino, com grafo",19,3.5856000031344593
+"modelo · modo treino, com grafo",20,3.81790000028559
+"modelo · modo treino, com grafo",21,4.0936000004876405
+"modelo · modo treino, com grafo",22,3.75010000061593
+"modelo · modo treino, com grafo",23,4.0210000006482005
+"modelo · modo treino, com grafo",24,3.9338000024145003
+"modelo · modo treino, com grafo",25,3.7479999991774093
+"modelo · modo treino, com grafo",26,3.9130999975895975
+"modelo · modo treino, com grafo",27,4.171000000496861
+"modelo · modo treino, com grafo",28,4.19049999982235
+"modelo · modo treino, com grafo",29,4.05989999853773
+"modelo · modo treino, com grafo",30,3.8955999989411794
+"modelo · modo treino, com grafo",31,4.149899999902118
+"modelo · modo treino, com grafo",32,3.8642999970761593
+"modelo · modo treino, com grafo",33,3.9538999990327284
+"modelo · modo treino, com grafo",34,3.839099998003803
+"modelo · modo treino, com grafo",35,3.8339000020641834
+"modelo · modo treino, com grafo",36,4.115200001251651
+"modelo · modo treino, com grafo",37,3.824199997325195
+"modelo · modo treino, com grafo",38,3.325000001495937
+"modelo · modo treino, com grafo",39,3.344100001413608
+"modelo · modo treino, com grafo",40,3.479300001345109
+"modelo · modo treino, com grafo",41,3.089199999521952
+"modelo · modo treino, com grafo",42,3.1100000014703255
+"modelo · modo treino, com grafo",43,3.202799998689443
+"modelo · modo treino, com grafo",44,3.077800000028219
+"modelo · modo treino, com grafo",45,3.022599998075748
+"modelo · modo treino, com grafo",46,3.176599999278551
+"modelo · modo treino, com grafo",47,3.1803999991097953
+"modelo · modo treino, com grafo",48,3.04619999951683
+"modelo · modo treino, com grafo",49,3.0632999987574294
+"modelo · modo treino, com grafo",50,3.3113999998022337
+"modelo · modo treino, com grafo",51,3.054699998756405
+"modelo · modo treino, com grafo",52,3.173699999024393
+"modelo · modo treino, com grafo",53,3.577800001949072
+"modelo · modo treino, com grafo",54,3.8386999985959847
+"modelo · modo treino, com grafo",55,3.3448000031057745
+"modelo · modo treino, com grafo",56,3.490600000077393
+"modelo · modo treino, com grafo",57,3.128899999865098
+"modelo · modo treino, com grafo",58,3.0411000007006805
+"modelo · modo treino, com grafo",59,3.329999999550637
+"modelo · modo treino, com grafo",60,3.4648000000743195
+"modelo · modo treino, com grafo",61,3.1119000013859477
+"modelo · modo treino, com grafo",62,3.0057999974815175
+"modelo · modo treino, com grafo",63,3.042499996809056
+"modelo · modo treino, com grafo",64,3.6608999980671797
+"modelo · modo treino, com grafo",65,3.2353000024158973
+"modelo · modo treino, com grafo",66,3.500400001939852
+"modelo · modo treino, com grafo",67,3.503100000671111
+"modelo · modo treino, com grafo",68,3.1882000002951827
+"modelo · modo treino, com grafo",69,3.4463000010873657
+"modelo · modo treino, com grafo",70,3.200700000888901
+"modelo · modo treino, com grafo",71,3.092599999945378
+"modelo · modo treino, com grafo",72,3.063500000280328
+"modelo · modo treino, com grafo",73,3.0854999968141783
+"modelo · modo treino, com grafo",74,3.1506000013905577
+"modelo · modo treino, com grafo",75,3.078800000366755
+"modelo · modo treino, com grafo",76,3.24209999962477
+"modelo · modo treino, com grafo",77,3.0191000005288515
+"modelo · modo treino, com grafo",78,3.369199999724515
+"modelo · modo treino, com grafo",79,4.152199999225559
+"modelo · modo treino, com grafo",80,3.226400000130525
+"modelo · modo treino, com grafo",81,3.0943999990995508
+"modelo · modo treino, com grafo",82,3.027399998245528
+"modelo · modo treino, com grafo",83,3.115700001217192
+"modelo · modo treino, com grafo",84,3.120999997918261
+"modelo · modo treino, com grafo",85,3.0140999988361727
+"modelo · modo treino, com grafo",86,2.964100000099279
+"modelo · modo treino, com grafo",87,3.342300002259435
+"modelo · modo treino, com grafo",88,3.049399998417357
+"modelo · modo treino, com grafo",89,3.0475000021397136
+"modelo · modo treino, com grafo",90,3.122800000710413
+"modelo · modo treino, com grafo",91,3.0323999999382067
+"modelo · modo treino, com grafo",92,2.9943999979877844
+"modelo · modo treino, com grafo",93,3.2759999994596
+"modelo · modo treino, com grafo",94,3.108799999608891
+"modelo · modo treino, com grafo",95,3.006500002811663
+"modelo · modo treino, com grafo",96,3.3397000006516464
+"modelo · modo treino, com grafo",97,3.5782000013568904
+"modelo · modo treino, com grafo",98,3.540200003044447
+"modelo · modo treino, com grafo",99,3.637400001025526
+modelo · eval + no_grad,0,3.170800002408214
+modelo · eval + no_grad,1,2.997300001879921
+modelo · eval + no_grad,2,2.952999999251915
+modelo · eval + no_grad,3,3.1196999989333563
+modelo · eval + no_grad,4,3.1287999991036486
+modelo · eval + no_grad,5,2.989799999340903
+modelo · eval + no_grad,6,3.205699998943601
+modelo · eval + no_grad,7,3.0334000002767425
+modelo · eval + no_grad,8,2.976300002046628
+modelo · eval + no_grad,9,3.3318000023427885
+modelo · eval + no_grad,10,3.06300000011106
+modelo · eval + no_grad,11,2.9724999985774048
+modelo · eval + no_grad,12,3.0011000017111655
+modelo · eval + no_grad,13,3.0375999995158054
+modelo · eval + no_grad,14,3.3187999979418237
+modelo · eval + no_grad,15,3.0507000010402407
+modelo · eval + no_grad,16,3.259299999626819
+modelo · eval + no_grad,17,3.0324000035761856
+modelo · eval + no_grad,18,3.593400000681868
+modelo · eval + no_grad,19,4.1856000025291
+modelo · eval + no_grad,20,2.9962999979034066
+modelo · eval + no_grad,21,2.966500000184169
+modelo · eval + no_grad,22,3.6482000032265205
+modelo · eval + no_grad,23,3.6174000015307683
+modelo · eval + no_grad,24,3.594199999497505
+modelo · eval + no_grad,25,4.182399999990594
+modelo · eval + no_grad,26,3.3254000009037554
+modelo · eval + no_grad,27,3.1971999997040257
+modelo · eval + no_grad,28,3.176799997163471
+modelo · eval + no_grad,29,3.021100001205923
+modelo · eval + no_grad,30,2.962300000945106
+modelo · eval + no_grad,31,3.2702999997127336
+modelo · eval + no_grad,32,3.037800001038704
+modelo · eval + no_grad,33,2.979000000777887
+modelo · eval + no_grad,34,3.2815999984450173
+modelo · eval + no_grad,35,3.035699999600183
+modelo · eval + no_grad,36,3.1600000002072193
+modelo · eval + no_grad,37,3.1700999970780686
+modelo · eval + no_grad,38,3.042000000277767
+modelo · eval + no_grad,39,3.1995999997889157
+modelo · eval + no_grad,40,3.063500000280328
+modelo · eval + no_grad,41,3.042600001208484
+modelo · eval + no_grad,42,3.4569000017654616
+modelo · eval + no_grad,43,3.5766000000876375
+modelo · eval + no_grad,44,3.3972000019275583
+modelo · eval + no_grad,45,3.773899999941932
+modelo · eval + no_grad,46,3.5578000024543144
+modelo · eval + no_grad,47,3.70880000264151
+modelo · eval + no_grad,48,3.2966999970085453
+modelo · eval + no_grad,49,3.0987999998615123
+modelo · eval + no_grad,50,3.0088000021351036
+modelo · eval + no_grad,51,3.2501999994565267
+modelo · eval + no_grad,52,3.126799998426577
+modelo · eval + no_grad,53,3.011800003150711
+modelo · eval + no_grad,54,3.2941999998001847
+modelo · eval + no_grad,55,3.0183000017132144
+modelo · eval + no_grad,56,2.9705999986617826
+modelo · eval + no_grad,57,3.1124000015552156
+modelo · eval + no_grad,58,3.1232000001182314
+modelo · eval + no_grad,59,3.1596000007994007
+modelo · eval + no_grad,60,4.178800001682248
+modelo · eval + no_grad,61,4.233899999235291
+modelo · eval + no_grad,62,4.260599998815451
+modelo · eval + no_grad,63,4.128200002014637
+modelo · eval + no_grad,64,3.8499999973282684
+modelo · eval + no_grad,65,3.8492999992740806
+modelo · eval + no_grad,66,4.01380000039353
+modelo · eval + no_grad,67,3.692999998747837
+modelo · eval + no_grad,68,4.334400000516325
+modelo · eval + no_grad,69,3.914900000381749
+modelo · eval + no_grad,70,3.56879999890225
+modelo · eval + no_grad,71,3.6746000005223323
+modelo · eval + no_grad,72,3.3173999981954694
+modelo · eval + no_grad,73,3.1243000012182165
+modelo · eval + no_grad,74,3.161999997246312
+modelo · eval + no_grad,75,3.047300000616815
+modelo · eval + no_grad,76,2.991700002894504
+modelo · eval + no_grad,77,3.49120000100811
+modelo · eval + no_grad,78,3.2533000012335833
+modelo · eval + no_grad,79,3.0798000007052906
+modelo · eval + no_grad,80,3.237600001739338
+modelo · eval + no_grad,81,3.0913999980839435
+modelo · eval + no_grad,82,3.348099999129772
+modelo · eval + no_grad,83,3.061600000364706
+modelo · eval + no_grad,84,3.030899999430403
+modelo · eval + no_grad,85,3.117499996733386
+modelo · eval + no_grad,86,3.0050999994273297
+modelo · eval + no_grad,87,2.963599999930011
+modelo · eval + no_grad,88,3.021299999090843
+modelo · eval + no_grad,89,3.20819999978994
+modelo · eval + no_grad,90,3.1234999987646006
+modelo · eval + no_grad,91,2.986100000271108
+modelo · eval + no_grad,92,3.180100000463426
+modelo · eval + no_grad,93,2.9712999967159703
+modelo · eval + no_grad,94,2.94450000001234
+modelo · eval + no_grad,95,3.2247000017378014
+modelo · eval + no_grad,96,3.098500001215143
+modelo · eval + no_grad,97,2.9985999972268473
+modelo · eval + no_grad,98,3.2567999987804797
+modelo · eval + no_grad,99,3.0783999973209575
+baseline · repetido (para comparar com timeit),0,10.179799999605166
+baseline · repetido (para comparar com timeit),1,10.561700000835117
+baseline · repetido (para comparar com timeit),2,10.39390000005369
+baseline · repetido (para comparar com timeit),3,11.107400001492351
+baseline · repetido (para comparar com timeit),4,10.228999999526422
+baseline · repetido (para comparar com timeit),5,10.381000000052154
+baseline · repetido (para comparar com timeit),6,10.104000000865199
+baseline · repetido (para comparar com timeit),7,10.804199999256525
+baseline · repetido (para comparar com timeit),8,10.52479999998468
+baseline · repetido (para comparar com timeit),9,10.412899999209912
+baseline · repetido (para comparar com timeit),10,10.151099999347934
+baseline · repetido (para comparar com timeit),11,10.429099998873426
+baseline · repetido (para comparar com timeit),12,10.128599999006838
+baseline · repetido (para comparar com timeit),13,10.279199999786215
+baseline · repetido (para comparar com timeit),14,10.203900001215516
+baseline · repetido (para comparar com timeit),15,10.318299999198643
+baseline · repetido (para comparar com timeit),16,10.049900000012713
+baseline · repetido (para comparar com timeit),17,10.411399998702109
+baseline · repetido (para comparar com timeit),18,10.112100000696955
+baseline · repetido (para comparar com timeit),19,10.475099999894155
+baseline · repetido (para comparar com timeit),20,10.177799998928094
+baseline · repetido (para comparar com timeit),21,10.897699998167809
+baseline · repetido (para comparar com timeit),22,10.216400001809234
+baseline · repetido (para comparar com timeit),23,10.403800002677599
+baseline · repetido (para comparar com timeit),24,10.2151999999478
+baseline · repetido (para comparar com timeit),25,10.737399999925401
+baseline · repetido (para comparar com timeit),26,10.475800001586322
+baseline · repetido (para comparar com timeit),27,10.683699998480733
+baseline · repetido (para comparar com timeit),28,10.322300000552787
+baseline · repetido (para comparar com timeit),29,10.467300002346747
+baseline · repetido (para comparar com timeit),30,10.348599997087149
+baseline · repetido (para comparar com timeit),31,10.519300001760712
+baseline · repetido (para comparar com timeit),32,10.34559999970952
+baseline · repetido (para comparar com timeit),33,10.358399998949608
+baseline · repetido (para comparar com timeit),34,10.347600000386592
+baseline · repetido (para comparar com timeit),35,10.611000001517823
+baseline · repetido (para comparar com timeit),36,10.151500002393732
+baseline · repetido (para comparar com timeit),37,10.368499999458436
+baseline · repetido (para comparar com timeit),38,10.22450000164099
+baseline · repetido (para comparar com timeit),39,10.32149999809917
+baseline · repetido (para comparar com timeit),40,10.116299999936018
+baseline · repetido (para comparar com timeit),41,10.386399997514673
+baseline · repetido (para comparar com timeit),42,10.075199999846518
+baseline · repetido (para comparar com timeit),43,10.384900000644848
+baseline · repetido (para comparar com timeit),44,10.141800001292722
+baseline · repetido (para comparar com timeit),45,10.361399999965215
+baseline · repetido (para comparar com timeit),46,10.14969999960158
+baseline · repetido (para comparar com timeit),47,10.322800000722054
+baseline · repetido (para comparar com timeit),48,10.096900001371978
+baseline · repetido (para comparar com timeit),49,10.365999998612097
+baseline · repetido (para comparar com timeit),50,10.13250000323751
+baseline · repetido (para comparar com timeit),51,10.300400001142407
+baseline · repetido (para comparar com timeit),52,10.327699998015305
+baseline · repetido (para comparar com timeit),53,10.406700002931757
+baseline · repetido (para comparar com timeit),54,10.417500001494773
+baseline · repetido (para comparar com timeit),55,10.446000000229105
+baseline · repetido (para comparar com timeit),56,10.35030000275583
+baseline · repetido (para comparar com timeit),57,10.538300000916934
+baseline · repetido (para comparar com timeit),58,10.28000000223983
+baseline · repetido (para comparar com timeit),59,10.566799999651266
+baseline · repetido (para comparar com timeit),60,10.32669999767677
+baseline · repetido (para comparar com timeit),61,10.33599999936996
+baseline · repetido (para comparar com timeit),62,10.18340000155149
+baseline · repetido (para comparar com timeit),63,10.406900000816677
+baseline · repetido (para comparar com timeit),64,10.094499997649109
+baseline · repetido (para comparar com timeit),65,10.335200000554323
+baseline · repetido (para comparar com timeit),66,10.35520000004908
+baseline · repetido (para comparar com timeit),67,11.109200000646524
+baseline · repetido (para comparar com timeit),68,10.609199998725671
+baseline · repetido (para comparar com timeit),69,10.448799999721814
+baseline · repetido (para comparar com timeit),70,10.199500000453554
+baseline · repetido (para comparar com timeit),71,10.376199999882374
+baseline · repetido (para comparar com timeit),72,10.249399998428999
+baseline · repetido (para comparar com timeit),73,10.564799998974195
+baseline · repetido (para comparar com timeit),74,10.211500000878004
+baseline · repetido (para comparar com timeit),75,10.908700001891702
+baseline · repetido (para comparar com timeit),76,10.139099998923484
+baseline · repetido (para comparar com timeit),77,10.388899998361012
+baseline · repetido (para comparar com timeit),78,10.062900000775699
+baseline · repetido (para comparar com timeit),79,10.593700000754325
+baseline · repetido (para comparar com timeit),80,10.392500000307336
+baseline · repetido (para comparar com timeit),81,10.410699997009942
+baseline · repetido (para comparar com timeit),82,10.325100000045495
+baseline · repetido (para comparar com timeit),83,10.545400000410154
+baseline · repetido (para comparar com timeit),84,10.548599999310682
+baseline · repetido (para comparar com timeit),85,10.63100000101258
+baseline · repetido (para comparar com timeit),86,10.18869999825256
+baseline · repetido (para comparar com timeit),87,10.308700002497062
+baseline · repetido (para comparar com timeit),88,10.289000001648674
+baseline · repetido (para comparar com timeit),89,10.347399998863693
+baseline · repetido (para comparar com timeit),90,10.089799998240778
+baseline · repetido (para comparar com timeit),91,10.373199998866767
+baseline · repetido (para comparar com timeit),92,10.182600002735853
+baseline · repetido (para comparar com timeit),93,10.31169999987469
+baseline · repetido (para comparar com timeit),94,10.14480000230833
+baseline · repetido (para comparar com timeit),95,10.320199999114266
+baseline · repetido (para comparar com timeit),96,10.089900002640206
+baseline · repetido (para comparar com timeit),97,10.385599998699035
+baseline · repetido (para comparar com timeit),98,10.152899998502107
+baseline · repetido (para comparar com timeit),99,10.294200001226272
