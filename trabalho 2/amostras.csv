@@ -1,0 +1,1801 @@
+variante,i,latencia_ms
+baseline (Trabalho 01),0,9.710399997857166
+baseline (Trabalho 01),1,9.951899999578018
+baseline (Trabalho 01),2,7.259600002726074
+baseline (Trabalho 01),3,8.69310000052792
+baseline (Trabalho 01),4,13.530399999581277
+baseline (Trabalho 01),5,14.01330000226153
+baseline (Trabalho 01),6,10.540400002355454
+baseline (Trabalho 01),7,10.953200002404628
+baseline (Trabalho 01),8,6.865599996672245
+baseline (Trabalho 01),9,12.69250000041211
+baseline (Trabalho 01),10,10.578599998552818
+baseline (Trabalho 01),11,9.533899999951245
+baseline (Trabalho 01),12,7.972600000357488
+baseline (Trabalho 01),13,11.628999996901257
+baseline (Trabalho 01),14,8.930700001656078
+baseline (Trabalho 01),15,10.382700002082856
+baseline (Trabalho 01),16,11.967999998887535
+baseline (Trabalho 01),17,15.30550000097719
+baseline (Trabalho 01),18,15.200099998764927
+baseline (Trabalho 01),19,10.317200001736637
+baseline (Trabalho 01),20,10.745700001280056
+baseline (Trabalho 01),21,10.663400000339607
+baseline (Trabalho 01),22,11.713899999449495
+baseline (Trabalho 01),23,11.071799999626819
+baseline (Trabalho 01),24,10.960999999952037
+baseline (Trabalho 01),25,10.587400000076741
+baseline (Trabalho 01),26,10.131499999260996
+baseline (Trabalho 01),27,9.766099999978906
+baseline (Trabalho 01),28,10.352400000556372
+baseline (Trabalho 01),29,13.760999998339685
+baseline (Trabalho 01),30,11.190799999894807
+baseline (Trabalho 01),31,9.67780000064522
+baseline (Trabalho 01),32,10.472699999809265
+baseline (Trabalho 01),33,11.059500000556
+baseline (Trabalho 01),34,10.235999998258194
+baseline (Trabalho 01),35,10.269900001731003
+baseline (Trabalho 01),36,10.654299996531336
+baseline (Trabalho 01),37,11.26269999804208
+baseline (Trabalho 01),38,10.045300001365831
+baseline (Trabalho 01),39,9.3367000008584
+baseline (Trabalho 01),40,7.101899998815497
+baseline (Trabalho 01),41,10.365699999965727
+baseline (Trabalho 01),42,8.28449999971781
+baseline (Trabalho 01),43,8.239399998274166
+baseline (Trabalho 01),44,9.893999998894287
+baseline (Trabalho 01),45,9.645300000556745
+baseline (Trabalho 01),46,9.310600002208957
+baseline (Trabalho 01),47,10.45200000226032
+baseline (Trabalho 01),48,10.392600001068786
+baseline (Trabalho 01),49,10.44499999989057
+baseline (Trabalho 01),50,9.33200000145007
+baseline (Trabalho 01),51,12.175600000773557
+baseline (Trabalho 01),52,7.079899998643668
+baseline (Trabalho 01),53,9.740499997860752
+baseline (Trabalho 01),54,10.285600001225248
+baseline (Trabalho 01),55,8.71039999765344
+baseline (Trabalho 01),56,9.305700001277728
+baseline (Trabalho 01),57,9.025299998029368
+baseline (Trabalho 01),58,8.917399998608744
+baseline (Trabalho 01),59,11.651199998595985
+baseline (Trabalho 01),60,10.14020000002347
+baseline (Trabalho 01),61,8.10030000138795
+baseline (Trabalho 01),62,11.567300000024261
+baseline (Trabalho 01),63,7.282099999429192
+baseline (Trabalho 01),64,9.829099999478785
+baseline (Trabalho 01),65,7.390200000372715
+baseline (Trabalho 01),66,12.318500001128996
+baseline (Trabalho 01),67,9.94160000118427
+baseline (Trabalho 01),68,7.696799999393988
+baseline (Trabalho 01),69,10.724699997808784
+baseline (Trabalho 01),70,11.62560000011581
+baseline (Trabalho 01),71,11.158099998283433
+baseline (Trabalho 01),72,10.325200000806944
+baseline (Trabalho 01),73,7.364699999016011
+baseline (Trabalho 01),74,7.119800000509713
+baseline (Trabalho 01),75,11.570400001801318
+baseline (Trabalho 01),76,7.4475000001257285
+baseline (Trabalho 01),77,8.124199997837422
+baseline (Trabalho 01),78,8.778100000199629
+baseline (Trabalho 01),79,15.725500001281034
+baseline (Trabalho 01),80,9.085899997444358
+baseline (Trabalho 01),81,9.233000000676839
+baseline (Trabalho 01),82,9.85959999889019
+baseline (Trabalho 01),83,10.443099999974947
+baseline (Trabalho 01),84,10.129099999176105
+baseline (Trabalho 01),85,8.317600000737002
+baseline (Trabalho 01),86,10.877000000618864
+baseline (Trabalho 01),87,11.066900002333568
+baseline (Trabalho 01),88,10.782900000776863
+baseline (Trabalho 01),89,10.767200001282617
+baseline (Trabalho 01),90,9.962300002371194
+baseline (Trabalho 01),91,11.046400002669543
+baseline (Trabalho 01),92,8.244699998613214
+baseline (Trabalho 01),93,9.959200000594137
+baseline (Trabalho 01),94,8.976099998108111
+baseline (Trabalho 01),95,10.70169999729842
+baseline (Trabalho 01),96,9.549399997922592
+baseline (Trabalho 01),97,8.970800001407042
+baseline (Trabalho 01),98,8.520400002453243
+baseline (Trabalho 01),99,9.563200001139194
+baseline (Trabalho 01),100,10.593700000754325
+baseline (Trabalho 01),101,10.633499998220941
+baseline (Trabalho 01),102,8.038200001465157
+baseline (Trabalho 01),103,9.766299997863825
+baseline (Trabalho 01),104,7.405599997582613
+baseline (Trabalho 01),105,9.790100000827806
+baseline (Trabalho 01),106,10.609000000840751
+baseline (Trabalho 01),107,9.609699998691212
+baseline (Trabalho 01),108,8.566399999835994
+baseline (Trabalho 01),109,9.184299997286871
+baseline (Trabalho 01),110,8.366800000658259
+baseline (Trabalho 01),111,9.168700002192054
+baseline (Trabalho 01),112,9.324000002379762
+baseline (Trabalho 01),113,11.075500002334593
+baseline (Trabalho 01),114,9.216400001605507
+baseline (Trabalho 01),115,9.26170000093407
+baseline (Trabalho 01),116,10.789999996632105
+baseline (Trabalho 01),117,8.180900000297697
+baseline (Trabalho 01),118,9.386300000187475
+baseline (Trabalho 01),119,7.657300000573741
+baseline (Trabalho 01),120,9.078800001589116
+baseline (Trabalho 01),121,9.359699997730786
+baseline (Trabalho 01),122,10.23429999986547
+baseline (Trabalho 01),123,9.932200002367608
+baseline (Trabalho 01),124,8.18500000241329
+baseline (Trabalho 01),125,10.18119999935152
+baseline (Trabalho 01),126,7.687500001338776
+baseline (Trabalho 01),127,6.7849999977624975
+baseline (Trabalho 01),128,7.832799998141127
+baseline (Trabalho 01),129,6.692499999189749
+baseline (Trabalho 01),130,9.127299999818206
+baseline (Trabalho 01),131,9.137899996858323
+baseline (Trabalho 01),132,8.75830000222777
+baseline (Trabalho 01),133,10.077899998577777
+baseline (Trabalho 01),134,7.17609999992419
+baseline (Trabalho 01),135,8.75620000078925
+baseline (Trabalho 01),136,7.24889999764855
+baseline (Trabalho 01),137,7.868400000006659
+baseline (Trabalho 01),138,12.509299998782808
+baseline (Trabalho 01),139,10.422100000141654
+baseline (Trabalho 01),140,8.31800000014482
+baseline (Trabalho 01),141,13.938700001745019
+baseline (Trabalho 01),142,9.393399999680696
+baseline (Trabalho 01),143,10.835000000952277
+baseline (Trabalho 01),144,11.754700000892626
+baseline (Trabalho 01),145,7.320199998503085
+baseline (Trabalho 01),146,8.968500002083601
+baseline (Trabalho 01),147,11.305300002277363
+baseline (Trabalho 01),148,12.596399999893038
+baseline (Trabalho 01),149,12.211799999931827
+baseline (Trabalho 01),150,11.992399999144254
+baseline (Trabalho 01),151,12.060299999575363
+baseline (Trabalho 01),152,9.359400002722396
+baseline (Trabalho 01),153,10.379100000136532
+baseline (Trabalho 01),154,8.39099999939208
+baseline (Trabalho 01),155,11.102599997684592
+baseline (Trabalho 01),156,12.62249999854248
+baseline (Trabalho 01),157,7.655600002181018
+baseline (Trabalho 01),158,11.693000000377651
+baseline (Trabalho 01),159,11.973699998634402
+baseline (Trabalho 01),160,10.673400000086986
+baseline (Trabalho 01),161,8.90849999996135
+baseline (Trabalho 01),162,9.28090000161319
+baseline (Trabalho 01),163,8.471700002701255
+baseline (Trabalho 01),164,9.987299999920651
+baseline (Trabalho 01),165,7.389300000795629
+baseline (Trabalho 01),166,11.150099999213126
+baseline (Trabalho 01),167,8.58410000000731
+baseline (Trabalho 01),168,10.979300001054071
+baseline (Trabalho 01),169,11.625800001638709
+baseline (Trabalho 01),170,9.187399999063928
+baseline (Trabalho 01),171,10.455499999807216
+baseline (Trabalho 01),172,10.329900000215275
+baseline (Trabalho 01),173,9.694199998193653
+baseline (Trabalho 01),174,10.548300000664312
+baseline (Trabalho 01),175,9.081000000151107
+baseline (Trabalho 01),176,12.413100001140265
+baseline (Trabalho 01),177,9.818800001085037
+baseline (Trabalho 01),178,8.501100001012674
+baseline (Trabalho 01),179,10.588900000584545
+baseline (Trabalho 01),180,9.661500000220258
+baseline (Trabalho 01),181,8.210699998016935
+baseline (Trabalho 01),182,7.436899999447633
+baseline (Trabalho 01),183,10.569800000666874
+baseline (Trabalho 01),184,10.25159999699099
+baseline (Trabalho 01),185,10.596600001008483
+baseline (Trabalho 01),186,11.10300000073039
+baseline (Trabalho 01),187,10.84160000027623
+baseline (Trabalho 01),188,11.497100000269711
+baseline (Trabalho 01),189,8.80189999952563
+baseline (Trabalho 01),190,11.154899999382906
+baseline (Trabalho 01),191,11.22899999973015
+baseline (Trabalho 01),192,8.575100000598468
+baseline (Trabalho 01),193,6.8293000003905036
+baseline (Trabalho 01),194,9.446200001548277
+baseline (Trabalho 01),195,8.307600000989623
+baseline (Trabalho 01),196,10.396900001069298
+baseline (Trabalho 01),197,8.967699999629986
+baseline (Trabalho 01),198,8.00119999985327
+baseline (Trabalho 01),199,7.0287999988067895
+baseline (Trabalho 01),200,10.279500002070563
+baseline (Trabalho 01),201,8.931100001063896
+baseline (Trabalho 01),202,11.420799997722497
+baseline (Trabalho 01),203,7.553200000984361
+baseline (Trabalho 01),204,10.988900001393631
+baseline (Trabalho 01),205,10.557900001003873
+baseline (Trabalho 01),206,9.648499999457272
+baseline (Trabalho 01),207,11.641799999779323
+baseline (Trabalho 01),208,8.917700000893092
+baseline (Trabalho 01),209,10.971300001983764
+baseline (Trabalho 01),210,10.571399998298148
+baseline (Trabalho 01),211,10.693500000343192
+baseline (Trabalho 01),212,9.143999999650987
+baseline (Trabalho 01),213,11.674999997921987
+baseline (Trabalho 01),214,9.596899999451125
+baseline (Trabalho 01),215,11.515599999256665
+baseline (Trabalho 01),216,9.42139999824576
+baseline (Trabalho 01),217,10.525300000153948
+baseline (Trabalho 01),218,12.486100000387523
+baseline (Trabalho 01),219,10.189799999352545
+baseline (Trabalho 01),220,7.719399996858556
+baseline (Trabalho 01),221,7.0626999986416195
+baseline (Trabalho 01),222,8.178300002327887
+baseline (Trabalho 01),223,9.948400002031121
+baseline (Trabalho 01),224,11.587899996811757
+baseline (Trabalho 01),225,11.452900002041133
+baseline (Trabalho 01),226,8.851399998093257
+baseline (Trabalho 01),227,10.295900003256975
+baseline (Trabalho 01),228,10.91640000231564
+baseline (Trabalho 01),229,7.3035999994317535
+baseline (Trabalho 01),230,11.44180000119377
+baseline (Trabalho 01),231,6.756799997674534
+baseline (Trabalho 01),232,9.627800001908327
+baseline (Trabalho 01),233,10.356700000556884
+baseline (Trabalho 01),234,9.954500001185806
+baseline (Trabalho 01),235,7.762600002024556
+baseline (Trabalho 01),236,7.617899998876965
+baseline (Trabalho 01),237,10.431099999550497
+baseline (Trabalho 01),238,9.069799998542294
+baseline (Trabalho 01),239,8.190100001229439
+baseline (Trabalho 01),240,9.800399999221554
+baseline (Trabalho 01),241,9.420799997315044
+baseline (Trabalho 01),242,9.836500001256354
+baseline (Trabalho 01),243,11.104299999715295
+baseline (Trabalho 01),244,9.534400000120513
+baseline (Trabalho 01),245,10.693799998989562
+baseline (Trabalho 01),246,9.38260000111768
+baseline (Trabalho 01),247,10.528299997531576
+baseline (Trabalho 01),248,10.003499999584164
+baseline (Trabalho 01),249,7.521999999880791
+baseline (Trabalho 01),250,10.708900001191068
+baseline (Trabalho 01),251,7.908100000349805
+baseline (Trabalho 01),252,8.11260000045877
+baseline (Trabalho 01),253,7.278499997482868
+baseline (Trabalho 01),254,8.011400001123548
+baseline (Trabalho 01),255,10.482099998625927
+baseline (Trabalho 01),256,8.299799999804236
+baseline (Trabalho 01),257,7.193699999334058
+baseline (Trabalho 01),258,9.365099998831283
+baseline (Trabalho 01),259,7.7289000000746455
+baseline (Trabalho 01),260,10.164199997234391
+baseline (Trabalho 01),261,10.405999997601612
+baseline (Trabalho 01),262,7.438399999955436
+baseline (Trabalho 01),263,9.562899998854846
+baseline (Trabalho 01),264,8.69299999976647
+baseline (Trabalho 01),265,11.587499997403938
+baseline (Trabalho 01),266,9.537499998259591
+baseline (Trabalho 01),267,10.331500001484528
+baseline (Trabalho 01),268,8.71710000137682
+baseline (Trabalho 01),269,8.760199998505414
+baseline (Trabalho 01),270,10.110200000781333
+baseline (Trabalho 01),271,8.897600000636885
+baseline (Trabalho 01),272,9.306399999331916
+baseline (Trabalho 01),273,9.922699999151519
+baseline (Trabalho 01),274,9.60760000089067
+baseline (Trabalho 01),275,8.119599999190541
+baseline (Trabalho 01),276,11.741000002075452
+baseline (Trabalho 01),277,8.726600000954932
+baseline (Trabalho 01),278,10.612400001264177
+baseline (Trabalho 01),279,9.201799999573268
+baseline (Trabalho 01),280,10.335399998439243
+baseline (Trabalho 01),281,9.503199999016942
+baseline (Trabalho 01),282,6.926099998963764
+baseline (Trabalho 01),283,10.794800000439864
+baseline (Trabalho 01),284,9.336300001450581
+baseline (Trabalho 01),285,10.489799999049865
+baseline (Trabalho 01),286,8.125499996822327
+baseline (Trabalho 01),287,6.980699999985518
+baseline (Trabalho 01),288,9.698599998955615
+baseline (Trabalho 01),289,9.319000000687083
+baseline (Trabalho 01),290,9.984799999074312
+baseline (Trabalho 01),291,10.700399998313515
+baseline (Trabalho 01),292,8.965000000898726
+baseline (Trabalho 01),293,9.281599999667378
+baseline (Trabalho 01),294,8.52130000203033
+baseline (Trabalho 01),295,8.456300001853378
+baseline (Trabalho 01),296,8.158900000125868
+baseline (Trabalho 01),297,10.884799998166272
+baseline (Trabalho 01),298,9.347499999421416
+baseline (Trabalho 01),299,9.376699999847915
+pré rápido + fp32 (PyTorch),0,4.60670000029495
+pré rápido + fp32 (PyTorch),1,4.455900001630653
+pré rápido + fp32 (PyTorch),2,4.053500000736676
+pré rápido + fp32 (PyTorch),3,4.3896000024687964
+pré rápido + fp32 (PyTorch),4,4.481100000703009
+pré rápido + fp32 (PyTorch),5,5.044100002123741
+pré rápido + fp32 (PyTorch),6,5.540099999052472
+pré rápido + fp32 (PyTorch),7,6.259699999645818
+pré rápido + fp32 (PyTorch),8,5.036300000938354
+pré rápido + fp32 (PyTorch),9,5.539300000236835
+pré rápido + fp32 (PyTorch),10,5.09520000196062
+pré rápido + fp32 (PyTorch),11,4.911200001515681
+pré rápido + fp32 (PyTorch),12,4.356200002803234
+pré rápido + fp32 (PyTorch),13,5.118100001709536
+pré rápido + fp32 (PyTorch),14,4.576600000291364
+pré rápido + fp32 (PyTorch),15,4.374099997221492
+pré rápido + fp32 (PyTorch),16,5.283800001052441
+pré rápido + fp32 (PyTorch),17,4.752499997266568
+pré rápido + fp32 (PyTorch),18,4.6412999981839675
+pré rápido + fp32 (PyTorch),19,5.014200000005076
+pré rápido + fp32 (PyTorch),20,4.573400001390837
+pré rápido + fp32 (PyTorch),21,4.590900000039255
+pré rápido + fp32 (PyTorch),22,5.470000000059372
+pré rápido + fp32 (PyTorch),23,4.580400000122609
+pré rápido + fp32 (PyTorch),24,5.284600003506057
+pré rápido + fp32 (PyTorch),25,4.73720000081812
+pré rápido + fp32 (PyTorch),26,4.562500002066372
+pré rápido + fp32 (PyTorch),27,5.007700001442572
+pré rápido + fp32 (PyTorch),28,4.922800002532313
+pré rápido + fp32 (PyTorch),29,4.679600002418738
+pré rápido + fp32 (PyTorch),30,4.391799997392809
+pré rápido + fp32 (PyTorch),31,4.553099999611732
+pré rápido + fp32 (PyTorch),32,4.678699999203673
+pré rápido + fp32 (PyTorch),33,4.663700001401594
+pré rápido + fp32 (PyTorch),34,5.496800000400981
+pré rápido + fp32 (PyTorch),35,4.8627999967720825
+pré rápido + fp32 (PyTorch),36,6.339499999739928
+pré rápido + fp32 (PyTorch),37,5.420400000730297
+pré rápido + fp32 (PyTorch),38,5.445499999041203
+pré rápido + fp32 (PyTorch),39,4.923299999063602
+pré rápido + fp32 (PyTorch),40,4.18809999973746
+pré rápido + fp32 (PyTorch),41,5.230900002061389
+pré rápido + fp32 (PyTorch),42,4.881799999566283
+pré rápido + fp32 (PyTorch),43,4.39149999874644
+pré rápido + fp32 (PyTorch),44,5.000300003302982
+pré rápido + fp32 (PyTorch),45,4.528199999185745
+pré rápido + fp32 (PyTorch),46,4.334400000516325
+pré rápido + fp32 (PyTorch),47,4.896400001598522
+pré rápido + fp32 (PyTorch),48,4.739199997857213
+pré rápido + fp32 (PyTorch),49,4.358000001957407
+pré rápido + fp32 (PyTorch),50,4.717499999969732
+pré rápido + fp32 (PyTorch),51,4.703899998276029
+pré rápido + fp32 (PyTorch),52,4.132600002776599
+pré rápido + fp32 (PyTorch),53,5.072700001619523
+pré rápido + fp32 (PyTorch),54,4.557399999612244
+pré rápido + fp32 (PyTorch),55,4.501400002482114
+pré rápido + fp32 (PyTorch),56,5.44159999844851
+pré rápido + fp32 (PyTorch),57,4.20260000100825
+pré rápido + fp32 (PyTorch),58,4.316200000175741
+pré rápido + fp32 (PyTorch),59,4.28019999890239
+pré rápido + fp32 (PyTorch),60,5.766499998571817
+pré rápido + fp32 (PyTorch),61,5.081300001620548
+pré rápido + fp32 (PyTorch),62,5.609300002106465
+pré rápido + fp32 (PyTorch),63,4.491599996981677
+pré rápido + fp32 (PyTorch),64,4.8749999987194315
+pré rápido + fp32 (PyTorch),65,4.086900000402238
+pré rápido + fp32 (PyTorch),66,5.447700001241174
+pré rápido + fp32 (PyTorch),67,4.534700001386227
+pré rápido + fp32 (PyTorch),68,4.404999999678694
+pré rápido + fp32 (PyTorch),69,5.294400001730537
+pré rápido + fp32 (PyTorch),70,4.924599998048507
+pré rápido + fp32 (PyTorch),71,4.905399997369386
+pré rápido + fp32 (PyTorch),72,4.907800001092255
+pré rápido + fp32 (PyTorch),73,4.0393000017502345
+pré rápido + fp32 (PyTorch),74,4.508899997745175
+pré rápido + fp32 (PyTorch),75,4.921799998555798
+pré rápido + fp32 (PyTorch),76,3.9319999996223487
+pré rápido + fp32 (PyTorch),77,4.625099998520454
+pré rápido + fp32 (PyTorch),78,4.004900001746137
+pré rápido + fp32 (PyTorch),79,4.310299998905975
+pré rápido + fp32 (PyTorch),80,4.453400000784313
+pré rápido + fp32 (PyTorch),81,4.818899997189874
+pré rápido + fp32 (PyTorch),82,4.41540000247187
+pré rápido + fp32 (PyTorch),83,5.023800000344636
+pré rápido + fp32 (PyTorch),84,4.603199999110075
+pré rápido + fp32 (PyTorch),85,3.9309000021603424
+pré rápido + fp32 (PyTorch),86,4.944900003465591
+pré rápido + fp32 (PyTorch),87,4.448499999853084
+pré rápido + fp32 (PyTorch),88,4.624499997589737
+pré rápido + fp32 (PyTorch),89,4.940099999657832
+pré rápido + fp32 (PyTorch),90,4.456200000277022
+pré rápido + fp32 (PyTorch),91,4.520599999523256
+pré rápido + fp32 (PyTorch),92,4.478800001379568
+pré rápido + fp32 (PyTorch),93,4.335100002208492
+pré rápido + fp32 (PyTorch),94,4.351899999164743
+pré rápido + fp32 (PyTorch),95,4.58019999859971
+pré rápido + fp32 (PyTorch),96,4.359200000180863
+pré rápido + fp32 (PyTorch),97,4.051399999298155
+pré rápido + fp32 (PyTorch),98,4.125600000406848
+pré rápido + fp32 (PyTorch),99,4.305200000089826
+pré rápido + fp32 (PyTorch),100,4.323599998315331
+pré rápido + fp32 (PyTorch),101,4.6469000008073635
+pré rápido + fp32 (PyTorch),102,4.003600002761232
+pré rápido + fp32 (PyTorch),103,4.417999996803701
+pré rápido + fp32 (PyTorch),104,4.017800001747673
+pré rápido + fp32 (PyTorch),105,4.166599999734899
+pré rápido + fp32 (PyTorch),106,4.455000002053566
+pré rápido + fp32 (PyTorch),107,4.400300000270363
+pré rápido + fp32 (PyTorch),108,4.2710999987320974
+pré rápido + fp32 (PyTorch),109,4.182000000582775
+pré rápido + fp32 (PyTorch),110,4.1049999999813735
+pré rápido + fp32 (PyTorch),111,4.308799998398172
+pré rápido + fp32 (PyTorch),112,4.163000001426553
+pré rápido + fp32 (PyTorch),113,4.705000003013993
+pré rápido + fp32 (PyTorch),114,4.197599999315571
+pré rápido + fp32 (PyTorch),115,4.352800002379809
+pré rápido + fp32 (PyTorch),116,4.455900001630653
+pré rápido + fp32 (PyTorch),117,3.972400001657661
+pré rápido + fp32 (PyTorch),118,4.269900000508642
+pré rápido + fp32 (PyTorch),119,3.8717999996151775
+pré rápido + fp32 (PyTorch),120,4.369499998574611
+pré rápido + fp32 (PyTorch),121,4.803799998626346
+pré rápido + fp32 (PyTorch),122,4.985999999917112
+pré rápido + fp32 (PyTorch),123,4.595499998686137
+pré rápido + fp32 (PyTorch),124,4.805800002941396
+pré rápido + fp32 (PyTorch),125,5.215000001044245
+pré rápido + fp32 (PyTorch),126,4.23640000008163
+pré rápido + fp32 (PyTorch),127,4.800999999133637
+pré rápido + fp32 (PyTorch),128,4.586999999446562
+pré rápido + fp32 (PyTorch),129,3.943499999877531
+pré rápido + fp32 (PyTorch),130,5.1301999992574565
+pré rápido + fp32 (PyTorch),131,4.805399999895599
+pré rápido + fp32 (PyTorch),132,4.405399999086512
+pré rápido + fp32 (PyTorch),133,5.5036000012478326
+pré rápido + fp32 (PyTorch),134,4.304099998989841
+pré rápido + fp32 (PyTorch),135,4.270000001270091
+pré rápido + fp32 (PyTorch),136,4.928899998049019
+pré rápido + fp32 (PyTorch),137,4.3304999999236315
+pré rápido + fp32 (PyTorch),138,4.820499998459127
+pré rápido + fp32 (PyTorch),139,5.458100000396371
+pré rápido + fp32 (PyTorch),140,4.43259999883594
+pré rápido + fp32 (PyTorch),141,5.194199999095872
+pré rápido + fp32 (PyTorch),142,4.563499998766929
+pré rápido + fp32 (PyTorch),143,4.485400000703521
+pré rápido + fp32 (PyTorch),144,6.061899999622256
+pré rápido + fp32 (PyTorch),145,4.012800000054995
+pré rápido + fp32 (PyTorch),146,4.276100000424776
+pré rápido + fp32 (PyTorch),147,5.438799998955801
+pré rápido + fp32 (PyTorch),148,4.734199999802513
+pré rápido + fp32 (PyTorch),149,5.134799997904338
+pré rápido + fp32 (PyTorch),150,4.8296999993908685
+pré rápido + fp32 (PyTorch),151,4.610500000126194
+pré rápido + fp32 (PyTorch),152,4.622899999958463
+pré rápido + fp32 (PyTorch),153,4.608300001564203
+pré rápido + fp32 (PyTorch),154,4.20999999914784
+pré rápido + fp32 (PyTorch),155,5.314999998518033
+pré rápido + fp32 (PyTorch),156,5.536500000744127
+pré rápido + fp32 (PyTorch),157,3.9751000003889203
+pré rápido + fp32 (PyTorch),158,5.843700000696117
+pré rápido + fp32 (PyTorch),159,5.13409999985015
+pré rápido + fp32 (PyTorch),160,4.916600002616178
+pré rápido + fp32 (PyTorch),161,4.544999999779975
+pré rápido + fp32 (PyTorch),162,4.260100002284162
+pré rápido + fp32 (PyTorch),163,4.312999997637235
+pré rápido + fp32 (PyTorch),164,4.886799997620983
+pré rápido + fp32 (PyTorch),165,4.988500000763452
+pré rápido + fp32 (PyTorch),166,5.750899999839021
+pré rápido + fp32 (PyTorch),167,4.8337000007450115
+pré rápido + fp32 (PyTorch),168,5.070700000942452
+pré rápido + fp32 (PyTorch),169,5.738699997891672
+pré rápido + fp32 (PyTorch),170,5.067099998996127
+pré rápido + fp32 (PyTorch),171,5.483600001753075
+pré rápido + fp32 (PyTorch),172,5.2064999981666915
+pré rápido + fp32 (PyTorch),173,4.518800000369083
+pré rápido + fp32 (PyTorch),174,5.687600001692772
+pré rápido + fp32 (PyTorch),175,4.412300000694813
+pré rápido + fp32 (PyTorch),176,5.432800000562565
+pré rápido + fp32 (PyTorch),177,4.899999999906868
+pré rápido + fp32 (PyTorch),178,4.334499997639796
+pré rápido + fp32 (PyTorch),179,4.7924000027705915
+pré rápido + fp32 (PyTorch),180,4.8067000025184825
+pré rápido + fp32 (PyTorch),181,4.332099997554906
+pré rápido + fp32 (PyTorch),182,4.823799998121103
+pré rápido + fp32 (PyTorch),183,5.171600001631305
+pré rápido + fp32 (PyTorch),184,4.749100000481121
+pré rápido + fp32 (PyTorch),185,4.390499998407904
+pré rápido + fp32 (PyTorch),186,5.479100000229664
+pré rápido + fp32 (PyTorch),187,4.855200000747573
+pré rápido + fp32 (PyTorch),188,4.7374999994644895
+pré rápido + fp32 (PyTorch),189,4.114799998205854
+pré rápido + fp32 (PyTorch),190,4.997100000764476
+pré rápido + fp32 (PyTorch),191,5.548299999645678
+pré rápido + fp32 (PyTorch),192,4.312299999583047
+pré rápido + fp32 (PyTorch),193,4.4372000011208
+pré rápido + fp32 (PyTorch),194,4.987600001186365
+pré rápido + fp32 (PyTorch),195,4.529500001808628
+pré rápido + fp32 (PyTorch),196,4.6881999987817835
+pré rápido + fp32 (PyTorch),197,5.083799998828908
+pré rápido + fp32 (PyTorch),198,4.22699999762699
+pré rápido + fp32 (PyTorch),199,4.15419999990263
+pré rápido + fp32 (PyTorch),200,5.21400000070571
+pré rápido + fp32 (PyTorch),201,4.302500001358567
+pré rápido + fp32 (PyTorch),202,4.77360000149929
+pré rápido + fp32 (PyTorch),203,4.458800001884811
+pré rápido + fp32 (PyTorch),204,4.748999999719672
+pré rápido + fp32 (PyTorch),205,4.744199999549892
+pré rápido + fp32 (PyTorch),206,4.798199999640929
+pré rápido + fp32 (PyTorch),207,4.576099996484118
+pré rápido + fp32 (PyTorch),208,4.55109999893466
+pré rápido + fp32 (PyTorch),209,4.814399999304442
+pré rápido + fp32 (PyTorch),210,4.615800000465242
+pré rápido + fp32 (PyTorch),211,4.494700002396712
+pré rápido + fp32 (PyTorch),212,4.236099997797282
+pré rápido + fp32 (PyTorch),213,4.8067000025184825
+pré rápido + fp32 (PyTorch),214,4.782199997862335
+pré rápido + fp32 (PyTorch),215,4.378600002382882
+pré rápido + fp32 (PyTorch),216,4.348999998910585
+pré rápido + fp32 (PyTorch),217,4.419299999426585
+pré rápido + fp32 (PyTorch),218,5.084199998236727
+pré rápido + fp32 (PyTorch),219,5.108499997731997
+pré rápido + fp32 (PyTorch),220,5.000100001780083
+pré rápido + fp32 (PyTorch),221,4.859799999394454
+pré rápido + fp32 (PyTorch),222,4.686200001742691
+pré rápido + fp32 (PyTorch),223,5.31319999936386
+pré rápido + fp32 (PyTorch),224,6.897399998706533
+pré rápido + fp32 (PyTorch),225,6.221100000402657
+pré rápido + fp32 (PyTorch),226,5.220600000029663
+pré rápido + fp32 (PyTorch),227,5.133600003318861
+pré rápido + fp32 (PyTorch),228,5.39779999962775
+pré rápido + fp32 (PyTorch),229,4.358599999250146
+pré rápido + fp32 (PyTorch),230,5.314599999110214
+pré rápido + fp32 (PyTorch),231,4.17609999931301
+pré rápido + fp32 (PyTorch),232,4.7028000008140225
+pré rápido + fp32 (PyTorch),233,4.548800003249198
+pré rápido + fp32 (PyTorch),234,4.795699998794589
+pré rápido + fp32 (PyTorch),235,4.157900002610404
+pré rápido + fp32 (PyTorch),236,4.433199999766657
+pré rápido + fp32 (PyTorch),237,4.812899998796638
+pré rápido + fp32 (PyTorch),238,4.473499997402541
+pré rápido + fp32 (PyTorch),239,4.254600000422215
+pré rápido + fp32 (PyTorch),240,4.745500002172776
+pré rápido + fp32 (PyTorch),241,4.382899998745415
+pré rápido + fp32 (PyTorch),242,4.269400000339374
+pré rápido + fp32 (PyTorch),243,4.908800001430791
+pré rápido + fp32 (PyTorch),244,4.423300000780728
+pré rápido + fp32 (PyTorch),245,4.736599999887403
+pré rápido + fp32 (PyTorch),246,4.662699997425079
+pré rápido + fp32 (PyTorch),247,4.652100000384962
+pré rápido + fp32 (PyTorch),248,4.311200002121041
+pré rápido + fp32 (PyTorch),249,4.494199998589465
+pré rápido + fp32 (PyTorch),250,4.65519999852404
+pré rápido + fp32 (PyTorch),251,4.095100000995444
+pré rápido + fp32 (PyTorch),252,4.15900000007241
+pré rápido + fp32 (PyTorch),253,3.8732000029995106
+pré rápido + fp32 (PyTorch),254,4.236900000250898
+pré rápido + fp32 (PyTorch),255,4.902799999399576
+pré rápido + fp32 (PyTorch),256,4.575799997837748
+pré rápido + fp32 (PyTorch),257,4.55589999910444
+pré rápido + fp32 (PyTorch),258,5.250899997918168
+pré rápido + fp32 (PyTorch),259,4.361100000096485
+pré rápido + fp32 (PyTorch),260,4.59709999995539
+pré rápido + fp32 (PyTorch),261,4.690999998274492
+pré rápido + fp32 (PyTorch),262,3.897599999618251
+pré rápido + fp32 (PyTorch),263,4.518400000961265
+pré rápido + fp32 (PyTorch),264,4.510099999606609
+pré rápido + fp32 (PyTorch),265,4.571299999952316
+pré rápido + fp32 (PyTorch),266,4.1368000020156614
+pré rápido + fp32 (PyTorch),267,4.5669000028283335
+pré rápido + fp32 (PyTorch),268,4.218099998979596
+pré rápido + fp32 (PyTorch),269,3.946900000300957
+pré rápido + fp32 (PyTorch),270,4.747399998450419
+pré rápido + fp32 (PyTorch),271,4.471500000363449
+pré rápido + fp32 (PyTorch),272,4.701100002421299
+pré rápido + fp32 (PyTorch),273,4.336200003308477
+pré rápido + fp32 (PyTorch),274,4.3550000009418
+pré rápido + fp32 (PyTorch),275,4.440700002305675
+pré rápido + fp32 (PyTorch),276,4.91130000227713
+pré rápido + fp32 (PyTorch),277,4.066100002091844
+pré rápido + fp32 (PyTorch),278,4.693699997005751
+pré rápido + fp32 (PyTorch),279,4.182800003036391
+pré rápido + fp32 (PyTorch),280,4.520400001638336
+pré rápido + fp32 (PyTorch),281,4.544499999610707
+pré rápido + fp32 (PyTorch),282,4.000700002507074
+pré rápido + fp32 (PyTorch),283,4.510099999606609
+pré rápido + fp32 (PyTorch),284,4.530800000793533
+pré rápido + fp32 (PyTorch),285,4.530999998678453
+pré rápido + fp32 (PyTorch),286,4.131300000153715
+pré rápido + fp32 (PyTorch),287,4.30160000178148
+pré rápido + fp32 (PyTorch),288,4.435800001374446
+pré rápido + fp32 (PyTorch),289,4.387799999676645
+pré rápido + fp32 (PyTorch),290,4.62849999894388
+pré rápido + fp32 (PyTorch),291,4.458700001123361
+pré rápido + fp32 (PyTorch),292,4.446499999176012
+pré rápido + fp32 (PyTorch),293,4.446599999937462
+pré rápido + fp32 (PyTorch),294,4.303800000343472
+pré rápido + fp32 (PyTorch),295,4.102999999304302
+pré rápido + fp32 (PyTorch),296,4.519499998423271
+pré rápido + fp32 (PyTorch),297,4.722200003016042
+pré rápido + fp32 (PyTorch),298,4.258799999661278
+pré rápido + fp32 (PyTorch),299,4.7301000013248995
+pré rápido + int8 dinâmico,0,2.8793999990739394
+pré rápido + int8 dinâmico,1,2.7647000024444424
+pré rápido + int8 dinâmico,2,2.6250999981130008
+pré rápido + int8 dinâmico,3,3.374299998540664
+pré rápido + int8 dinâmico,4,3.203899999789428
+pré rápido + int8 dinâmico,5,2.925400000094669
+pré rápido + int8 dinâmico,6,2.676899999642046
+pré rápido + int8 dinâmico,7,3.973899998527486
+pré rápido + int8 dinâmico,8,3.654100000858307
+pré rápido + int8 dinâmico,9,4.007300001831027
+pré rápido + int8 dinâmico,10,3.101599999354221
+pré rápido + int8 dinâmico,11,3.437100000155624
+pré rápido + int8 dinâmico,12,3.4905000029539224
+pré rápido + int8 dinâmico,13,4.035900001326809
+pré rápido + int8 dinâmico,14,2.963799997814931
+pré rápido + int8 dinâmico,15,3.0632999987574294
+pré rápido + int8 dinâmico,16,3.2761000002210494
+pré rápido + int8 dinâmico,17,2.8691000006801914
+pré rápido + int8 dinâmico,18,2.981900001032045
+pré rápido + int8 dinâmico,19,3.5363999995752238
+pré rápido + int8 dinâmico,20,2.95669999832171
+pré rápido + int8 dinâmico,21,2.653499999723863
+pré rápido + int8 dinâmico,22,2.8443999981391244
+pré rápido + int8 dinâmico,23,3.5339999994903337
+pré rápido + int8 dinâmico,24,3.0131999992590863
+pré rápido + int8 dinâmico,25,2.8787000010197517
+pré rápido + int8 dinâmico,26,2.60580000031041
+pré rápido + int8 dinâmico,27,2.701000001252396
+pré rápido + int8 dinâmico,28,3.4178999994765036
+pré rápido + int8 dinâmico,29,3.235500000300817
+pré rápido + int8 dinâmico,30,2.7315000006638
+pré rápido + int8 dinâmico,31,2.717099996516481
+pré rápido + int8 dinâmico,32,2.933600000687875
+pré rápido + int8 dinâmico,33,3.400999998120824
+pré rápido + int8 dinâmico,34,3.0184999995981343
+pré rápido + int8 dinâmico,35,2.8469000026234426
+pré rápido + int8 dinâmico,36,3.9126000010583084
+pré rápido + int8 dinâmico,37,4.569799999444513
+pré rápido + int8 dinâmico,38,3.2850999996298924
+pré rápido + int8 dinâmico,39,2.9579000001831446
+pré rápido + int8 dinâmico,40,2.5839999980235007
+pré rápido + int8 dinâmico,41,3.011000000697095
+pré rápido + int8 dinâmico,42,2.9069999982311856
+pré rápido + int8 dinâmico,43,2.776399996946566
+pré rápido + int8 dinâmico,44,3.032699998584576
+pré rápido + int8 dinâmico,45,2.9245000005175825
+pré rápido + int8 dinâmico,46,2.781699997285614
+pré rápido + int8 dinâmico,47,2.9838000009476673
+pré rápido + int8 dinâmico,48,3.124399998341687
+pré rápido + int8 dinâmico,49,3.4201000016764738
+pré rápido + int8 dinâmico,50,2.5526999997964595
+pré rápido + int8 dinâmico,51,2.9407000001810957
+pré rápido + int8 dinâmico,52,2.241700000013225
+pré rápido + int8 dinâmico,53,3.0733999992662575
+pré rápido + int8 dinâmico,54,3.0987999998615123
+pré rápido + int8 dinâmico,55,2.4909999992814846
+pré rápido + int8 dinâmico,56,2.5034000027517322
+pré rápido + int8 dinâmico,57,2.636599998368183
+pré rápido + int8 dinâmico,58,2.8027999978803564
+pré rápido + int8 dinâmico,59,3.3380999993823934
+pré rápido + int8 dinâmico,60,4.2571000012685545
+pré rápido + int8 dinâmico,61,3.7549000007857103
+pré rápido + int8 dinâmico,62,3.073799998674076
+pré rápido + int8 dinâmico,63,2.4451000026601832
+pré rápido + int8 dinâmico,64,2.993800000695046
+pré rápido + int8 dinâmico,65,2.941799997643102
+pré rápido + int8 dinâmico,66,3.919100003258791
+pré rápido + int8 dinâmico,67,3.1942999994498678
+pré rápido + int8 dinâmico,68,2.5611999990360346
+pré rápido + int8 dinâmico,69,3.4617999990587123
+pré rápido + int8 dinâmico,70,5.115600000863196
+pré rápido + int8 dinâmico,71,3.3191000002261717
+pré rápido + int8 dinâmico,72,3.3151000025100075
+pré rápido + int8 dinâmico,73,2.7831999977934174
+pré rápido + int8 dinâmico,74,2.694599999813363
+pré rápido + int8 dinâmico,75,3.270200002589263
+pré rápido + int8 dinâmico,76,3.3136999991256744
+pré rápido + int8 dinâmico,77,3.4678999982133973
+pré rápido + int8 dinâmico,78,3.172400000039488
+pré rápido + int8 dinâmico,79,3.8323000007949304
+pré rápido + int8 dinâmico,80,3.5085000017716084
+pré rápido + int8 dinâmico,81,3.5979999993287493
+pré rápido + int8 dinâmico,82,3.622900003392715
+pré rápido + int8 dinâmico,83,3.8170000007085036
+pré rápido + int8 dinâmico,84,3.561099998478312
+pré rápido + int8 dinâmico,85,2.810699999827193
+pré rápido + int8 dinâmico,86,2.728799998294562
+pré rápido + int8 dinâmico,87,2.5888000018312596
+pré rápido + int8 dinâmico,88,2.655200001754565
+pré rápido + int8 dinâmico,89,2.7034999984607566
+pré rápido + int8 dinâmico,90,2.8247999980521854
+pré rápido + int8 dinâmico,91,3.00970000171219
+pré rápido + int8 dinâmico,92,2.5110999995376915
+pré rápido + int8 dinâmico,93,2.7951999982178677
+pré rápido + int8 dinâmico,94,2.626600002258783
+pré rápido + int8 dinâmico,95,2.8767999974661507
+pré rápido + int8 dinâmico,96,2.658499997778563
+pré rápido + int8 dinâmico,97,2.379000001383247
+pré rápido + int8 dinâmico,98,2.3795999986759853
+pré rápido + int8 dinâmico,99,2.6420000031066593
+pré rápido + int8 dinâmico,100,2.772000003460562
+pré rápido + int8 dinâmico,101,2.707799998461269
+pré rápido + int8 dinâmico,102,2.299699997820426
+pré rápido + int8 dinâmico,103,2.5228000013157725
+pré rápido + int8 dinâmico,104,2.354700001887977
+pré rápido + int8 dinâmico,105,2.5027999981830362
+pré rápido + int8 dinâmico,106,2.550899997004308
+pré rápido + int8 dinâmico,107,2.420100001472747
+pré rápido + int8 dinâmico,108,2.411600002233172
+pré rápido + int8 dinâmico,109,2.487400000973139
+pré rápido + int8 dinâmico,110,2.250999998068437
+pré rápido + int8 dinâmico,111,2.5843000003078487
+pré rápido + int8 dinâmico,112,2.548599997680867
+pré rápido + int8 dinâmico,113,2.7761000019381754
+pré rápido + int8 dinâmico,114,2.4163000016415026
+pré rápido + int8 dinâmico,115,2.445300000545103
+pré rápido + int8 dinâmico,116,2.7143000006617513
+pré rápido + int8 dinâmico,117,2.253200000268407
+pré rápido + int8 dinâmico,118,3.6040999984834343
+pré rápido + int8 dinâmico,119,3.2147000019904226
+pré rápido + int8 dinâmico,120,2.786299999570474
+pré rápido + int8 dinâmico,121,2.8872000002593268
+pré rápido + int8 dinâmico,122,3.4016999998129904
+pré rápido + int8 dinâmico,123,3.150900000036927
+pré rápido + int8 dinâmico,124,2.562699999543838
+pré rápido + int8 dinâmico,125,3.0103999997663777
+pré rápido + int8 dinâmico,126,2.551800000219373
+pré rápido + int8 dinâmico,127,2.6839000020117965
+pré rápido + int8 dinâmico,128,2.582799999800045
+pré rápido + int8 dinâmico,129,2.308300001459429
+pré rápido + int8 dinâmico,130,2.618799997435417
+pré rápido + int8 dinâmico,131,2.8459999994083773
+pré rápido + int8 dinâmico,132,2.8014999988954514
+pré rápido + int8 dinâmico,133,2.886199999920791
+pré rápido + int8 dinâmico,134,2.234100000350736
+pré rápido + int8 dinâmico,135,2.524000003177207
+pré rápido + int8 dinâmico,136,2.24539999908302
+pré rápido + int8 dinâmico,137,2.9250000006868504
+pré rápido + int8 dinâmico,138,2.936600001703482
+pré rápido + int8 dinâmico,139,2.8485999973781873
+pré rápido + int8 dinâmico,140,2.2480000006908085
+pré rápido + int8 dinâmico,141,2.740700001595542
+pré rápido + int8 dinâmico,142,2.7114000004075933
+pré rápido + int8 dinâmico,143,3.002000001288252
+pré rápido + int8 dinâmico,144,2.784699998301221
+pré rápido + int8 dinâmico,145,2.188200000091456
+pré rápido + int8 dinâmico,146,2.3714999988442287
+pré rápido + int8 dinâmico,147,3.2580999977653846
+pré rápido + int8 dinâmico,148,3.2452000014018267
+pré rápido + int8 dinâmico,149,3.5267999992356636
+pré rápido + int8 dinâmico,150,3.040999999939231
+pré rápido + int8 dinâmico,151,3.006800001458032
+pré rápido + int8 dinâmico,152,2.8912999987369403
+pré rápido + int8 dinâmico,153,3.5490000009303913
+pré rápido + int8 dinâmico,154,2.635799999552546
+pré rápido + int8 dinâmico,155,3.0258999977377243
+pré rápido + int8 dinâmico,156,3.0313000024762005
+pré rápido + int8 dinâmico,157,2.8311999994912185
+pré rápido + int8 dinâmico,158,3.309100000478793
+pré rápido + int8 dinâmico,159,3.105100000539096
+pré rápido + int8 dinâmico,160,3.4850000010919757
+pré rápido + int8 dinâmico,161,3.6937000004400034
+pré rápido + int8 dinâmico,162,3.3125000009022187
+pré rápido + int8 dinâmico,163,2.3781000018061604
+pré rápido + int8 dinâmico,164,2.741199998126831
+pré rápido + int8 dinâmico,165,2.331100000446895
+pré rápido + int8 dinâmico,166,2.7998999976261985
+pré rápido + int8 dinâmico,167,2.440000000206055
+pré rápido + int8 dinâmico,168,2.8432999970391393
+pré rápido + int8 dinâmico,169,2.790100003039697
+pré rápido + int8 dinâmico,170,2.473599997756537
+pré rápido + int8 dinâmico,171,3.0119000002741814
+pré rápido + int8 dinâmico,172,2.8540000021166634
+pré rápido + int8 dinâmico,173,2.633899999636924
+pré rápido + int8 dinâmico,174,2.7771999994001817
+pré rápido + int8 dinâmico,175,2.641899998707231
+pré rápido + int8 dinâmico,176,3.415099999983795
+pré rápido + int8 dinâmico,177,2.660699999978533
+pré rápido + int8 dinâmico,178,2.2867000006954186
+pré rápido + int8 dinâmico,179,2.711000000999775
+pré rápido + int8 dinâmico,180,3.0287000008684117
+pré rápido + int8 dinâmico,181,2.688499997020699
+pré rápido + int8 dinâmico,182,2.6566000015009195
+pré rápido + int8 dinâmico,183,2.9930999990028795
+pré rápido + int8 dinâmico,184,2.919300000939984
+pré rápido + int8 dinâmico,185,2.953200000774814
+pré rápido + int8 dinâmico,186,3.098699999100063
+pré rápido + int8 dinâmico,187,3.021299999090843
+pré rápido + int8 dinâmico,188,2.8746999996656086
+pré rápido + int8 dinâmico,189,2.2882999983266927
+pré rápido + int8 dinâmico,190,2.89859999975306
+pré rápido + int8 dinâmico,191,3.37750000107917
+pré rápido + int8 dinâmico,192,2.4277000011352357
+pré rápido + int8 dinâmico,193,2.2470000003522728
+pré rápido + int8 dinâmico,194,2.770400002191309
+pré rápido + int8 dinâmico,195,2.4125000018102583
+pré rápido + int8 dinâmico,196,3.5209999987273477
+pré rápido + int8 dinâmico,197,2.5940000014088582
+pré rápido + int8 dinâmico,198,2.3249000005307607
+pré rápido + int8 dinâmico,199,2.173099997889949
+pré rápido + int8 dinâmico,200,2.9512000000977423
+pré rápido + int8 dinâmico,201,2.9472999995050486
+pré rápido + int8 dinâmico,202,4.0446000020892825
+pré rápido + int8 dinâmico,203,2.6819999984581955
+pré rápido + int8 dinâmico,204,3.123099999356782
+pré rápido + int8 dinâmico,205,3.486700003122678
+pré rápido + int8 dinâmico,206,3.1792999980098102
+pré rápido + int8 dinâmico,207,3.3442000021750573
+pré rápido + int8 dinâmico,208,2.50630000300589
+pré rápido + int8 dinâmico,209,2.9654999998456333
+pré rápido + int8 dinâmico,210,2.97359999967739
+pré rápido + int8 dinâmico,211,2.8812999989895616
+pré rápido + int8 dinâmico,212,2.6097000009031035
+pré rápido + int8 dinâmico,213,3.0368000007001683
+pré rápido + int8 dinâmico,214,2.9601999995065853
+pré rápido + int8 dinâmico,215,2.660899997863453
+pré rápido + int8 dinâmico,216,2.4747999996179715
+pré rápido + int8 dinâmico,217,2.595300000393763
+pré rápido + int8 dinâmico,218,2.656399999978021
+pré rápido + int8 dinâmico,219,2.6420000031066593
+pré rápido + int8 dinâmico,220,2.3240000009536743
+pré rápido + int8 dinâmico,221,2.770899998722598
+pré rápido + int8 dinâmico,222,3.4114999980374705
+pré rápido + int8 dinâmico,223,3.548399999999674
+pré rápido + int8 dinâmico,224,4.282300000340911
+pré rápido + int8 dinâmico,225,4.092600000149105
+pré rápido + int8 dinâmico,226,3.368199999385979
+pré rápido + int8 dinâmico,227,3.8533000006282236
+pré rápido + int8 dinâmico,228,3.5796999982267153
+pré rápido + int8 dinâmico,229,10.516700000152923
+pré rápido + int8 dinâmico,230,3.400600002350984
+pré rápido + int8 dinâmico,231,2.3801999996067025
+pré rápido + int8 dinâmico,232,2.8994999993301462
+pré rápido + int8 dinâmico,233,3.4669000015128404
+pré rápido + int8 dinâmico,234,2.9792999994242564
+pré rápido + int8 dinâmico,235,2.422399997158209
+pré rápido + int8 dinâmico,236,2.3026000017125625
+pré rápido + int8 dinâmico,237,2.827299998898525
+pré rápido + int8 dinâmico,238,2.90099999983795
+pré rápido + int8 dinâmico,239,2.40019999910146
+pré rápido + int8 dinâmico,240,2.7926999973715283
+pré rápido + int8 dinâmico,241,2.6314000024285633
+pré rápido + int8 dinâmico,242,2.9127999987395015
+pré rápido + int8 dinâmico,243,3.00250000145752
+pré rápido + int8 dinâmico,244,3.330799998366274
+pré rápido + int8 dinâmico,245,3.0407999984163325
+pré rápido + int8 dinâmico,246,2.636600002006162
+pré rápido + int8 dinâmico,247,2.8538000005937647
+pré rápido + int8 dinâmico,248,3.2409000014013145
+pré rápido + int8 dinâmico,249,2.3877000021457206
+pré rápido + int8 dinâmico,250,2.9063999973004684
+pré rápido + int8 dinâmico,251,2.4814999997033738
+pré rápido + int8 dinâmico,252,2.4364000018977094
+pré rápido + int8 dinâmico,253,2.689799999643583
+pré rápido + int8 dinâmico,254,2.9166000022087246
+pré rápido + int8 dinâmico,255,3.2241999979305547
+pré rápido + int8 dinâmico,256,2.4351000029128045
+pré rápido + int8 dinâmico,257,2.2946000026422553
+pré rápido + int8 dinâmico,258,2.8542000000015832
+pré rápido + int8 dinâmico,259,2.636900000652531
+pré rápido + int8 dinâmico,260,3.364500000316184
+pré rápido + int8 dinâmico,261,3.0319999968924094
+pré rápido + int8 dinâmico,262,3.028199997061165
+pré rápido + int8 dinâmico,263,2.989799999340903
+pré rápido + int8 dinâmico,264,2.5999000026786234
+pré rápido + int8 dinâmico,265,2.8795999969588593
+pré rápido + int8 dinâmico,266,2.7449999979580753
+pré rápido + int8 dinâmico,267,3.0011000017111655
+pré rápido + int8 dinâmico,268,2.518400000553811
+pré rápido + int8 dinâmico,269,2.5948000002244953
+pré rápido + int8 dinâmico,270,2.8721999988192692
+pré rápido + int8 dinâmico,271,2.5834000007307623
+pré rápido + int8 dinâmico,272,2.986600000440376
+pré rápido + int8 dinâmico,273,2.6889000000664964
+pré rápido + int8 dinâmico,274,2.8711999984807335
+pré rápido + int8 dinâmico,275,2.3386000029859133
+pré rápido + int8 dinâmico,276,2.9074999984004535
+pré rápido + int8 dinâmico,277,2.5294000006397255
+pré rápido + int8 dinâmico,278,2.9175999989092816
+pré rápido + int8 dinâmico,279,2.561100001912564
+pré rápido + int8 dinâmico,280,2.87430000025779
+pré rápido + int8 dinâmico,281,2.587599999969825
+pré rápido + int8 dinâmico,282,2.3753999994369224
+pré rápido + int8 dinâmico,283,2.842699999746401
+pré rápido + int8 dinâmico,284,2.7251999999862164
+pré rápido + int8 dinâmico,285,3.028200000699144
+pré rápido + int8 dinâmico,286,2.5038999992830213
+pré rápido + int8 dinâmico,287,2.5667999980214518
+pré rápido + int8 dinâmico,288,2.743599998211721
+pré rápido + int8 dinâmico,289,2.6219000028504524
+pré rápido + int8 dinâmico,290,2.5326000031782314
+pré rápido + int8 dinâmico,291,3.11600000350154
+pré rápido + int8 dinâmico,292,2.872900000511436
+pré rápido + int8 dinâmico,293,2.575599999545375
+pré rápido + int8 dinâmico,294,2.3894999976619147
+pré rápido + int8 dinâmico,295,2.373999999690568
+pré rápido + int8 dinâmico,296,2.346699999179691
+pré rápido + int8 dinâmico,297,3.2109000021591783
+pré rápido + int8 dinâmico,298,2.6339999967603944
+pré rápido + int8 dinâmico,299,2.6469999975233804
+pré rápido + int8 estático,0,3.4873000004154164
+pré rápido + int8 estático,1,2.933299998403527
+pré rápido + int8 estático,2,2.4572999973315746
+pré rápido + int8 estático,3,2.944800002296688
+pré rápido + int8 estático,4,3.212399999029003
+pré rápido + int8 estático,5,3.1410000010509975
+pré rápido + int8 estático,6,2.8628999971260782
+pré rápido + int8 estático,7,2.864199999748962
+pré rápido + int8 estático,8,2.2662999981548637
+pré rápido + int8 estático,9,3.7329000006138813
+pré rápido + int8 estático,10,2.9294999985722825
+pré rápido + int8 estático,11,2.666000000317581
+pré rápido + int8 estático,12,2.4471000033372547
+pré rápido + int8 estático,13,3.1096999991859775
+pré rápido + int8 estático,14,3.349299997353228
+pré rápido + int8 estático,15,3.5201999999117106
+pré rápido + int8 estático,16,3.56399999873247
+pré rápido + int8 estático,17,3.2986000005621463
+pré rápido + int8 estático,18,3.582800000003772
+pré rápido + int8 estático,19,3.1663999980082735
+pré rápido + int8 estático,20,3.0267000001913402
+pré rápido + int8 estático,21,2.848600001016166
+pré rápido + int8 estático,22,3.5262999990663957
+pré rápido + int8 estático,23,3.427800002100412
+pré rápido + int8 estático,24,3.0284000022220425
+pré rápido + int8 estático,25,3.069300000788644
+pré rápido + int8 estático,26,2.941100003226893
+pré rápido + int8 estático,27,2.6766999981191475
+pré rápido + int8 estático,28,2.767000001767883
+pré rápido + int8 estático,29,2.9804000005242415
+pré rápido + int8 estático,30,2.850699998816708
+pré rápido + int8 estático,31,2.7960000006714836
+pré rápido + int8 estático,32,3.549500001099659
+pré rápido + int8 estático,33,3.0248999973991886
+pré rápido + int8 estático,34,3.1961000022420194
+pré rápido + int8 estático,35,2.9471999987435993
+pré rápido + int8 estático,36,3.1602999988535885
+pré rápido + int8 estático,37,3.0437000023084693
+pré rápido + int8 estático,38,3.023000001121545
+pré rápido + int8 estático,39,2.886399997805711
+pré rápido + int8 estático,40,2.25480000153766
+pré rápido + int8 estático,41,3.2453999992867466
+pré rápido + int8 estático,42,2.5353000019094907
+pré rápido + int8 estático,43,2.453799999784678
+pré rápido + int8 estático,44,2.651400001923321
+pré rápido + int8 estático,45,2.7655000012600794
+pré rápido + int8 estático,46,3.0213999998522922
+pré rápido + int8 estático,47,2.925900000263937
+pré rápido + int8 estático,48,2.956399999675341
+pré rápido + int8 estático,49,2.8567000008479226
+pré rápido + int8 estático,50,3.064600001380313
+pré rápido + int8 estático,51,4.626400001143338
+pré rápido + int8 estático,52,3.3971999982895795
+pré rápido + int8 estático,53,4.047200000059092
+pré rápido + int8 estático,54,4.322299999330426
+pré rápido + int8 estático,55,3.2578999998804647
+pré rápido + int8 estático,56,2.7808999984699767
+pré rápido + int8 estático,57,2.6675000008253846
+pré rápido + int8 estático,58,2.7628999996522907
+pré rápido + int8 estático,59,2.5972000003093854
+pré rápido + int8 estático,60,3.1715000004624017
+pré rápido + int8 estático,61,3.1058000022312626
+pré rápido + int8 estático,62,3.098999997746432
+pré rápido + int8 estático,63,2.2933000000193715
+pré rápido + int8 estático,64,2.9731999966315925
+pré rápido + int8 estático,65,2.4345000019820873
+pré rápido + int8 estático,66,3.1979999985196628
+pré rápido + int8 estático,67,2.8545000022859313
+pré rápido + int8 estático,68,2.359199999773409
+pré rápido + int8 estático,69,3.568000000086613
+pré rápido + int8 estático,70,3.0923999984224793
+pré rápido + int8 estático,71,2.8888000015285797
+pré rápido + int8 estático,72,2.863899997464614
+pré rápido + int8 estático,73,3.002199999173172
+pré rápido + int8 estático,74,3.4369999993941747
+pré rápido + int8 estático,75,4.106000000319909
+pré rápido + int8 estático,76,2.6064999983645976
+pré rápido + int8 estático,77,2.683999999135267
+pré rápido + int8 estático,78,2.350400001887465
+pré rápido + int8 estático,79,2.7192999987164512
+pré rápido + int8 estático,80,2.539599998272024
+pré rápido + int8 estático,81,2.6160000015806872
+pré rápido + int8 estático,82,3.6512999977276195
+pré rápido + int8 estático,83,3.818900000624126
+pré rápido + int8 estático,84,2.9633999984071124
+pré rápido + int8 estático,85,2.3344000001088716
+pré rápido + int8 estático,86,3.3440000006521586
+pré rápido + int8 estático,87,3.4899999991466757
+pré rápido + int8 estático,88,2.9271000021253712
+pré rápido + int8 estático,89,2.897099999245256
+pré rápido + int8 estático,90,3.0168999983288813
+pré rápido + int8 estático,91,3.2202000002143905
+pré rápido + int8 estático,92,2.7751000015996397
+pré rápido + int8 estático,93,2.9443999992508907
+pré rápido + int8 estático,94,2.6968999991368037
+pré rápido + int8 estático,95,2.9804000005242415
+pré rápido + int8 estático,96,3.0670000014652032
+pré rápido + int8 estático,97,2.677899999980582
+pré rápido + int8 estático,98,2.60580000031041
+pré rápido + int8 estático,99,2.6650999971025158
+pré rápido + int8 estático,100,2.9018000022915658
+pré rápido + int8 estático,101,3.0384000019694213
+pré rápido + int8 estático,102,2.555300001404248
+pré rápido + int8 estático,103,3.589700001612073
+pré rápido + int8 estático,104,2.5741999997990206
+pré rápido + int8 estático,105,2.6632000008248724
+pré rápido + int8 estático,106,2.9662999986612704
+pré rápido + int8 estático,107,2.699200002098223
+pré rápido + int8 estático,108,2.652999999554595
+pré rápido + int8 estático,109,2.7158999982930254
+pré rápido + int8 estático,110,2.4268000015581492
+pré rápido + int8 estático,111,2.826799998729257
+pré rápido + int8 estático,112,2.709099997446174
+pré rápido + int8 estático,113,3.0531999982486013
+pré rápido + int8 estático,114,3.0079999996814877
+pré rápido + int8 estático,115,2.751299998635659
+pré rápido + int8 estático,116,2.913799999078037
+pré rápido + int8 estático,117,2.620899998873938
+pré rápido + int8 estático,118,2.7722000013454817
+pré rápido + int8 estático,119,2.416600000287872
+pré rápido + int8 estático,120,3.125200000795303
+pré rápido + int8 estático,121,2.902399999584304
+pré rápido + int8 estático,122,3.0150999991747085
+pré rápido + int8 estático,123,2.9359000000113156
+pré rápido + int8 estático,124,2.4885999991965946
+pré rápido + int8 estático,125,3.4176000008301344
+pré rápido + int8 estático,126,2.660400001332164
+pré rápido + int8 estático,127,2.3247999997693114
+pré rápido + int8 estático,128,2.51629999911529
+pré rápido + int8 estático,129,2.667799999471754
+pré rápido + int8 estático,130,3.4517999993113335
+pré rápido + int8 estático,131,2.901600000768667
+pré rápido + int8 estático,132,2.877200000511948
+pré rápido + int8 estático,133,2.990900000440888
+pré rápido + int8 estático,134,2.823700000590179
+pré rápido + int8 estático,135,3.186699999787379
+pré rápido + int8 estático,136,2.5736999996297527
+pré rápido + int8 estático,137,2.5977000004786532
+pré rápido + int8 estático,138,3.0530000003636815
+pré rápido + int8 estático,139,3.63640000068699
+pré rápido + int8 estático,140,3.2236000006378163
+pré rápido + int8 estático,141,2.9612999969685916
+pré rápido + int8 estático,142,2.7201999982935376
+pré rápido + int8 estático,143,3.241000002162764
+pré rápido + int8 estático,144,3.2065999985206872
+pré rápido + int8 estático,145,2.422199999273289
+pré rápido + int8 estático,146,2.5599000000511296
+pré rápido + int8 estático,147,2.8310000016062986
+pré rápido + int8 estático,148,3.8759999988542404
+pré rápido + int8 estático,149,3.2047999993665144
+pré rápido + int8 estático,150,3.0855999975756276
+pré rápido + int8 estático,151,3.116699997917749
+pré rápido + int8 estático,152,2.6627000006556045
+pré rápido + int8 estático,153,2.91060000017751
+pré rápido + int8 estático,154,2.5205999991158023
+pré rápido + int8 estático,155,2.8878999983135145
+pré rápido + int8 estático,156,3.0130000013741665
+pré rápido + int8 estático,157,2.8538000005937647
+pré rápido + int8 estático,158,3.56639999881736
+pré rápido + int8 estático,159,3.4387999985483475
+pré rápido + int8 estático,160,2.972300000692485
+pré rápido + int8 estático,161,2.6681999988795724
+pré rápido + int8 estático,162,3.2046000014815945
+pré rápido + int8 estático,163,3.2008999987738207
+pré rápido + int8 estático,164,3.0971999985922594
+pré rápido + int8 estático,165,2.431000000797212
+pré rápido + int8 estático,166,2.9409000017039943
+pré rápido + int8 estático,167,3.5072000027867034
+pré rápido + int8 estático,168,3.366700002516154
+pré rápido + int8 estático,169,3.0048000007809605
+pré rápido + int8 estático,170,2.7021999994758517
+pré rápido + int8 estático,171,3.5501000020303763
+pré rápido + int8 estático,172,3.2159000002138782
+pré rápido + int8 estático,173,2.9095999998389743
+pré rápido + int8 estático,174,2.925900000263937
+pré rápido + int8 estático,175,2.8012999973725528
+pré rápido + int8 estático,176,3.6591000025509857
+pré rápido + int8 estático,177,3.3001999981934205
+pré rápido + int8 estático,178,2.9102000007696915
+pré rápido + int8 estático,179,3.5055999978794716
+pré rápido + int8 estático,180,2.812800001265714
+pré rápido + int8 estático,181,2.7341999993950594
+pré rápido + int8 estático,182,2.3886999988462776
+pré rápido + int8 estático,183,3.2248999996227212
+pré rápido + int8 estático,184,3.2202000002143905
+pré rápido + int8 estático,185,2.8950999985681847
+pré rápido + int8 estático,186,2.907599999161903
+pré rápido + int8 estático,187,3.1238000010489486
+pré rápido + int8 estático,188,3.344900000229245
+pré rápido + int8 estático,189,2.2981000001891516
+pré rápido + int8 estático,190,2.9443999992508907
+pré rápido + int8 estático,191,3.2095999995362945
+pré rápido + int8 estático,192,3.136100000119768
+pré rápido + int8 estático,193,2.5892999983625486
+pré rápido + int8 estático,194,2.9546999976446386
+pré rápido + int8 estático,195,2.5693999996292405
+pré rápido + int8 estático,196,2.8321999998297542
+pré rápido + int8 estático,197,2.828699998644879
+pré rápido + int8 estático,198,2.507500001229346
+pré rápido + int8 estático,199,2.4207999995269347
+pré rápido + int8 estático,200,2.867900002456736
+pré rápido + int8 estático,201,2.564499998698011
+pré rápido + int8 estático,202,3.370299997186521
+pré rápido + int8 estático,203,2.378799999860348
+pré rápido + int8 estático,204,2.947900000435766
+pré rápido + int8 estático,205,2.8079000003344845
+pré rápido + int8 estático,206,2.712400000746129
+pré rápido + int8 estático,207,2.977100000862265
+pré rápido + int8 estático,208,2.5826999990385957
+pré rápido + int8 estático,209,2.8455000028770883
+pré rápido + int8 estático,210,2.985800001624739
+pré rápido + int8 estático,211,3.245500000048196
+pré rápido + int8 estático,212,2.8438999979698565
+pré rápido + int8 estático,213,3.1624000002921093
+pré rápido + int8 estático,214,2.749499999481486
+pré rápido + int8 estático,215,2.743900000496069
+pré rápido + int8 estático,216,2.6052000030176714
+pré rápido + int8 estático,217,2.6550000002316665
+pré rápido + int8 estático,218,2.8566000000864733
+pré rápido + int8 estático,219,2.897300000768155
+pré rápido + int8 estático,220,2.602900000056252
+pré rápido + int8 estático,221,2.7880000016011763
+pré rápido + int8 estático,222,2.545999999711057
+pré rápido + int8 estático,223,2.621999999973923
+pré rápido + int8 estático,224,3.319700001156889
+pré rápido + int8 estático,225,3.1202999998640735
+pré rápido + int8 estático,226,2.6445999974384904
+pré rápido + int8 estático,227,2.785199998470489
+pré rápido + int8 estático,228,2.7735000003303867
+pré rápido + int8 estático,229,2.3390999995172024
+pré rápido + int8 estático,230,3.9307000006374437
+pré rápido + int8 estático,231,3.290799999376759
+pré rápido + int8 estático,232,3.7172999982431065
+pré rápido + int8 estático,233,3.6390999994182494
+pré rápido + int8 estático,234,3.6818000007770024
+pré rápido + int8 estático,235,2.9806999991706107
+pré rápido + int8 estático,236,2.485600001818966
+pré rápido + int8 estático,237,2.987099996971665
+pré rápido + int8 estático,238,2.821999998559477
+pré rápido + int8 estático,239,2.8033999988110736
+pré rápido + int8 estático,240,3.036899997823639
+pré rápido + int8 estático,241,3.045699999347562
+pré rápido + int8 estático,242,3.0502999979944434
+pré rápido + int8 estático,243,3.25900000098045
+pré rápido + int8 estático,244,2.798800000164192
+pré rápido + int8 estático,245,3.3320000002277084
+pré rápido + int8 estático,246,2.8664999990724027
+pré rápido + int8 estático,247,3.3918999979505315
+pré rápido + int8 estático,248,2.897100002883235
+pré rápido + int8 estático,249,2.4472000004607253
+pré rápido + int8 estático,250,3.341999999975087
+pré rápido + int8 estático,251,2.737499999057036
+pré rápido + int8 estático,252,2.5524000011500902
+pré rápido + int8 estático,253,2.462200001900783
+pré rápido + int8 estático,254,2.855700000509387
+pré rápido + int8 estático,255,3.185599998687394
+pré rápido + int8 estático,256,2.601899999717716
+pré rápido + int8 estático,257,2.4486000002070796
+pré rápido + int8 estático,258,2.774099997623125
+pré rápido + int8 estático,259,3.018699997483054
+pré rápido + int8 estático,260,3.01210000179708
+pré rápido + int8 estático,261,3.705999999510823
+pré rápido + int8 estático,262,2.519500001653796
+pré rápido + int8 estático,263,2.7861999988090247
+pré rápido + int8 estático,264,2.6060000018333085
+pré rápido + int8 estático,265,3.0301999977382366
+pré rápido + int8 estático,266,2.8186999988975003
+pré rápido + int8 estático,267,3.134800001134863
+pré rápido + int8 estático,268,2.797500001179287
+pré rápido + int8 estático,269,2.5883999987854622
+pré rápido + int8 estático,270,2.891699998144759
+pré rápido + int8 estático,271,2.888300001359312
+pré rápido + int8 estático,272,2.7598999986366834
+pré rápido + int8 estático,273,2.8166000010969583
+pré rápido + int8 estático,274,2.766199999314267
+pré rápido + int8 estático,275,2.5301999994553626
+pré rápido + int8 estático,276,3.157600000122329
+pré rápido + int8 estático,277,2.5629999981902074
+pré rápido + int8 estático,278,2.98560000010184
+pré rápido + int8 estático,279,2.7217999995627906
+pré rápido + int8 estático,280,2.8628000000026077
+pré rápido + int8 estático,281,2.8407999998307787
+pré rápido + int8 estático,282,2.385399999184301
+pré rápido + int8 estático,283,2.752399999735644
+pré rápido + int8 estático,284,2.925900000263937
+pré rápido + int8 estático,285,3.458600000158185
+pré rápido + int8 estático,286,2.548100001149578
+pré rápido + int8 estático,287,2.301599997736048
+pré rápido + int8 estático,288,2.7436999989731703
+pré rápido + int8 estático,289,2.723199999309145
+pré rápido + int8 estático,290,2.829699998983415
+pré rápido + int8 estático,291,2.841400000761496
+pré rápido + int8 estático,292,2.5724000006448478
+pré rápido + int8 estático,293,2.643200001330115
+pré rápido + int8 estático,294,2.6211000003968365
+pré rápido + int8 estático,295,3.178499999194173
+pré rápido + int8 estático,296,3.6910999988322146
+pré rápido + int8 estático,297,4.264300001523225
+pré rápido + int8 estático,298,3.974499999458203
+pré rápido + int8 estático,299,3.9438999992853496
+pré rápido + ORT fp32,0,3.503799998725299
+pré rápido + ORT fp32,1,3.495900000416441
+pré rápido + ORT fp32,2,3.796599998167949
+pré rápido + ORT fp32,3,3.272000001743436
+pré rápido + ORT fp32,4,3.8604000001214445
+pré rápido + ORT fp32,5,4.3423999995866325
+pré rápido + ORT fp32,6,3.786900000704918
+pré rápido + ORT fp32,7,3.7919999995210674
+pré rápido + ORT fp32,8,3.135800001473399
+pré rápido + ORT fp32,9,4.307899998821085
+pré rápido + ORT fp32,10,4.24869999915245
+pré rápido + ORT fp32,11,3.5016000001633074
+pré rápido + ORT fp32,12,3.769099999772152
+pré rápido + ORT fp32,13,4.175400001258822
+pré rápido + ORT fp32,14,3.1889000019873492
+pré rápido + ORT fp32,15,3.4864999979618005
+pré rápido + ORT fp32,16,4.148500000155764
+pré rápido + ORT fp32,17,3.719600001204526
+pré rápido + ORT fp32,18,3.5930000012740493
+pré rápido + ORT fp32,19,3.2995000001392327
+pré rápido + ORT fp32,20,4.187999998976011
+pré rápido + ORT fp32,21,3.7892999971518293
+pré rápido + ORT fp32,22,3.7142000001040287
+pré rápido + ORT fp32,23,4.1718000029504765
+pré rápido + ORT fp32,24,3.7651999991794582
+pré rápido + ORT fp32,25,3.5306999998283572
+pré rápido + ORT fp32,26,3.453299999819137
+pré rápido + ORT fp32,27,3.8635999990219716
+pré rápido + ORT fp32,28,3.82769999851007
+pré rápido + ORT fp32,29,3.743899997061817
+pré rápido + ORT fp32,30,4.065499997523148
+pré rápido + ORT fp32,31,3.6852000012004282
+pré rápido + ORT fp32,32,3.644299998995848
+pré rápido + ORT fp32,33,4.175099998974474
+pré rápido + ORT fp32,34,3.67769999866141
+pré rápido + ORT fp32,35,3.4201999987999443
+pré rápido + ORT fp32,36,3.573300000425661
+pré rápido + ORT fp32,37,4.0912000004027504
+pré rápido + ORT fp32,38,3.6928999979863875
+pré rápido + ORT fp32,39,3.4723000026133377
+pré rápido + ORT fp32,40,2.8615999981411733
+pré rápido + ORT fp32,41,4.0609999996377155
+pré rápido + ORT fp32,42,3.682700000354089
+pré rápido + ORT fp32,43,3.6221999980625696
+pré rápido + ORT fp32,44,4.060600000229897
+pré rápido + ORT fp32,45,4.037200000311714
+pré rápido + ORT fp32,46,3.616800000600051
+pré rápido + ORT fp32,47,3.631300001870841
+pré rápido + ORT fp32,48,3.942999999708263
+pré rápido + ORT fp32,49,4.415200000948971
+pré rápido + ORT fp32,50,3.4588999988045543
+pré rápido + ORT fp32,51,3.626499998063082
+pré rápido + ORT fp32,52,2.9990000002726447
+pré rápido + ORT fp32,53,3.4033000010822434
+pré rápido + ORT fp32,54,3.7407000017992686
+pré rápido + ORT fp32,55,3.9915999986988027
+pré rápido + ORT fp32,56,3.7234000010357704
+pré rápido + ORT fp32,57,3.9397999971697573
+pré rápido + ORT fp32,58,3.494600001431536
+pré rápido + ORT fp32,59,3.6080999998375773
+pré rápido + ORT fp32,60,4.0173000015784055
+pré rápido + ORT fp32,61,3.351999999722466
+pré rápido + ORT fp32,62,3.580699998565251
+pré rápido + ORT fp32,63,3.081200000451645
+pré rápido + ORT fp32,64,3.324799999973038
+pré rápido + ORT fp32,65,2.9562999989138916
+pré rápido + ORT fp32,66,3.6633000017900486
+pré rápido + ORT fp32,67,3.6333000025479123
+pré rápido + ORT fp32,68,2.972800000861753
+pré rápido + ORT fp32,69,3.567199997632997
+pré rápido + ORT fp32,70,3.9386000025842804
+pré rápido + ORT fp32,71,4.385299998830305
+pré rápido + ORT fp32,72,4.385899999761023
+pré rápido + ORT fp32,73,3.501200000755489
+pré rápido + ORT fp32,74,3.814000003330875
+pré rápido + ORT fp32,75,3.839400000288151
+pré rápido + ORT fp32,76,2.9271999992488418
+pré rápido + ORT fp32,77,3.2917999997152947
+pré rápido + ORT fp32,78,3.497800000332063
+pré rápido + ORT fp32,79,3.4479000023566186
+pré rápido + ORT fp32,80,3.342200001497986
+pré rápido + ORT fp32,81,3.394999999727588
+pré rápido + ORT fp32,82,3.3769999972719233
+pré rápido + ORT fp32,83,4.064100001414772
+pré rápido + ORT fp32,84,3.3718000013323035
+pré rápido + ORT fp32,85,3.517400000419002
+pré rápido + ORT fp32,86,3.6618999984057155
+pré rápido + ORT fp32,87,3.51310000041849
+pré rápido + ORT fp32,88,3.4898999983852264
+pré rápido + ORT fp32,89,3.9895000008982606
+pré rápido + ORT fp32,90,3.8231999969866592
+pré rápido + ORT fp32,91,3.7936000007903203
+pré rápido + ORT fp32,92,3.280000000813743
+pré rápido + ORT fp32,93,3.6094999995839316
+pré rápido + ORT fp32,94,3.2959999989543576
+pré rápido + ORT fp32,95,3.497199999401346
+pré rápido + ORT fp32,96,3.712400000949856
+pré rápido + ORT fp32,97,3.2938999975158367
+pré rápido + ORT fp32,98,3.1234999987646006
+pré rápido + ORT fp32,99,3.477599999314407
+pré rápido + ORT fp32,100,3.6695999988296535
+pré rápido + ORT fp32,101,3.5003000011784025
+pré rápido + ORT fp32,102,3.0942999983381014
+pré rápido + ORT fp32,103,3.290799999376759
+pré rápido + ORT fp32,104,2.9184000013628975
+pré rápido + ORT fp32,105,3.365299999131821
+pré rápido + ORT fp32,106,3.63160000051721
+pré rápido + ORT fp32,107,3.5892999985662755
+pré rápido + ORT fp32,108,3.51290000253357
+pré rápido + ORT fp32,109,3.5071999991487246
+pré rápido + ORT fp32,110,3.1387999988510273
+pré rápido + ORT fp32,111,3.5763000014412683
+pré rápido + ORT fp32,112,3.2772000013210345
+pré rápido + ORT fp32,113,3.614900000684429
+pré rápido + ORT fp32,114,3.248399996664375
+pré rápido + ORT fp32,115,3.277300002082484
+pré rápido + ORT fp32,116,3.4613999996508937
+pré rápido + ORT fp32,117,3.0096000009507407
+pré rápido + ORT fp32,118,3.2503999973414466
+pré rápido + ORT fp32,119,2.895200002967613
+pré rápido + ORT fp32,120,4.106100001081359
+pré rápido + ORT fp32,121,3.4967999999935273
+pré rápido + ORT fp32,122,3.878799998346949
+pré rápido + ORT fp32,123,4.353600001195446
+pré rápido + ORT fp32,124,3.589800002373522
+pré rápido + ORT fp32,125,3.7072000013722572
+pré rápido + ORT fp32,126,3.1062999987625517
+pré rápido + ORT fp32,127,3.8300000014714897
+pré rápido + ORT fp32,128,3.2541000000492204
+pré rápido + ORT fp32,129,2.873199999157805
+pré rápido + ORT fp32,130,3.2451000006403774
+pré rápido + ORT fp32,131,3.933200001483783
+pré rápido + ORT fp32,132,3.402099999220809
+pré rápido + ORT fp32,133,3.9073000007192604
+pré rápido + ORT fp32,134,3.0809000018052757
+pré rápido + ORT fp32,135,3.8381999984267168
+pré rápido + ORT fp32,136,3.278100000898121
+pré rápido + ORT fp32,137,3.2874999997147825
+pré rápido + ORT fp32,138,3.6763000025530346
+pré rápido + ORT fp32,139,3.8665000029141083
+pré rápido + ORT fp32,140,3.4702999982982874
+pré rápido + ORT fp32,141,4.644099997676676
+pré rápido + ORT fp32,142,3.9490000017394777
+pré rápido + ORT fp32,143,3.6815999992541037
+pré rápido + ORT fp32,144,4.083600000740262
+pré rápido + ORT fp32,145,3.1526999991910998
+pré rápido + ORT fp32,146,3.5217000004195143
+pré rápido + ORT fp32,147,3.67529999857652
+pré rápido + ORT fp32,148,3.5225999999966007
+pré rápido + ORT fp32,149,4.767200000060257
+pré rápido + ORT fp32,150,3.9875999973446596
+pré rápido + ORT fp32,151,4.53189999825554
+pré rápido + ORT fp32,152,3.640400002041133
+pré rápido + ORT fp32,153,3.427299998293165
+pré rápido + ORT fp32,154,3.0791999997745734
+pré rápido + ORT fp32,155,4.519999998592539
+pré rápido + ORT fp32,156,3.9251000016520265
+pré rápido + ORT fp32,157,3.238700002839323
+pré rápido + ORT fp32,158,4.327700000430923
+pré rápido + ORT fp32,159,4.110099998797523
+pré rápido + ORT fp32,160,3.699899996718159
+pré rápido + ORT fp32,161,3.3816000031947624
+pré rápido + ORT fp32,162,4.261600002791965
+pré rápido + ORT fp32,163,3.782700001465855
+pré rápido + ORT fp32,164,3.532999999151798
+pré rápido + ORT fp32,165,3.913299999112496
+pré rápido + ORT fp32,166,3.893599998264108
+pré rápido + ORT fp32,167,3.5074000006716233
+pré rápido + ORT fp32,168,3.7422000023070723
+pré rápido + ORT fp32,169,4.435499999090098
+pré rápido + ORT fp32,170,3.572499997972045
+pré rápido + ORT fp32,171,3.89530000029481
+pré rápido + ORT fp32,172,4.33809999958612
+pré rápido + ORT fp32,173,4.1658999980427325
+pré rápido + ORT fp32,174,3.6080999998375773
+pré rápido + ORT fp32,175,4.051600000821054
+pré rápido + ORT fp32,176,4.001499997684732
+pré rápido + ORT fp32,177,3.420700002607191
+pré rápido + ORT fp32,178,3.2386999992013443
+pré rápido + ORT fp32,179,4.289900000003399
+pré rápido + ORT fp32,180,3.841000001557404
+pré rápido + ORT fp32,181,3.046300000278279
+pré rápido + ORT fp32,182,2.873200002795784
+pré rápido + ORT fp32,183,3.324699999211589
+pré rápido + ORT fp32,184,3.5750000024563633
+pré rápido + ORT fp32,185,3.4920999969472177
+pré rápido + ORT fp32,186,3.5437000005913433
+pré rápido + ORT fp32,187,3.4574999990582
+pré rápido + ORT fp32,188,3.8320999992720317
+pré rápido + ORT fp32,189,3.0675999987579416
+pré rápido + ORT fp32,190,3.6878999999316875
+pré rápido + ORT fp32,191,3.7508000023080967
+pré rápido + ORT fp32,192,3.3218999997188803
+pré rápido + ORT fp32,193,3.039600000192877
+pré rápido + ORT fp32,194,3.4888999980466906
+pré rápido + ORT fp32,195,3.311799999210052
+pré rápido + ORT fp32,196,3.6083999984839465
+pré rápido + ORT fp32,197,3.5611999992397614
+pré rápido + ORT fp32,198,3.2602000028418843
+pré rápido + ORT fp32,199,2.954600000521168
+pré rápido + ORT fp32,200,3.9369999976770487
+pré rápido + ORT fp32,201,3.392900001927046
+pré rápido + ORT fp32,202,3.712099998665508
+pré rápido + ORT fp32,203,3.3333999999740627
+pré rápido + ORT fp32,204,3.750300002138829
+pré rápido + ORT fp32,205,3.4515000006649643
+pré rápido + ORT fp32,206,3.6354000003484543
+pré rápido + ORT fp32,207,3.8443000012193806
+pré rápido + ORT fp32,208,3.3709999988786876
+pré rápido + ORT fp32,209,3.716600000188919
+pré rápido + ORT fp32,210,3.46940000235918
+pré rápido + ORT fp32,211,3.66569999823696
+pré rápido + ORT fp32,212,3.415399998630164
+pré rápido + ORT fp32,213,3.958900000725407
+pré rápido + ORT fp32,214,4.159200001595309
+pré rápido + ORT fp32,215,3.542599999491358
+pré rápido + ORT fp32,216,3.1853000000410248
+pré rápido + ORT fp32,217,3.8444999991043005
+pré rápido + ORT fp32,218,4.3904000012844335
+pré rápido + ORT fp32,219,3.6915999990014825
+pré rápido + ORT fp32,220,3.4124999983760063
+pré rápido + ORT fp32,221,3.299300002254313
+pré rápido + ORT fp32,222,3.6976999981561676
+pré rápido + ORT fp32,223,3.7292000015440863
+pré rápido + ORT fp32,224,4.434299997228663
+pré rápido + ORT fp32,225,4.3060999996669125
+pré rápido + ORT fp32,226,3.2205000024987385
+pré rápido + ORT fp32,227,3.577300001779804
+pré rápido + ORT fp32,228,3.7765999986731913
+pré rápido + ORT fp32,229,3.1478999990213197
+pré rápido + ORT fp32,230,4.131099998630816
+pré rápido + ORT fp32,231,3.3452999996370636
+pré rápido + ORT fp32,232,3.7198999998508953
+pré rápido + ORT fp32,233,3.7746000016340986
+pré rápido + ORT fp32,234,3.5637000000861008
+pré rápido + ORT fp32,235,3.030100000614766
+pré rápido + ORT fp32,236,3.4063000020978507
+pré rápido + ORT fp32,237,3.657600002043182
+pré rápido + ORT fp32,238,3.3125000009022187
+pré rápido + ORT fp32,239,3.1256000002031215
+pré rápido + ORT fp32,240,3.855300001305295
+pré rápido + ORT fp32,241,3.8219999987632036
+pré rápido + ORT fp32,242,3.6897999998473097
+pré rápido + ORT fp32,243,4.037799997604452
+pré rápido + ORT fp32,244,4.351800002041273
+pré rápido + ORT fp32,245,3.8289000003715046
+pré rápido + ORT fp32,246,4.2518000009295065
+pré rápido + ORT fp32,247,4.055999997945037
+pré rápido + ORT fp32,248,4.393499999423511
+pré rápido + ORT fp32,249,3.60749999890686
+pré rápido + ORT fp32,250,4.112800001166761
+pré rápido + ORT fp32,251,4.266899999493035
+pré rápido + ORT fp32,252,3.4534000005805865
+pré rápido + ORT fp32,253,3.129999997327104
+pré rápido + ORT fp32,254,3.5943000002589542
+pré rápido + ORT fp32,255,3.562399997463217
+pré rápido + ORT fp32,256,3.288200001406949
+pré rápido + ORT fp32,257,3.1535000016447157
+pré rápido + ORT fp32,258,3.631899999163579
+pré rápido + ORT fp32,259,3.3026000019162893
+pré rápido + ORT fp32,260,3.4797999978763983
+pré rápido + ORT fp32,261,3.503299998556031
+pré rápido + ORT fp32,262,3.407899999729125
+pré rápido + ORT fp32,263,3.5263000027043745
+pré rápido + ORT fp32,264,3.1011999999464024
+pré rápido + ORT fp32,265,3.831699999864213
+pré rápido + ORT fp32,266,3.757500002393499
+pré rápido + ORT fp32,267,3.4267999981238972
+pré rápido + ORT fp32,268,3.3681000022625085
+pré rápido + ORT fp32,269,3.3447999994677957
+pré rápido + ORT fp32,270,3.7232000031508505
+pré rápido + ORT fp32,271,3.513700001349207
+pré rápido + ORT fp32,272,3.321000000141794
+pré rápido + ORT fp32,273,3.275500002928311
+pré rápido + ORT fp32,274,3.4481000002415385
+pré rápido + ORT fp32,275,3.225099997507641
+pré rápido + ORT fp32,276,3.6591000025509857
+pré rápido + ORT fp32,277,3.2805999981064815
+pré rápido + ORT fp32,278,3.8206999997782987
+pré rápido + ORT fp32,279,3.3178000012412667
+pré rápido + ORT fp32,280,3.709799999342067
+pré rápido + ORT fp32,281,3.2299999984388705
+pré rápido + ORT fp32,282,3.5160000006726477
+pré rápido + ORT fp32,283,3.5528000007616356
+pré rápido + ORT fp32,284,3.309100000478793
+pré rápido + ORT fp32,285,3.78640000053565
+pré rápido + ORT fp32,286,3.9580000011483207
+pré rápido + ORT fp32,287,3.097200002230238
+pré rápido + ORT fp32,288,3.760899999178946
+pré rápido + ORT fp32,289,3.778400001465343
+pré rápido + ORT fp32,290,3.946900000300957
+pré rápido + ORT fp32,291,4.45179999951506
+pré rápido + ORT fp32,292,3.817299999354873
+pré rápido + ORT fp32,293,4.402700000355253
+pré rápido + ORT fp32,294,4.045699999551289
+pré rápido + ORT fp32,295,3.829199999017874
+pré rápido + ORT fp32,296,4.09389999913401
+pré rápido + ORT fp32,297,4.339900002378272
+pré rápido + ORT fp32,298,5.077800000435673
+pré rápido + ORT fp32,299,4.474400000617607
+pré rápido + ORT int8,0,1.522799997474067
+pré rápido + ORT int8,1,1.469599999836646
+pré rápido + ORT int8,2,1.0965999972540885
+pré rápido + ORT int8,3,1.272399997105822
+pré rápido + ORT int8,4,1.7105999977502506
+pré rápido + ORT int8,5,1.9777000015892554
+pré rápido + ORT int8,6,1.7685999991954304
+pré rápido + ORT int8,7,1.5868000009504613
+pré rápido + ORT int8,8,0.9961999967345037
+pré rápido + ORT int8,9,1.828899999964051
+pré rápido + ORT int8,10,1.940999998623738
+pré rápido + ORT int8,11,1.4016000022820663
+pré rápido + ORT int8,12,1.1691999970935285
+pré rápido + ORT int8,13,2.00330000006943
+pré rápido + ORT int8,14,1.464299999497598
+pré rápido + ORT int8,15,1.4628999997512437
+pré rápido + ORT int8,16,2.082999999402091
+pré rápido + ORT int8,17,1.6152999996847939
+pré rápido + ORT int8,18,1.5643000006093644
+pré rápido + ORT int8,19,1.4351999998325482
+pré rápido + ORT int8,20,1.4417000020330306
+pré rápido + ORT int8,21,1.51680000271881
+pré rápido + ORT int8,22,1.8216999997093808
+pré rápido + ORT int8,23,1.6042999995988794
+pré rápido + ORT int8,24,1.6681999986758456
+pré rápido + ORT int8,25,1.5401999989990145
+pré rápido + ORT int8,26,1.445199999579927
+pré rápido + ORT int8,27,1.3327000015124213
+pré rápido + ORT int8,28,1.4959000000089873
+pré rápido + ORT int8,29,1.7155000023194589
+pré rápido + ORT int8,30,1.5242999979818705
+pré rápido + ORT int8,31,1.8487999986973591
+pré rápido + ORT int8,32,1.7095000002882443
+pré rápido + ORT int8,33,1.6945999996096361
+pré rápido + ORT int8,34,1.600999999936903
+pré rápido + ORT int8,35,1.6227999985858332
+pré rápido + ORT int8,36,1.6601000024820678
+pré rápido + ORT int8,37,1.7626000008021947
+pré rápido + ORT int8,38,1.863599998614518
+pré rápido + ORT int8,39,1.8803999992087483
+pré rápido + ORT int8,40,1.0686000023270026
+pré rápido + ORT int8,41,1.549900000100024
+pré rápido + ORT int8,42,1.1644999976851977
+pré rápido + ORT int8,43,1.1785999995481689
+pré rápido + ORT int8,44,1.424800000677351
+pré rápido + ORT int8,45,1.38140000126441
+pré rápido + ORT int8,46,1.3992000021971762
+pré rápido + ORT int8,47,1.8751999996311497
+pré rápido + ORT int8,48,1.8228000008093659
+pré rápido + ORT int8,49,2.1100000012665987
+pré rápido + ORT int8,50,1.525300001958385
+pré rápido + ORT int8,51,1.8167999987781513
+pré rápido + ORT int8,52,1.0881000016524922
+pré rápido + ORT int8,53,1.5085999984876253
+pré rápido + ORT int8,54,1.4779999983147718
+pré rápido + ORT int8,55,1.2434000018402003
+pré rápido + ORT int8,56,1.3280000021040905
+pré rápido + ORT int8,57,1.4339999979711138
+pré rápido + ORT int8,58,1.2210999993840232
+pré rápido + ORT int8,59,1.2184999977762345
+pré rápido + ORT int8,60,1.7368000007991213
+pré rápido + ORT int8,61,1.539299999421928
+pré rápido + ORT int8,62,1.7529999968246557
+pré rápido + ORT int8,63,1.1372000008122995
+pré rápido + ORT int8,64,1.5050000001792796
+pré rápido + ORT int8,65,1.157399998191977
+pré rápido + ORT int8,66,1.8856000024243258
+pré rápido + ORT int8,67,1.5192000028037
+pré rápido + ORT int8,68,1.1568000008992385
+pré rápido + ORT int8,69,1.5869999988353811
+pré rápido + ORT int8,70,1.9438000017544255
+pré rápido + ORT int8,71,1.5726999990874901
+pré rápido + ORT int8,72,1.6533000016352162
+pré rápido + ORT int8,73,1.1064000027545262
+pré rápido + ORT int8,74,1.0523999990255106
+pré rápido + ORT int8,75,1.7262000001210254
+pré rápido + ORT int8,76,1.0494000016478822
+pré rápido + ORT int8,77,1.0898000000452157
+pré rápido + ORT int8,78,0.9534999990137294
+pré rápido + ORT int8,79,1.3792999998258892
+pré rápido + ORT int8,80,1.831300000048941
+pré rápido + ORT int8,81,1.2829000006604474
+pré rápido + ORT int8,82,1.331300001766067
+pré rápido + ORT int8,83,1.4474999989033677
+pré rápido + ORT int8,84,1.563899997563567
+pré rápido + ORT int8,85,1.0147000029974151
+pré rápido + ORT int8,86,1.5227000003505964
+pré rápido + ORT int8,87,1.4957000021240674
+pré rápido + ORT int8,88,1.4733999996678904
+pré rápido + ORT int8,89,1.670199999352917
+pré rápido + ORT int8,90,1.4943999995011836
+pré rápido + ORT int8,91,1.7392000008840114
+pré rápido + ORT int8,92,1.1905999999726191
+pré rápido + ORT int8,93,1.565000002301531
+pré rápido + ORT int8,94,1.3690999985556118
+pré rápido + ORT int8,95,1.6155000012076925
+pré rápido + ORT int8,96,1.4784000013605691
+pré rápido + ORT int8,97,1.2325999996392056
+pré rápido + ORT int8,98,1.263699999981327
+pré rápido + ORT int8,99,1.3198999986343551
+pré rápido + ORT int8,100,1.595699999597855
+pré rápido + ORT int8,101,1.5669999993406236
+pré rápido + ORT int8,102,1.224800002091797
+pré rápido + ORT int8,103,1.439399999071611
+pré rápido + ORT int8,104,1.0812000000441913
+pré rápido + ORT int8,105,1.3424999997369014
+pré rápido + ORT int8,106,1.4162000006763265
+pré rápido + ORT int8,107,1.322300002357224
+pré rápido + ORT int8,108,1.3097000010020565
+pré rápido + ORT int8,109,1.3528000017686281
+pré rápido + ORT int8,110,1.139200001489371
+pré rápido + ORT int8,111,1.3410000028670765
+pré rápido + ORT int8,112,1.4257000002544373
+pré rápido + ORT int8,113,1.7805999996198807
+pré rápido + ORT int8,114,1.391200003126869
+pré rápido + ORT int8,115,1.38639999931911
+pré rápido + ORT int8,116,1.5762000002723653
+pré rápido + ORT int8,117,1.11770000148681
+pré rápido + ORT int8,118,1.468300000851741
+pré rápido + ORT int8,119,1.3656000010087155
+pré rápido + ORT int8,120,1.4590999999199994
+pré rápido + ORT int8,121,2.445800000714371
+pré rápido + ORT int8,122,1.8002999968302902
+pré rápido + ORT int8,123,1.6233999995165505
+pré rápido + ORT int8,124,1.3306000000739004
+pré rápido + ORT int8,125,1.8913999992946628
+pré rápido + ORT int8,126,1.382399997964967
+pré rápido + ORT int8,127,1.1104000004706904
+pré rápido + ORT int8,128,1.2564999997266568
+pré rápido + ORT int8,129,1.141499997174833
+pré rápido + ORT int8,130,1.6778999997768551
+pré rápido + ORT int8,131,1.6357999993488193
+pré rápido + ORT int8,132,1.8846999992092606
+pré rápido + ORT int8,133,1.777000001311535
+pré rápido + ORT int8,134,1.164100001915358
+pré rápido + ORT int8,135,1.4155999997456092
+pré rápido + ORT int8,136,1.1305000007268973
+pré rápido + ORT int8,137,1.285700000153156
+pré rápido + ORT int8,138,1.9745999998121988
+pré rápido + ORT int8,139,2.0568999971146695
+pré rápido + ORT int8,140,1.2158999998064246
+pré rápido + ORT int8,141,1.6668999996909406
+pré rápido + ORT int8,142,1.3866999979654793
+pré rápido + ORT int8,143,1.5985000027285423
+pré rápido + ORT int8,144,1.6929000012169126
+pré rápido + ORT int8,145,1.0240999981760979
+pré rápido + ORT int8,146,1.217600001837127
+pré rápido + ORT int8,147,2.037500002188608
+pré rápido + ORT int8,148,2.0191000003251247
+pré rápido + ORT int8,149,1.9604999979492277
+pré rápido + ORT int8,150,1.686600000539329
+pré rápido + ORT int8,151,1.8440999992890283
+pré rápido + ORT int8,152,1.4441000021179207
+pré rápido + ORT int8,153,1.9336999976076186
+pré rápido + ORT int8,154,1.3680000010936055
+pré rápido + ORT int8,155,2.153999997972278
+pré rápido + ORT int8,156,2.5241000003006775
+pré rápido + ORT int8,157,1.3987999991513789
+pré rápido + ORT int8,158,2.596900001663016
+pré rápido + ORT int8,159,2.722500001254957
+pré rápido + ORT int8,160,1.78310000046622
+pré rápido + ORT int8,161,1.4334000006783754
+pré rápido + ORT int8,162,1.3710999992326833
+pré rápido + ORT int8,163,1.390900000842521
+pré rápido + ORT int8,164,2.289500000188127
+pré rápido + ORT int8,165,1.5241000000969507
+pré rápido + ORT int8,166,2.4515000004612375
+pré rápido + ORT int8,167,1.857499999459833
+pré rápido + ORT int8,168,2.4623999997857027
+pré rápido + ORT int8,169,2.442599998175865
+pré rápido + ORT int8,170,1.748400001815753
+pré rápido + ORT int8,171,2.336400000785943
+pré rápido + ORT int8,172,2.403899998171255
+pré rápido + ORT int8,173,2.090199999656761
+pré rápido + ORT int8,174,2.316000001883367
+pré rápido + ORT int8,175,1.7621999977563974
+pré rápido + ORT int8,176,2.1998000011080876
+pré rápido + ORT int8,177,1.7681999997876119
+pré rápido + ORT int8,178,1.3567999994847924
+pré rápido + ORT int8,179,1.6670999975758605
+pré rápido + ORT int8,180,1.4831999978923704
+pré rápido + ORT int8,181,1.120900000387337
+pré rápido + ORT int8,182,1.034000000800006
+pré rápido + ORT int8,183,1.4307999990705866
+pré rápido + ORT int8,184,1.3571000017691404
+pré rápido + ORT int8,185,1.4645999981439672
+pré rápido + ORT int8,186,1.8551000030129217
+pré rápido + ORT int8,187,1.7875999983516522
+pré rápido + ORT int8,188,1.6405999995185994
+pré rápido + ORT int8,189,1.0130000009667128
+pré rápido + ORT int8,190,1.6381999994337093
+pré rápido + ORT int8,191,1.6720999992685392
+pré rápido + ORT int8,192,1.2110999996366445
+pré rápido + ORT int8,193,0.9323999984189868
+pré rápido + ORT int8,194,1.3942000005044974
+pré rápido + ORT int8,195,1.2093000004824717
+pré rápido + ORT int8,196,1.8294000001333188
+pré rápido + ORT int8,197,1.4131999996607192
+pré rápido + ORT int8,198,1.2334000020928215
+pré rápido + ORT int8,199,1.0765000006358605
+pré rápido + ORT int8,200,1.6519999990123324
+pré rápido + ORT int8,201,1.3429999999061693
+pré rápido + ORT int8,202,2.4082999989332166
+pré rápido + ORT int8,203,1.5411999993375503
+pré rápido + ORT int8,204,2.5437000003876165
+pré rápido + ORT int8,205,2.328399998077657
+pré rápido + ORT int8,206,2.201800001785159
+pré rápido + ORT int8,207,1.9226000003982335
+pré rápido + ORT int8,208,1.598899998498382
+pré rápido + ORT int8,209,1.644000003580004
+pré rápido + ORT int8,210,1.600499999767635
+pré rápido + ORT int8,211,1.6190999995160382
+pré rápido + ORT int8,212,1.403299997036811
+pré rápido + ORT int8,213,1.8421000022499356
+pré rápido + ORT int8,214,1.5585000001010485
+pré rápido + ORT int8,215,1.448700000764802
+pré rápido + ORT int8,216,1.2335999999777414
+pré rápido + ORT int8,217,1.4636000014434103
+pré rápido + ORT int8,218,1.6333999992639292
+pré rápido + ORT int8,219,1.2129999995522667
+pré rápido + ORT int8,220,1.0164999985136092
+pré rápido + ORT int8,221,0.8975000018835999
+pré rápido + ORT int8,222,1.070300000719726
+pré rápido + ORT int8,223,1.3968999992357567
+pré rápido + ORT int8,224,2.6270999987900723
+pré rápido + ORT int8,225,2.427999999781605
+pré rápido + ORT int8,226,1.7809000019042287
+pré rápido + ORT int8,227,2.186599998822203
+pré rápido + ORT int8,228,2.260000001115259
+pré rápido + ORT int8,229,1.4110000010987278
+pré rápido + ORT int8,230,2.33719999960158
+pré rápido + ORT int8,231,1.2447000008251052
+pré rápido + ORT int8,232,1.5983999983291142
+pré rápido + ORT int8,233,1.6700000014679972
+pré rápido + ORT int8,234,1.5696000009484123
+pré rápido + ORT int8,235,1.2734000010823365
+pré rápido + ORT int8,236,1.1847999994643033
+pré rápido + ORT int8,237,1.7704999991110526
+pré rápido + ORT int8,238,1.7728000020724721
+pré rápido + ORT int8,239,1.759000002493849
+pré rápido + ORT int8,240,2.2640999995928723
+pré rápido + ORT int8,241,1.9549999997252598
+pré rápido + ORT int8,242,1.6394000012951437
+pré rápido + ORT int8,243,1.8316999994567595
+pré rápido + ORT int8,244,1.450499999918975
+pré rápido + ORT int8,245,1.7275999998673797
+pré rápido + ORT int8,246,1.591199998074444
+pré rápido + ORT int8,247,2.3249000005307607
+pré rápido + ORT int8,248,1.8070000005536713
+pré rápido + ORT int8,249,1.1943999998038635
+pré rápido + ORT int8,250,1.757900001393864
+pré rápido + ORT int8,251,1.3413999986369163
+pré rápido + ORT int8,252,1.3050000015937258
+pré rápido + ORT int8,253,1.1407999991206452
+pré rápido + ORT int8,254,1.2533000008261297
+pré rápido + ORT int8,255,1.7197000015585218
+pré rápido + ORT int8,256,1.3480999987223186
+pré rápido + ORT int8,257,1.5929000001051463
+pré rápido + ORT int8,258,1.6165000015462283
+pré rápido + ORT int8,259,1.2299000009079464
+pré rápido + ORT int8,260,2.0036999994772486
+pré rápido + ORT int8,261,1.665700001467485
+pré rápido + ORT int8,262,1.1795999998867046
+pré rápido + ORT int8,263,1.5554999990854412
+pré rápido + ORT int8,264,1.2472000016714446
+pré rápido + ORT int8,265,1.6931999998632818
+pré rápido + ORT int8,266,1.464499997382518
+pré rápido + ORT int8,267,2.1696000003430527
+pré rápido + ORT int8,268,1.373700000840472
+pré rápido + ORT int8,269,1.2607000026036985
+pré rápido + ORT int8,270,2.1246999967843294
+pré rápido + ORT int8,271,1.5660999997635372
+pré rápido + ORT int8,272,1.5829000003577676
+pré rápido + ORT int8,273,1.579300002049422
+pré rápido + ORT int8,274,1.4960999978939071
+pré rápido + ORT int8,275,1.1549000009836163
+pré rápido + ORT int8,276,1.7256999999517575
+pré rápido + ORT int8,277,1.6180999991775025
+pré rápido + ORT int8,278,1.9122000012430362
+pré rápido + ORT int8,279,1.4539000003424007
+pré rápido + ORT int8,280,1.6467999994347338
+pré rápido + ORT int8,281,1.4848999999230728
+pré rápido + ORT int8,282,1.1639000003924593
+pré rápido + ORT int8,283,1.6743000014685094
+pré rápido + ORT int8,284,1.6199999990931246
+pré rápido + ORT int8,285,1.9107000007352326
+pré rápido + ORT int8,286,1.5389000000141095
+pré rápido + ORT int8,287,1.320399998803623
+pré rápido + ORT int8,288,1.7250000018975697
+pré rápido + ORT int8,289,1.7006999987643212
+pré rápido + ORT int8,290,1.6904000003705733
+pré rápido + ORT int8,291,1.8178999998781364
+pré rápido + ORT int8,292,1.5333999981521629
+pré rápido + ORT int8,293,1.571599997987505
+pré rápido + ORT int8,294,1.5497000022151042
+pré rápido + ORT int8,295,1.501099999586586
+pré rápido + ORT int8,296,1.3318000019353349
+pré rápido + ORT int8,297,2.0414999999047723
+pré rápido + ORT int8,298,1.6232999987551011
+pré rápido + ORT int8,299,1.5413000000989996
