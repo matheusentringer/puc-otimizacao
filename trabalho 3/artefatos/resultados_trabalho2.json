@@ -1,0 +1,390 @@
+{
+  "gerado_em": "2026-12-17T14:37:15-03:00",
+  "ficha": {
+    "onde": "máquina própria",
+    "cpu": "AMD Ryzen 5 5600 6-Core Processor",
+    "nucleos_logicos": "12",
+    "ram": "15.9 GB",
+    "l3": "",
+    "simd": "SSE42 AVX F16C FMA3 AVX2",
+    "sistema": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.6",
+    "nucleos_fisicos": "6",
+    "freq_mhz": "3501 (máx. 3501)",
+    "cpu_ocupada_pct": "21.4",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "numba": "0.68.1",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "psutil": "7.2.2",
+    "threads_torch": "2",
+    "threads_interop_torch": "6",
+    "threads_torch_configurados": "torch.set_num_threads(2)",
+    "threads_onnxruntime": "sessao_onnx(threads=2): intra_op 2, inter_op 1, spin desligado",
+    "motor_quantizacao_torch": "onednn"
+  },
+  "ponto_de_partida": {
+    "f1_ref": 0.9135920516599307,
+    "reproduz_m1": true,
+    "baseline_m1": {
+      "nome": "baseline · chamados variados (textos_teste)",
+      "p50": 9.848050001892261,
+      "p95": 11.44064999934926,
+      "p99": 12.573993994665216,
+      "cv": 14.899440310220305,
+      "n": 100,
+      "media": 9.530984000011813,
+      "aquecimento": 10,
+      "throughput": 101.54294503052424
+    },
+    "threads_m1": "4",
+    "n_verificacao": 4000,
+    "n_teste": 800,
+    "f1_por_classe_ref": [
+      0.9173387096774194,
+      0.9030333167578319,
+      0.927536231884058,
+      0.9064599483204134
+    ]
+  },
+  "orcamento": {
+    "queda_max_pp": 1.0,
+    "n_conjunto": 4000,
+    "confianca": 0.95,
+    "declarado_em": "2026-12-10T22:52:39-03:00",
+    "largura_ic": {
+      "teste": {
+        "n": 800,
+        "ic_inf": -0.39209704398870165,
+        "ic_sup": 0.0,
+        "largura": 0.39209704398870165,
+        "conclusao": "DENTRO"
+      },
+      "verificacao": {
+        "n": 4000,
+        "ic_inf": -0.16775470523022026,
+        "ic_sup": 0.10245172942463465,
+        "largura": 0.27020643465485494,
+        "conclusao": "DENTRO"
+      }
+    }
+  },
+  "formato": {
+    "torch": "2.15.0+cpu",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "opset": 17,
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "nos": {
+      "ort_fp32": {
+        "sem otimização": 7,
+        "ORT_ENABLE_ALL (padrão)": 4
+      },
+      "ort_int8": {
+        "sem otimização": 27,
+        "ORT_ENABLE_ALL (padrão)": 7
+      }
+    }
+  },
+  "equivalencia": {
+    "tolerancia": "np.allclose(logits, logits_ref, atol=1e-5), 4.000 chamados",
+    "variantes": {
+      "int8_dinamico": {
+        "allclose": false,
+        "dif_max": 0.36493468284606934,
+        "alteradas": 19
+      },
+      "int8_estatico": {
+        "allclose": false,
+        "dif_max": 1.307154655456543,
+        "alteradas": 17
+      },
+      "ort_fp32": {
+        "allclose": true,
+        "dif_max": 1.9073486328125e-06,
+        "alteradas": 0
+      },
+      "ort_int8": {
+        "allclose": false,
+        "dif_max": 0.1745002269744873,
+        "alteradas": 7
+      }
+    },
+    "int8_torch_vs_ort": 18
+  },
+  "qualidade": {
+    "int8_dinamico": {
+      "f1": 0.9138213958582831,
+      "queda_pp": -0.022934419835241027,
+      "ic_inf": -0.22590135532723257,
+      "ic_sup": 0.1801321245193432,
+      "p_mcnemar": 1.0,
+      "so_ref": 8,
+      "so_novo": 9,
+      "alteradas": 19,
+      "veredito": "DENTRO",
+      "f1_por_classe": [
+        0.9167927382753404,
+        0.9035785288270378,
+        0.9290197971994205,
+        0.905894519131334
+      ]
+    },
+    "int8_estatico": {
+      "f1": 0.9133176350438287,
+      "queda_pp": 0.02744166161020578,
+      "ic_inf": -0.1708550330460073,
+      "ic_sup": 0.22621477535093054,
+      "p_mcnemar": 1.0,
+      "so_ref": 8,
+      "so_novo": 7,
+      "alteradas": 17,
+      "veredito": "DENTRO",
+      "f1_por_classe": [
+        0.9191361125062782,
+        0.9003470500743679,
+        0.9289511841469309,
+        0.9048361934477379
+      ]
+    },
+    "ort_fp32": {
+      "f1": 0.9135920516599307,
+      "queda_pp": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "p_mcnemar": 1.0,
+      "so_ref": 0,
+      "so_novo": 0,
+      "alteradas": 0,
+      "veredito": "DENTRO",
+      "f1_por_classe": [
+        0.9173387096774194,
+        0.9030333167578319,
+        0.927536231884058,
+        0.9064599483204134
+      ]
+    },
+    "ort_int8": {
+      "f1": 0.9138236013456034,
+      "queda_pp": -0.023154968567262735,
+      "ic_inf": -0.16775470523022026,
+      "ic_sup": 0.10245172942463465,
+      "p_mcnemar": 1.0,
+      "so_ref": 3,
+      "so_novo": 4,
+      "alteradas": 7,
+      "veredito": "DENTRO",
+      "f1_por_classe": [
+        0.9168765743073047,
+        0.9033864541832669,
+        0.9285714285714286,
+        0.9064599483204134
+      ]
+    }
+  },
+  "memoria": {
+    "fp32": {
+      "rss_antes_mb": 221.47072,
+      "rss_depois_mb": 317.652992,
+      "pico_mb": 317.657088,
+      "modelo_mb": 96.18227199999998
+    },
+    "int8_dinamico": {
+      "rss_antes_mb": 221.249536,
+      "rss_depois_mb": 280.621056,
+      "pico_mb": 280.625152,
+      "modelo_mb": 59.371520000000004
+    },
+    "int8_estatico": {
+      "rss_antes_mb": 221.863936,
+      "rss_depois_mb": 281.972736,
+      "pico_mb": 281.976832,
+      "modelo_mb": 60.1088
+    },
+    "ort_fp32": {
+      "rss_antes_mb": 221.63456,
+      "rss_depois_mb": 320.32768,
+      "pico_mb": 361.984,
+      "modelo_mb": 98.69312
+    },
+    "ort_int8": {
+      "rss_antes_mb": 221.126656,
+      "rss_depois_mb": 249.42592,
+      "pico_mb": 259.457024,
+      "modelo_mb": 28.299263999999994
+    }
+  },
+  "disco": {
+    "fp32": 94.446733,
+    "int8_dinamico": 23.639923,
+    "int8_estatico": 23.765269,
+    "ort_fp32": 94.44471,
+    "ort_int8": 23.639407
+  },
+  "ganho": {
+    "variantes": {
+      "baseline (Trabalho 01)": {
+        "nome": "baseline (Trabalho 01)",
+        "p50": 9.766199998921365,
+        "p95": 12.17741000073147,
+        "p99": 14.025168002226554,
+        "cv": 15.985037606913558,
+        "n": 300,
+        "throughput": 102.39397105429396,
+        "aquecimento_por_rodada": 5,
+        "rodadas": 10
+      },
+      "pré rápido + fp32 (PyTorch)": {
+        "nome": "pré rápido + fp32 (PyTorch)",
+        "p50": 4.580299999361159,
+        "p95": 5.505245001222647,
+        "p99": 6.221486000395089,
+        "cv": 9.976583607602286,
+        "n": 300,
+        "throughput": 218.32631053413002,
+        "aquecimento_por_rodada": 5,
+        "rodadas": 10
+      },
+      "pré rápido + int8 dinâmico": {
+        "nome": "pré rápido + int8 dinâmico",
+        "p50": 2.8541000010591233,
+        "p95": 3.758005000781851,
+        "p99": 4.285175000331944,
+        "cv": 21.246074147269727,
+        "n": 300,
+        "throughput": 350.3731472719637,
+        "aquecimento_por_rodada": 5,
+        "rodadas": 10
+      },
+      "pré rápido + int8 estático": {
+        "nome": "pré rápido + int8 estático",
+        "p50": 2.9017000015301164,
+        "p95": 3.660235002462287,
+        "p99": 4.107583000331941,
+        "cv": 13.106706665095297,
+        "n": 300,
+        "throughput": 344.6255641426346,
+        "aquecimento_por_rodada": 5,
+        "rodadas": 10
+      },
+      "pré rápido + ORT fp32": {
+        "nome": "pré rápido + ORT fp32",
+        "p50": 3.6122000001341803,
+        "p95": 4.355185001077189,
+        "p99": 4.53302199824975,
+        "cv": 10.5266101072801,
+        "n": 300,
+        "throughput": 276.83959912597686,
+        "aquecimento_por_rodada": 5,
+        "rodadas": 10
+      },
+      "pré rápido + ORT int8": {
+        "nome": "pré rápido + ORT int8",
+        "p50": 1.5498000011575641,
+        "p95": 2.3250750004081056,
+        "p99": 2.54423200040037,
+        "cv": 22.152111915364735,
+        "n": 300,
+        "throughput": 645.2445472016312,
+        "aquecimento_por_rodada": 5,
+        "rodadas": 10
+      }
+    },
+    "chave": {
+      "pré rápido + int8 dinâmico": "int8_dinamico",
+      "pré rápido + int8 estático": "int8_estatico",
+      "pré rápido + ORT fp32": "ort_fp32",
+      "pré rápido + ORT int8": "ort_int8",
+      "pré rápido + fp32 (PyTorch)": "fp32",
+      "baseline (Trabalho 01)": "fp32"
+    },
+    "contrato": {
+      "baseline (Trabalho 01)": {
+        "p95_ok": false,
+        "throughput_ok": false,
+        "artefato_ok": false,
+        "qualidade_ok": true,
+        "custo": 280.32,
+        "replicas": 4,
+        "custo_ok": false,
+        "memoria_ok": true,
+        "atende": false
+      },
+      "pré rápido + fp32 (PyTorch)": {
+        "p95_ok": false,
+        "throughput_ok": false,
+        "artefato_ok": false,
+        "qualidade_ok": true,
+        "custo": 140.16,
+        "replicas": 2,
+        "custo_ok": true,
+        "memoria_ok": true,
+        "atende": false
+      },
+      "pré rápido + int8 dinâmico": {
+        "p95_ok": true,
+        "throughput_ok": false,
+        "artefato_ok": true,
+        "qualidade_ok": true,
+        "custo": 140.16,
+        "replicas": 2,
+        "custo_ok": true,
+        "memoria_ok": true,
+        "atende": false
+      },
+      "pré rápido + int8 estático": {
+        "p95_ok": true,
+        "throughput_ok": false,
+        "artefato_ok": true,
+        "qualidade_ok": true,
+        "custo": 140.16,
+        "replicas": 2,
+        "custo_ok": true,
+        "memoria_ok": true,
+        "atende": false
+      },
+      "pré rápido + ORT fp32": {
+        "p95_ok": false,
+        "throughput_ok": false,
+        "artefato_ok": false,
+        "qualidade_ok": true,
+        "custo": 140.16,
+        "replicas": 2,
+        "custo_ok": true,
+        "memoria_ok": true,
+        "atende": false
+      },
+      "pré rápido + ORT int8": {
+        "p95_ok": true,
+        "throughput_ok": true,
+        "artefato_ok": true,
+        "qualidade_ok": true,
+        "custo": 70.08,
+        "replicas": 1,
+        "custo_ok": true,
+        "memoria_ok": true,
+        "atende": true
+      }
+    },
+    "rodadas": 10,
+    "n_rodada": 30,
+    "aquecimento": 5
+  },
+  "decisao": {
+    "elegiveis": [
+      "pré rápido + int8 dinâmico",
+      "pré rápido + int8 estático",
+      "pré rápido + ORT int8"
+    ],
+    "escolhida": "pré rápido + ORT int8",
+    "chave": "ort_int8",
+    "faltam": []
+  },
+  "arquivos": {
+    "n_variantes": 6,
+    "n_amostras": 1800
+  }
+}
