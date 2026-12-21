@@ -1,0 +1,126 @@
+{
+  "registrado_em": "19/12/2026 (resposta colada pelo autor; íntegra em resposta_ia.md); ferramenta/modelo: Claude Opus 5.5, em uma conversa separada",
+  "prompt": "Anexei o `tartaruga.py`, um serviço que classifica chamados de suporte em P1 a P4, e o `servidor_m3.py`, a réplica que vou medir. A variante atual usa `preprocess_rapido` e uma MLP de 23,6 M parâmetros em ONNX Runtime int8 (23,6 MB). Um chamado por vez, com 2 threads, ela faz p50 de 1,55 ms, p95 de 2,33 ms e 645 req/s num Ryzen 5 5600 (Windows, Python 3.12).\nA demanda de pico vai de 400 para 1.600 req/s. O contrato continua: p95 ≤ 4 ms fim a fim, artefato ≤ 30 MB, queda de macro-F1 ≤ 1,0 p.p. (pior caso do IC de 95%) e US$ 150/mês. Cada réplica tem 2 vCPU e custa US$ 70,08/mês, então cabem 2 réplicas, e cada uma precisa atender 800 req/s.\nVou medir com carga aberta (Poisson, latência contada do horário agendado), com a réplica presa a 2 núcleos e o gerador em outro processo: 1. 1 processo com 2 threads do ONNX Runtime contra 2 processos com 1 thread cada; 2. o `preprocess_rapido` atual contra o `preprocess_numba`, que exige retreino; 3. sem lote contra lote dinâmico; 4. 2 réplicas juntas a 1.600 req/s.\nQual é a sua principal sugestão para atender o pico dentro do contrato, e por quê? Faça também previsões numéricas que eu possa conferir: o p95 a 800 req/s em 1 réplica para cada combinação dos itens 1 e 2; se o lote dinâmico melhora ou piora o p95 a 800 req/s, e com que N e T; a vazão máxima de 1 réplica com p95 ≤ 4 ms na sua configuração preferida; o p95 das 2 réplicas a 1.600 req/s; e a queda de F1 do retreino. Dê números, mesmo que aproximados.",
+  "trecho": "“troque para o preprocess_numba (retreinar e quantizar de novo em int8). Mantenha 1 processo com 2 threads e use lote dinâmico oportunista: N = 8, T = 0.” Sobre processos: “Uma cópia de 23,6 MB cabe nos 32 MB de L3 do 5600. Duas cópias (47 MB) não cabem”. Sobre lote: “o lote não ajuda o p95 a 800 req/s, onde ainda sobra folga. Ele ajuda a vazão máxima.”",
+  "regra": "Previsão com faixa vale a própria faixa; só com “~”, ±20% do número. A regra foi fixada antes da medição final.",
+  "afirmacoes": [
+    {
+      "afirmacao": "rapido, 1 processo × 2 threads, 800 req/s: fila cresce sem parar (p95 em teste de 10 s)",
+      "previsao": "~1 a 3 s",
+      "lo": 1,
+      "hi": 3,
+      "medido": "CG['rapido 1p×2t'][L8]['p95'] / 1000",
+      "casas": 2,
+      "unidade": " s"
+    },
+    {
+      "afirmacao": "rapido, 1 processo × 2 threads: vazão que aguenta",
+      "previsao": "~620 req/s",
+      "lo": 496,
+      "hi": 744,
+      "medido": "CG['rapido 1p×2t'][L8]['vazao']",
+      "casas": 0,
+      "unidade": " req/s"
+    },
+    {
+      "afirmacao": "rapido, 2 processos × 1 thread, 800 req/s: p95",
+      "previsao": "~8 ms (5 a 15)",
+      "lo": 5,
+      "hi": 15,
+      "medido": "CG['rapido 2p×1t'][L8]['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "numba, 1 processo × 2 threads, 800 req/s: p95",
+      "previsao": "~1,8 ms (1,4 a 2,5)",
+      "lo": 1.4,
+      "hi": 2.5,
+      "medido": "CG['numba 1p×2t'][L8]['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "numba, 2 processos × 1 thread, 800 req/s: p95",
+      "previsao": "~2,0 ms (1,5 a 2,8)",
+      "lo": 1.5,
+      "hi": 2.8,
+      "medido": "CG['numba 2p×1t'][L8]['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "Lote N = 8, T = 0, 800 req/s: p95",
+      "previsao": "~1,7 ms",
+      "lo": 1.36,
+      "hi": 2.04,
+      "medido": "HIP['lote']['N=8, T=0']['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "Lote N = 4, T = 1 ms, 800 req/s: p95",
+      "previsao": "~2,6 ms",
+      "lo": 2.08,
+      "hi": 3.12,
+      "medido": "HIP['lote']['N=4, T=1']['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "Lote N = 8, T = 2 ms, 800 req/s: p95",
+      "previsao": "~3,5 a 4 ms",
+      "lo": 3.5,
+      "hi": 4.0,
+      "medido": "HIP['lote']['N=8, T=2']['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "N = 8, T = 0: vazão máxima de 1 réplica com p95 ≤ 4 ms",
+      "previsao": "~2.200 req/s (1.700 a 2.800)",
+      "lo": 1700,
+      "hi": 2800,
+      "medido": "HIP['vazao_max']['N=8, T=0']",
+      "casas": 0,
+      "unidade": " req/s"
+    },
+    {
+      "afirmacao": "Sem lote: vazão máxima de 1 réplica com p95 ≤ 4 ms",
+      "previsao": "~1.250 req/s",
+      "lo": 1000,
+      "hi": 1500,
+      "medido": "HIP['vazao_max']['sem lote']",
+      "casas": 0,
+      "unidade": " req/s"
+    },
+    {
+      "afirmacao": "N = 8, T = 0: p95 de 2 réplicas a 1.600 req/s",
+      "previsao": "~2,4 ms (1,9 a 3,3)",
+      "lo": 1.9,
+      "hi": 3.3,
+      "medido": "PICO[HIP['config']]['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "Retreino: queda pontual de F1",
+      "previsao": "~+0,3 p.p. (−0,4 a +0,8)",
+      "lo": -0.4,
+      "hi": 0.8,
+      "medido": "QL['variantes']['numba_lote1']['queda_pp']",
+      "casas": 2,
+      "unidade": " p.p."
+    },
+    {
+      "afirmacao": "Retreino: discordâncias no McNemar",
+      "previsao": "~150 a 250",
+      "lo": 150,
+      "hi": 250,
+      "medido": "QL['variantes']['numba_lote1']['discordancias']",
+      "casas": 0,
+      "unidade": ""
+    }
+  ],
+  "conclusao": ""
+}

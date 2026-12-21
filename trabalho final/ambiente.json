@@ -1,0 +1,13 @@
+{
+ "cpu": "AMD Ryzen 5 5600 6-Core Processor",
+ "vcpu": 2,
+ "memoria_gb": 15.9,
+ "so": "Windows-10-10.0.19045-SP0",
+ "python": "3.12.6",
+ "torch": "2.15.0",
+ "threads": 2,
+ "data": "2026-12-20",
+ "outros_processos": "CPU total 7.3% em 5 s antes da medição; acima de 1% de um núcleo: System 19.2%, dwm.exe 2.4%, claude.exe 1.5%",
+ "vazao_req_s": 1400.0,
+ "maquina": "12 CPUs lógicas; cada réplica presa a 2"
+}

@@ -1,0 +1,11 @@
+{
+ "n": 200,
+ "aquecimento": 20,
+ "tolerancia_pct": 10.0,
+ "janela": 10,
+ "cpus": [
+  2,
+  4
+ ],
+ "cv_p95_pct": 0.6162049828546985
+}

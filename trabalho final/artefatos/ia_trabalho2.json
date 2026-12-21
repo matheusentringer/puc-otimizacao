@@ -1,0 +1,89 @@
+{
+  "registrado_em": "17/12/2026 (resposta colada pelo autor; íntegra em resposta_ia.md); ferramenta/modelo: Claude Opus 5.5, em uma conversa separada",
+  "prompt": "Anexei o `tartaruga.py`, um serviço que classifica chamados de suporte em P1 a P4. O modelo é uma MLP 4096→2560→2560→2560→4, com 23,6 M parâmetros e 94 MB em fp32. No meu diagnóstico (Windows, Ryzen 5 5600, PyTorch 2.15 CPU), o baseline levou p95 de 11,4 ms por chamado fim a fim. Trocando para o `preprocess_rapido` (mesma saída), o fim a fim caiu para cerca de 5 ms de p95 com 2 threads, e o modelo passou a ser o gargalo: cerca de 3,4 ms com 2 threads, 95% em `aten::addmm`. O cliente vai rodar numa máquina de 2 vCPU, 4 GB, sem GPU, e o contrato pede: p95 ≤ 4 ms por chamado, artefato do modelo ≤ 30 MB e queda de macro-F1 ≤ 1,0 p.p. (pior caso do IC de 95%, bootstrap pareado, em 4.000 chamados de verificação). Vou testar estas intervenções no modelo, todas com 2 threads: 1. quantização dinâmica int8 do PyTorch (`torch.ao.quantization.quantize_dynamic`); 2. quantização estática int8 do PyTorch, calibrada com 512 chamados de treino (motor oneDNN, porque o fbgemm/x86 não existe na minha instalação); 3. exportação para ONNX e execução no ONNX Runtime, em fp32; 4. ONNX Runtime com `onnxruntime.quantization.quantize_dynamic` (int8). Para cada uma, faça previsões numéricas que eu possa conferir: a latência fim a fim (p50 e p95, com o `preprocess_rapido`) ou o fator de ganho sobre o PyTorch fp32, o tamanho do artefato em MB, quantas das 4.000 predições mudam frente ao fp32 e se a queda de F1 fica dentro do orçamento de 1,0 p.p. Diga também qual você escolheria para produção e por quê. Seja específico e dê números, mesmo que aproximados. (com tartaruga.py anexado)",
+  "trecho": "Tabela de previsões (2 threads): PyTorch int8 dinâmico com fim a fim ~2,0 / ~2,7 ms, ~10 (3–30) predições mudadas e limite superior do IC ≈ 0,2 p.p.; int8 estático com ~40 (15–120) mudanças, “de 3 a 4 vezes mais trocas” e limite superior de 0,3–0,5 p.p.; ORT fp32 com ~4,0 / ~4,8 ms e 0 predições mudadas (no máximo 2). “Minha previsão mais arriscada: o quantize_dynamic do ORT deve devolver um modelo praticamente inalterado. O resultado seria ~94 MB, 0 predições mudadas e a mesma latência do item 3” (o export gera Gemm, e o modo dinâmico só quantizaria MatMul). Para produção: “Eu levaria o ORT int8 dinâmico, exportado com MatMul”.",
+  "regra": "Previsões com “~” valem ±20% do número; com faixa, a própria faixa.",
+  "afirmacoes": [
+    {
+      "afirmacao": "ORT int8: o quantize_dynamic do ORT deixa o grafo praticamente inalterado (o Gemm não é quantizado)",
+      "previsao": "artefato ~94 MB (≈ fp32)",
+      "lo": 75.52000000000001,
+      "hi": 113.28,
+      "medido": "D['ort_int8']",
+      "casas": 1,
+      "unidade": " MB"
+    },
+    {
+      "afirmacao": "PyTorch int8 dinâmico: predições alteradas (de 4.000)",
+      "previsao": "~10 (3–30)",
+      "lo": 3,
+      "hi": 30,
+      "medido": "Q['int8_dinamico']['alteradas']",
+      "casas": 0,
+      "unidade": ""
+    },
+    {
+      "afirmacao": "PyTorch int8 dinâmico: limite superior do IC da queda de F1",
+      "previsao": "≈ 0,2 p.p.",
+      "lo": 0.16,
+      "hi": 0.24,
+      "medido": "Q['int8_dinamico']['ic_sup']",
+      "casas": 2,
+      "unidade": " p.p."
+    },
+    {
+      "afirmacao": "PyTorch int8 dinâmico: p95 fim a fim",
+      "previsao": "~2,7 ms",
+      "lo": 2.16,
+      "hi": 3.24,
+      "medido": "G['pré rápido + int8 dinâmico']['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "PyTorch int8 estático: 3 a 4 vezes mais predições alteradas que o dinâmico",
+      "previsao": "razão 3–4x",
+      "lo": 3,
+      "hi": 4,
+      "medido": "Q['int8_estatico']['alteradas'] / Q['int8_dinamico']['alteradas']",
+      "casas": 2,
+      "unidade": "x"
+    },
+    {
+      "afirmacao": "PyTorch int8 estático: limite superior do IC da queda de F1",
+      "previsao": "0,3–0,5 p.p.",
+      "lo": 0.3,
+      "hi": 0.5,
+      "medido": "Q['int8_estatico']['ic_sup']",
+      "casas": 2,
+      "unidade": " p.p."
+    },
+    {
+      "afirmacao": "ORT fp32: predições alteradas",
+      "previsao": "0 (no máximo 2)",
+      "lo": 0,
+      "hi": 2,
+      "medido": "Q['ort_fp32']['alteradas']",
+      "casas": 0,
+      "unidade": ""
+    },
+    {
+      "afirmacao": "ORT fp32: p95 fim a fim",
+      "previsao": "~4,8 ms",
+      "lo": 3.84,
+      "hi": 5.76,
+      "medido": "G['pré rápido + ORT fp32']['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    },
+    {
+      "afirmacao": "Referência PyTorch fp32: p95 fim a fim",
+      "previsao": "~5,0 ms",
+      "lo": 4.0,
+      "hi": 6.0,
+      "medido": "G['pré rápido + fp32 (PyTorch)']['p95']",
+      "casas": 2,
+      "unidade": " ms"
+    }
+  ]
+}

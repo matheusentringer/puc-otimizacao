@@ -1,0 +1,362 @@
+{
+  "gerado_em": "2026-12-10T22:52:39-03:00",
+  "ficha": {
+    "onde": "máquina própria",
+    "cpu": "AMD Ryzen 5 5600 6-Core Processor",
+    "nucleos_logicos": "12",
+    "ram": "15.9 GB",
+    "l3": "",
+    "simd": "SSE42 AVX F16C FMA3 AVX2",
+    "sistema": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.6",
+    "nucleos_fisicos": "6",
+    "freq_mhz": "3501 (máx. 3501)",
+    "cpu_ocupada_pct": "7.4",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "numba": "0.68.1",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "psutil": "7.2.2",
+    "threads_torch": "4",
+    "threads_interop_torch": "6",
+    "threads_torch_configurados": "torch.set_num_threads(4)",
+    "threads_onnxruntime": "não usado nesta entrega"
+  },
+  "preparo_s": 5.858037199999671,
+  "modelo": {
+    "parametros": 23610884,
+    "artefato_mb": 94.446733,
+    "artefato_comprimido_mb": 86.999684
+  },
+  "dados": {
+    "n_teste": 800,
+    "len_exemplo": 2174,
+    "len_teste_media": 1747.09375,
+    "len_teste_min": 911,
+    "len_teste_max": 2566
+  },
+  "qualidade": {
+    "equivalencia_rapido_lento": true,
+    "f1_teste": 0.9151837403861368,
+    "n_teste": 800,
+    "f1_verificacao": 0.9135920516599307,
+    "n_verificacao": 4000,
+    "ic95_teste": {
+      "inf": 89.49731204935074,
+      "sup": 93.41428652807136,
+      "largura": 3.9169744787206184
+    },
+    "ic95_verificacao": {
+      "inf": 90.48234037625548,
+      "sup": 92.24011664384749,
+      "largura": 1.757776267592007
+    },
+    "f1_por_classe_verificacao": [
+      0.9173387096774194,
+      0.9030333167578319,
+      0.927536231884058,
+      0.9064599483204134
+    ]
+  },
+  "contrato": {
+    "p95_ms": 4.0,
+    "throughput_req_s": 400,
+    "artefato_mb": 30.0,
+    "queda_max_f1_pp": 1.0,
+    "custo_mensal_usd": 150.0,
+    "demanda_pico_req_s": 400,
+    "preco_hora_usd": 0.096,
+    "horas_mes": 730,
+    "custo_por_replica_mes_usd": 70.08,
+    "max_replicas_no_orcamento": 2,
+    "replicas_no_pico_com_alvo": 1,
+    "custo_mes_com_alvo_usd": 70.08,
+    "p50_max_para_vazao_ms": 2.5,
+    "em_voo_no_pico": 1.6,
+    "orcamento_qualidade": "queda de macro-F1 <= 1,0 p.p. no pior caso do IC de 95% (bootstrap pareado, 2.000 reamostragens), medida no conjunto de verificação de 4.000 chamados (b.verificacao(), seed 43) contra as previsões do modelo fp32 atual"
+  },
+  "baseline": {
+    "variantes": {
+      "baseline · chamado repetido (b.exemplo)": {
+        "nome": "baseline · chamado repetido (b.exemplo)",
+        "p50": 11.802750002971152,
+        "p95": 15.648924998095026,
+        "p99": 16.750454001812614,
+        "cv": 11.710963416737856,
+        "n": 100,
+        "media": 12.287723000117694,
+        "aquecimento": 10,
+        "throughput": 84.7260172204161
+      },
+      "baseline · chamados variados (textos_teste)": {
+        "nome": "baseline · chamados variados (textos_teste)",
+        "p50": 9.848050001892261,
+        "p95": 11.44064999934926,
+        "p99": 12.573993994665216,
+        "cv": 14.899440310220305,
+        "n": 100,
+        "media": 9.530984000011813,
+        "aquecimento": 10,
+        "throughput": 101.54294503052424
+      },
+      "baseline · 800 chamados de teste": {
+        "nome": "baseline · 800 chamados de teste",
+        "p50": 10.087999999086605,
+        "p95": 12.897574996895854,
+        "p99": 15.577052003282006,
+        "cv": 16.978581819235846,
+        "n": 800,
+        "media": 10.118768000056662,
+        "aquecimento": 10,
+        "throughput": 99.12767645623936
+      }
+    },
+    "corr_latencia_tamanho": 0.9373888253866667,
+    "len_variados_min": 976,
+    "len_variados_max": 2538
+  },
+  "veredito": {
+    "base": "baseline · chamados variados (textos_teste)",
+    "p95_ms": 11.44064999934926,
+    "p95_ok": false,
+    "p95_vezes_alvo": 2.860162499837315,
+    "throughput": 101.54294503052424,
+    "throughput_ok": false,
+    "throughput_fracao_alvo": 0.2538573625763106,
+    "replicas": 4,
+    "custo_mensal_usd": 280.32,
+    "custo_ok": false,
+    "custo_vezes_alvo": 1.8688,
+    "artefato_mb": 94.446733,
+    "artefato_ok": false,
+    "queda_f1_pp": 0.0,
+    "qualidade_ok": true,
+    "atende_tudo": false
+  },
+  "profiling": {
+    "alvo_len": 2174,
+    "n_por_variante": 100,
+    "p50_total": 11.90390000192565,
+    "p50_pre": 6.833300001744647,
+    "p50_modelo": 3.9582000026712194,
+    "p50_resto": 1.1123999975097831,
+    "soma_etapas": 6.639299994276371,
+    "etapas_identicas": true,
+    "n_gramas": 5730,
+    "palavras": 390,
+    "palavras_apos_stop": 309,
+    "tabela": [
+      {
+        "componente": "Pré-processamento (preprocess_lento)",
+        "ms": 6.833300001744647,
+        "p": 0.5740387604599543,
+        "teto": 2.3476314443065363
+      },
+      {
+        "componente": "  ↳ normalização (lower + regex)",
+        "ms": 0.07410000034724362,
+        "p": 0.0062248507073527784,
+        "teto": 1.0062638421898389
+      },
+      {
+        "componente": "  ↳ filtro de stopwords (lista)",
+        "ms": 0.39975000254344195,
+        "p": 0.033581431503858054,
+        "teto": 1.0347483301734512
+      },
+      {
+        "componente": "  ↳ concatenação em laço",
+        "ms": 0.04924999666400254,
+        "p": 0.00413729925957338,
+        "teto": 1.0041544876181197
+      },
+      {
+        "componente": "  ↳ hash md5 dos n-gramas",
+        "ms": 5.85549999595969,
+        "p": 0.4918976129682262,
+        "teto": 1.96810726641492
+      },
+      {
+        "componente": "  ↳ norma em Python",
+        "ms": 0.2606999987619929,
+        "p": 0.021900385480373697,
+        "teto": 1.0223907515709731
+      },
+      {
+        "componente": "Modelo (modo treino, com grafo)",
+        "ms": 3.9582000026712194,
+        "p": 0.332512874102682,
+        "teto": 1.4981562358310316
+      },
+      {
+        "componente": "Restante (tensor, argmax)",
+        "ms": 1.1123999975097831,
+        "p": 0.09344836543736375,
+        "teto": 1.1030811283931419
+      }
+    ]
+  },
+  "cprofile": {
+    "total_s": 0.45776660000000013,
+    "frac_pre": 0.665583290698797,
+    "frac_hash_explicito": 0.28652811279809404,
+    "frac_tottime_preprocess_lento": 0.3280604133198009,
+    "chamadas_md5": 142668,
+    "chamados": 30,
+    "sobrecusto_x": 1.4379630202902818
+  },
+  "torch_profiler": {
+    "frac_addmm": 0.9461707168211944,
+    "gb_s": 23.860223317736374
+  },
+  "remocao": {
+    "t_base": 11.727550001523923,
+    "t_sem_pre": 3.9217500016093254,
+    "previsto_sem_pre": 4.995481735416996,
+    "erro_previsao_pct": -21.49405784421392,
+    "ganho_sem_pre": 2.9903869437652624,
+    "teto_pre": 2.3476314443065363,
+    "frac_pre_por_remocao": 0.6655951156806224,
+    "t_md5_simulado": 6.386699998984113,
+    "queda_md5_ms": 5.34085000253981,
+    "queda_md5_frac": 0.4554105505280983,
+    "frac_etapa_hash": 0.4918976129682262,
+    "mesma_saida": true
+  },
+  "py_spy": {
+    "disponivel": true,
+    "amostras": 2940,
+    "frac_pre": 0.5891156462585034,
+    "frac_modelo": 0.3812925170068027,
+    "frac_linha_md5": 0.4241496598639456,
+    "linha_md5": 191,
+    "taxa_hz": 250
+  },
+  "ia": {
+    "afirmacoes": [
+      {
+        "n": "1",
+        "afirmacao": "Com mais de 2 núcleos, o pré-processamento pesa 60–70% do fim a fim",
+        "previsao": "60–70%",
+        "criterio": "60% a 70%",
+        "medido": 0.5740387604599543,
+        "unidade": "pct",
+        "confirma": false
+      },
+      {
+        "n": "2",
+        "afirmacao": "O laço do md5 é ≥ 85% do preprocess_lento",
+        "previsao": "≥ 85%",
+        "criterio": "≥ 85%",
+        "medido": 0.8569066182466291,
+        "unidade": "pct",
+        "confirma": true
+      },
+      {
+        "n": "2",
+        "afirmacao": "A lista de stopwords é uns 10% do preprocess_lento",
+        "previsao": "~10%",
+        "criterio": "8% a 12%",
+        "medido": 0.058500285724522504,
+        "unidade": "pct",
+        "confirma": false
+      },
+      {
+        "n": "2",
+        "afirmacao": "Regex e concatenação somam menos de 2% do preprocess_lento",
+        "previsao": "< 2%",
+        "criterio": "< 2%",
+        "medido": 0.018051307125364464,
+        "unidade": "pct",
+        "confirma": true
+      },
+      {
+        "n": "3",
+        "afirmacao": "Sob cProfile, o preprocess_lento parece cerca de 2x mais lento",
+        "previsao": "~2x",
+        "criterio": "1,5x a 2,5x",
+        "medido": 1.739996845939598,
+        "unidade": "x",
+        "confirma": true
+      },
+      {
+        "n": "4",
+        "afirmacao": "eval() + no_grad muda menos de 5% o tempo do modelo, com saída idêntica",
+        "previsao": "< 5%",
+        "criterio": "< 5%",
+        "medido": 0.0019125225598751738,
+        "unidade": "pct",
+        "confirma": true
+      },
+      {
+        "n": "5",
+        "afirmacao": "O preprocess_rapido é 4–6x mais rápido, com o mesmo vetor",
+        "previsao": "4–6x",
+        "criterio": "4x a 6x",
+        "medido": 5.9229297994799674,
+        "unidade": "x",
+        "confirma": true
+      },
+      {
+        "n": "6",
+        "afirmacao": "Dobrar os threads do modelo (2 → 4) rende bem menos que 2x",
+        "previsao": "bem < 2x",
+        "criterio": "< 1,5x",
+        "medido": 0.9528219320078328,
+        "unidade": "x",
+        "confirma": true
+      },
+      {
+        "n": "8",
+        "afirmacao": "O log deixa o pré-processamento uns 1,5x mais caro",
+        "previsao": "~1,5x",
+        "criterio": "1,3x a 1,7x",
+        "medido": 1.563464751142954,
+        "unidade": "x",
+        "confirma": true
+      },
+      {
+        "n": "9",
+        "afirmacao": "Com o pré rápido, o p95 ainda passa dos 4 ms (2 threads)",
+        "previsao": "> 4 ms",
+        "criterio": "> 4 ms",
+        "medido": 5.176775003928924,
+        "unidade": "ms",
+        "confirma": true
+      }
+    ],
+    "p50_modelo_treino": 3.2156500019482337,
+    "p50_modelo_eval": 3.209499998774845,
+    "mudanca_grafo": 0.0019125225598751738,
+    "saidas_iguais": true,
+    "n_p95": 300,
+    "p50_pre_lento": 6.659149999904912,
+    "p50_pre_rapido": 1.1243000044487417,
+    "p50_modelo_2thr": 3.3748000023479108,
+    "p50_modelo_4thr": 3.5419000014371704,
+    "frac_pre_2thr": 0.6693997902650923,
+    "fim_rapido": {
+      "2": {
+        "p50": 4.459600000700448,
+        "p95": 5.176775003928924
+      },
+      "4": {
+        "p50": 4.397600001539104,
+        "p95": 4.985385001054965
+      }
+    },
+    "len_com_log": 1938.7063063063063,
+    "len_sem_log": 1313.0326530612244,
+    "pre_p95_sobre_p50": 1.313178179086242
+  },
+  "memoria_processo_mb": {
+    "rss_mb": 580.001792,
+    "pico_mb": 832.565248
+  },
+  "arquivos": {
+    "amostras": "amostras.csv",
+    "n_variantes": 24,
+    "n_amostras_total": 4200
+  }
+}

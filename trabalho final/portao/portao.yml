@@ -1,0 +1,17 @@
+# Exemplo para .github/workflows/portao.yml (não executado neste trabalho: ver o relatório).
+# O número só é confiável num runner dedicado, com a mesma máquina da referência.
+name: portão de performance
+on: [pull_request]
+jobs:
+  portao:
+    runs-on: [self-hosted, perf]          # máquina fixa, sem outras tarefas
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements_freeze.txt
+      - run: python -m pytest portao -q
+        env: {PORTAO_ATUALIZAR: "0"}      # o histórico só é atualizado depois do merge
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: portao, path: portao/ultima_execucao.json}
